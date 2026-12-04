@@ -1,0 +1,895 @@
+@media screen and (max-width: 1440px) {
+  html,
+  body {
+    font-size: 1vw;
+  }
+  .container {
+    max-width: 75vw;
+  }
+}
+@media screen and (max-width: 1200px) {
+  html,
+  body {
+    font-size: 1.333vw;
+  }
+  .container {
+    max-width: 80vw;
+  }
+  .h1 {
+    font-size: 3rem;
+    line-height: 3.5rem;
+    margin-bottom: 1rem;
+  }
+  .main-header .container .navbar .navigation .nav ul {
+    gap: 1rem;
+  }
+  .main-header .container .navbar .navigation .nav ul li a {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  .homeBanner .bannerItem .container .bannerContainer .bannerH1 {
+    font-size: 2.5rem;
+    line-height: 3.5rem;
+  }
+  .innerBanner .container .innerBannerContent .h1 {
+    font-size: 3.5rem;
+  }
+  .innerBanner.ResponsibleInnerBanner .container .innerBannerContent .h1 {
+    font-size: 3.5rem;
+  }
+  .aboutsSec .rowDiv .col-50 {
+    max-width: 27.5rem;
+  }
+  .aboutsSec .rowDiv p {
+    font-size: 1.25rem;
+    line-height: 2.25rem;
+  }
+  .SecvissionMission .rowDiv .col-50 .des p {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+  .SecStakeholders .contentArea ul.stakUl li {
+    padding: 2.25rem 1rem;
+    height: 25rem;
+  }
+  .SecStakeholders .contentArea ul.stakUl li .stakDes .Title-icon {
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+  .SecStakeholders .contentArea ul.stakUl li .stakDes .Title-icon img {
+    width: 3rem;
+    height: 4rem;
+  }
+  .SecStakeholders .contentArea ul.stakUl li .stakDes .Title-icon .h1 {
+    font-size: 2rem;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv {
+    gap: 1rem;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes .des .HubHead .h1 {
+    font-size: 2.5rem;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes .mapImg {
+    width: 18.75rem;
+    height: 18.75rem;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv {
+    gap: 1rem;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes .des .HubHead .h1 {
+    font-size: 2.5rem;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes .mapImg {
+    width: 18.75rem;
+    height: 18.75rem;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 .CardDes .Des {
+    padding: 1rem 0.625rem;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 .CardDes .Des .h3 {
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 .CardDes:hover .Des .h3 {
+    width: calc(100% - 3rem);
+    font-size: 1.125rem;
+  }
+  .OurTeamListing .contentArea ul {
+    gap: 1rem;
+  }
+  .OurTeamListing .contentArea ul li {
+    width: 31.5%;
+  }
+  .OurTeamListing .contentArea ul li .teamDes .h3 {
+    font-size: 1.5rem;
+  }
+  .SecArticle .contentArea .CardIteam .rowDiv .des {
+    width: 100%;
+    max-width: 28.75rem;
+  }
+  .SecArticle .contentArea .CardIteam .rowDiv .des .h2 {
+    font-size: 1.875rem;
+    line-height: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  .SecArticle .contentArea .CardIteam .rowDiv .des p {
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+  }
+  .SecArticle .contentArea .CardIteam .rowDiv .des .common-btn-div {
+    padding-top: 1rem;
+  }
+  .SecArticle .contentArea .CardIteam .rowDiv .imgWrap {
+    max-width: 26.75rem;
+  }
+  .SecLeadershipPage .contentArea ul li {
+    width: 48.5%;
+  }
+  .SecLeadershipPage .contentArea ul li .des .h2 {
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+  }
+  .Blogslisting .contentArea ul li {
+    width: 31.5%;
+  }
+  .Blogslisting .contentArea ul li .des .h2 {
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent {
+    width: calc(100% - 18rem);
+    flex-wrap: wrap;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent .TabContainer {
+    max-width: 100%;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent .TabContainer p {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent .contactInfo {
+    max-width: 100%;
+    order: -1;
+    margin-bottom: 2rem;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent .BlogAuthorDiv {
+    margin-top: 2rem;
+  }
+  .SecresponsibleResources .contentArea ul li {
+    width: 48%;
+  }
+  .SecresponsibleResources .contentArea ul li .des .h2 {
+    font-size: 1.4rem;
+    line-height: 2rem;
+    margin-bottom: 1rem;
+  }
+  .SecResponsibleFeatured .contentArea .ResponsibleFeatured .item .sliderDes .des {
+    padding: 1rem;
+    min-height: 8rem;
+  }
+  .SecResponsiblePublications .contentArea .ResponsiblePublications .item .sliderDes {
+    min-height: 28rem;
+  }
+  .SecResponsiblePublications .contentArea .ResponsiblePublications .item .sliderDes .des {
+    padding: 1rem 1rem 0;
+  }
+  .SecResponsiblePublications .contentArea .ResponsiblePublications .item .sliderDes .des .h3 {
+    font-size: 1.125rem;
+    line-height: 1.375rem;
+  }
+  .SecResponsiblePublications .contentArea .ResponsiblePublications .item .sliderDes .des p {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+  .SecArchitectGuide .rowDiv .col-50 {
+    max-width: 35rem;
+  }
+  .SecArchitectGuide .rowDiv .col-50:nth-of-type(2) {
+    max-width: 21rem;
+  }
+  .SecGovernanceFramework .rowDiv .col-50 {
+    max-width: 21rem;
+  }
+  .SecGovernanceFramework .rowDiv .col-50:nth-of-type(2) {
+    max-width: 35rem;
+  }
+  .SecGovernanceFramework .rowDiv .col-50:nth-of-type(2) p {
+    font-size: 1.125rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.75rem;
+  }
+  .SecFrameworkComprises .contentArea .tabingContent .tabingContainer .tabContent .TabCardDiv ul li {
+    max-width: 17rem;
+  }
+  .SecAssessmentForm .rowDiv .left .custom-form .form-group {
+    width: 48%;
+  }
+  .SecAssessmentForm .rowDiv .right .h1 {
+    font-size: 2.2rem;
+    line-height: 2.5rem;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .Messdes .counterPointer {
+    flex-wrap: wrap;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .Messdes .counterPointer li .h2 {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .Messdes .counterPointer li .number {
+    font-size: 1.875rem;
+    line-height: 2rem;
+  }
+}
+@media screen and (max-width: 1023px) {
+  .SecArticleDetals .contentArea .h1 {
+    font-size: 2rem;
+  }
+  .SecArticleDetals .contentArea .h2 {
+    font-size: 2rem;
+  }
+  .SecArticleDetals.ArticleParticipants .articleLinsting li {
+    width: 100%;
+    font-size: 1.125rem;
+  }
+  .SecResponsiblePublications .contentArea .ResponsiblePublications .item .sliderDes {
+    min-height: 20rem;
+  }
+  .SecArchitectGuideFaq .accordionFaq .faqItem .faqContent .rowDiv {
+    flex-wrap: wrap;
+  }
+  .SecArchitectGuideFaq .accordionFaq .faqItem .faqContent .rowDiv .left {
+    max-width: 100%;
+  }
+  .SecArchitectGuideFaq .accordionFaq .faqItem .faqContent .rowDiv .right {
+    max-width: 100%;
+  }
+}
+@media screen and (max-width: 991px) {
+  html,
+  body {
+    font-size: 1.615vw;
+  }
+  .container {
+    max-width: 90vw;
+  }
+  .main-header .container .navbar {
+    padding: 2rem 0;
+    position: relative;
+    border-radius: 3.25rem;
+  }
+  .main-header .container .navbar .logo {
+    position: absolute;
+    left: 1.5rem;
+  }
+  .main-header .container .navbar .navigation {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .main-header .container .navbar .navigation .nav {
+    position: absolute;
+    right: 0;
+    width: 100%;
+    height: 0;
+    top: 0;
+    padding: 0 1.25rem 1.25rem;
+    background-color: var(--color-red);
+    border-radius: 0 0 3.25rem 3.25rem;
+    opacity: 0;
+    visibility: hidden;
+  }
+  .main-header .container .navbar .navigation .nav ul {
+    flex-wrap: wrap;
+    gap: 0;
+    border-top: 1px solid #ccc;
+  }
+  .main-header .container .navbar .navigation .nav ul li {
+    width: 100%;
+    border-bottom: 0.063rem solid #ccc;
+  }
+  .main-header .container .navbar .navigation .nav ul li::before {
+    display: none;
+  }
+  .main-header .container .navbar .navigation .nav ul li a {
+    padding: 1rem 0;
+  }
+  .main-header .container .navbar .navigation .nav ul li:last-child {
+    border-bottom: none;
+  }
+  .main-header .container .navbar .navigation .menu-bar {
+    position: relative;
+    display: block;
+    right: 1.5rem;
+  }
+  .main-header .container .navbar .navigation .menu-bar span {
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar {
+    border-radius: 3.25rem 3.25rem 0 0;
+    transition: all 0.5s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .nav {
+    height: auto;
+    top: 4rem;
+    opacity: 1;
+    visibility: visible;
+    transition: all 1.5s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span {
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(1) {
+    transform: rotate(45deg);
+    top: 0.625rem;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(2) {
+    display: none;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(3) {
+    transform: rotate(-45deg);
+    bottom: 0.625rem;
+  }
+  .homeBanner .bannerItem .BannerImg img.mobile-banner {
+    display: block;
+  }
+  .homeBanner .bannerItem .BannerImg img.desktop-banner {
+    display: none;
+  }
+  .homeBanner .bannerItem .container {
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .homeBanner .bannerItem .container .bannerContainer {
+    width: 100%;
+    max-width: 31rem;
+    padding-top: 10rem;
+    text-align: center;
+  }
+  .homeBanner .bannerItem .container .bannerContainer .img {
+    margin: 1.5rem auto;
+  }
+  .innerBanner .container .innerBannerContent {
+    max-width: initial;
+    padding: 0 1.25rem;
+  }
+  .innerBanner .container .innerBannerContent .h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    line-height: 3.5rem;
+  }
+  .innerBanner .container .innerBannerContent p {
+    font-size: 1.25rem;
+    line-height: 2rem;
+    font-weight: 400;
+  }
+  .innerBanner.ResponsibleInnerBanner .container .innerBannerContent {
+    max-width: initial;
+    padding: 0 1.25rem;
+  }
+  .innerBanner.ResponsibleInnerBanner .container .innerBannerContent .h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    line-height: 3.5rem;
+  }
+  .section-inside-space {
+    padding: 3rem 0;
+  }
+  .aboutsSec .rowDiv .col-50 {
+    width: 100%;
+    max-width: 48%;
+  }
+  .aboutsSec .rowDiv p {
+    font-size: 1.375rem;
+    line-height: 2rem;
+  }
+  .SecvissionMission .rowDiv {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .SecvissionMission .rowDiv .col-50 {
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .SecvissionMission .rowDiv .col-50 .imgWrap {
+    width: 100%;
+    max-width: 50%;
+  }
+  .SecvissionMission .rowDiv .col-50 .des {
+    margin-right: 0;
+    width: 100%;
+    max-width: initial;
+  }
+  .SecvissionMission .rowDiv .col-50 .des p {
+    font-size: 1.375rem;
+  }
+  .SecvissionMission .rowDiv .col-50:nth-of-type(2) {
+    align-items: center;
+  }
+  .SecvissionMission .rowDiv .col-50:nth-of-type(2) .des {
+    margin-left: 0;
+  }
+  .SecvissionMission .rowDiv .col-50:nth-of-type(2) .des .h1 {
+    text-align: left;
+  }
+  .SecStakeholders .secHead .headText {
+    width: 100%;
+  }
+  .SecStakeholders .secHead .headText p {
+    font-size: 1rem;
+  }
+  .SecStakeholders .contentArea ul.stakUl {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .SecStakeholders .contentArea ul.stakUl li {
+    width: 49%;
+    background-color: #990000;
+    height: auto;
+    min-height: 20rem;
+  }
+  .SecStakeholders .contentArea ul.stakUl li .stakDes .h4 {
+    color: var(--color-white);
+  }
+  .SecStakeholders .contentArea ul.stakUl li .stakDes .des {
+    opacity: 1;
+    visibility: visible;
+    right: 0;
+  }
+  .SecStakeholders .contentArea ul.stakUl li .stakDes .des ul li {
+    min-height: auto;
+  }
+  .SecStakeholders .contentArea ul.stakUl li .stakDes .Title-icon img {
+    filter: brightness(0) invert(1);
+  }
+  .SecStakeholders .contentArea ul.stakUl li.active {
+    width: 49%;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv {
+    flex-wrap: wrap;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 {
+    width: 100%;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes {
+    background-color: var(--color-black);
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes::after {
+    display: none;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes .mapImg {
+    width: 23.75rem;
+    height: 23.75rem;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes .des .HubHead .roundedBTN {
+    opacity: 1;
+    visibility: visible;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes .des .movingArrow {
+    top: auto;
+    bottom: 1.25rem;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes .des .hideText {
+    max-width: 30rem;
+    left: 0;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50 .HubDes .des .hideText p {
+    font-size: 1.25rem;
+    line-height: 2rem;
+  }
+  .SecAIInitiativeHub .contentArea .rowDiv .col-50:nth-of-type(2) .HubDes {
+    background-color: var(--color-dark-red);
+  }
+  .SecAIInitiativePage .contentArea .rowDiv {
+    flex-wrap: wrap;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 {
+    width: 100%;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes {
+    background-color: var(--color-black);
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes::after {
+    display: none;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes .mapImg {
+    width: 23.75rem;
+    height: 23.75rem;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes .des .HubHead .roundedBTN {
+    opacity: 1;
+    visibility: visible;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes .des .movingArrow {
+    top: auto;
+    bottom: 1.25rem;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes .des .hideText {
+    max-width: 30rem;
+    left: 0;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50 .HubDes .des .hideText p {
+    font-size: 1.25rem;
+    line-height: 2rem;
+  }
+  .SecAIInitiativePage .contentArea .rowDiv .col-50:nth-of-type(2) .HubDes {
+    background-color: var(--color-dark-red);
+  }
+  .SecResources .contentArea .SecResourcesSlider .item {
+    margin: 0.09rem;
+  }
+  .SecResources .contentArea .SecResourcesSlider .item .blogdes .h3 {
+    width: calc(100% - 3.25rem);
+    font-weight: 600;
+    min-height: 3rem;
+  }
+  .SecResources .contentArea .SecResourcesSlider .item .blogdes .pdf-link {
+    right: 0.625rem;
+    width: 3rem;
+    height: rem;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 {
+    width: 48%;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 .CardDes .Des .h3 {
+    width: calc(100% - 3rem);
+    font-size: 1.25rem !important;
+    line-height: 1.875rem !important;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 .CardDes .Des .pdf-link {
+    right: 0.625rem;
+  }
+  .OurTeamListing .contentArea ul {
+    gap: 1rem;
+  }
+  .OurTeamListing .contentArea ul li {
+    width: 48%;
+  }
+  .OurTeamListing .contentArea ul li .teamImg img {
+    max-height: 100%;
+  }
+  .SecArticle .contentArea .CardIteam {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 0.063rem solid #ccc;
+  }
+  .SecArticle .contentArea .CardIteam .rowDiv .des {
+    width: 100%;
+    max-width: 100%;
+  }
+  .SecArticle .contentArea .CardIteam .rowDiv .imgWrap {
+    max-width: 100%;
+    order: -1;
+  }
+  .Blogslisting .contentArea ul li {
+    width: 48%;
+  }
+  .Blogslisting .contentArea ul li .movingArrow {
+    opacity: 1;
+    visibility: visible;
+  }
+  .SecresponsibleResources .contentArea ul li {
+    width: 100%;
+  }
+  .SecResponsibleFeatured .contentArea .ResponsibleFeatured .item .sliderDes .des {
+    min-height: 6.25rem;
+  }
+  .SecResponsibleStakeholders .contentArea .ResponsibleStakeholders .item .sliderDes {
+    min-height: 22rem;
+  }
+  .SecArchitectGuide .rowDiv .col-50 {
+    max-width: 50%;
+  }
+  .SecArchitectGuide .rowDiv .col-50:nth-of-type(2) {
+    max-width: 48%;
+  }
+  .SecFrameworkComprises .contentArea .tabingContent .tabingContainer .tabContent .TabCardDiv ul li {
+    max-width: 100%;
+  }
+  .SecOurCollaborators.SecOurCollaborators .rowDiv,
+  .SecFeaturedLogo.SecOurCollaborators .rowDiv {
+    justify-content: center;
+  }
+  .SecOurCollaborators.SecOurCollaborators .rowDiv .imgWrap,
+  .SecFeaturedLogo.SecOurCollaborators .rowDiv .imgWrap {
+    max-width: 12rem;
+  }
+}
+@media screen and (max-width: 767px) {
+  html,
+  body {
+    font-size: 2.086vw;
+  }
+  .aboutsSec .rowDiv {
+    gap: 1rem;
+  }
+  .aboutsSec .rowDiv .col-50 {
+    width: 100%;
+    max-width: 100%;
+  }
+  .aboutsSec .rowDiv .col-50 .img {
+    max-width: 100%;
+  }
+  .SecStakeholders::after {
+    display: none;
+  }
+  .SecStakeholders .contentArea ul.stakUl li {
+    width: 100%;
+  }
+  .SecStakeholders .contentArea ul.stakUl li.active {
+    width: 100%;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .footer-div .footer-row .col-50 {
+    max-width: 100%;
+  }
+  .footer-div .footer-row .col-50 .social-info ul {
+    justify-content: center;
+    width: 100%;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row .Contact-info {
+    text-align: center;
+  }
+  .footer-div .footer-row .footer-logo {
+    max-width: 25rem;
+    margin: 0 auto 2.5rem;
+  }
+  .InitiativesListing .contentArea .rowDiv .col-3 {
+    width: 48%;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 {
+    width: 100%;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 .CardDes .imgWrap img {
+    height: auto;
+    max-height: 100%;
+  }
+  .PerspectiveListing .contentArea .rowDiv .col-3 .CardDes .Des .pdf-link {
+    top: 0;
+    bottom: 0;
+    margin: auto;
+  }
+  .SecLeadershipPage .contentArea ul li {
+    width: 100%;
+  }
+  .Blogslisting .contentArea ul li {
+    width: 100%;
+  }
+  .SecBlogDetails .contentArea .rowDiv {
+    flex-wrap: wrap;
+  }
+  .SecBlogDetails .contentArea .rowDiv .listingTab {
+    max-width: 100%;
+    position: static;
+    margin-bottom: 0;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent .TabContainer {
+    max-width: 100%;
+  }
+  .SecResponsibleStakeholders .secHead {
+    padding-bottom: 1rem;
+  }
+  .SecResponsibleStakeholders .secHead .textArea {
+    width: 100%;
+  }
+  .SecResponsibleStakeholders .contentArea .ResponsibleStakeholders .item .sliderDes {
+    min-height: 17rem;
+  }
+  .SecResponsibleStakeholders .contentArea .ResponsibleStakeholders .owl-nav {
+    top: -5rem;
+  }
+  .SecResponsiblePublications .contentArea .ResponsiblePublications .item .sliderDes {
+    min-height: 16rem;
+  }
+  .SecArchitectGuide .rowDiv .col-50 {
+    max-width: 100%;
+  }
+  .SecArchitectGuide .rowDiv .col-50:nth-of-type(2) {
+    max-width: 100%;
+  }
+  .SecGovernanceFramework .rowDiv {
+    flex-wrap: wrap;
+  }
+  .SecGovernanceFramework .rowDiv .col-50 {
+    max-width: 100%;
+  }
+  .SecGovernanceFramework .rowDiv .col-50:nth-of-type(2) {
+    max-width: 100%;
+  }
+  .SecGovernanceFramework .rowDiv .col-50:nth-of-type(2) p {
+    font-size: 1.25rem;
+    line-height: 1.875rem;
+    margin-bottom: 1rem;
+  }
+  .SecFrameworkComprises .contentArea .tabingContent .ApplyTabList ul {
+    overflow: auto;
+  }
+  .SecFrameworkComprises .contentArea .tabingContent .ApplyTabList ul li {
+    max-width: initial;
+    min-width: 23rem;
+    margin-bottom: 2.188rem;
+  }
+  .SecFrameworkComprises .contentArea .tabingContent .ApplyTabList ul li.active {
+    margin-bottom: 2.188rem;
+  }
+  .SecAssessmentForm .rowDiv .left {
+    width: 100%;
+  }
+  .SecAssessmentForm .rowDiv .right {
+    width: 100%;
+  }
+  .SecAssessmentquestion .progressBarDiv #StepProgressTabs {
+    overflow: auto;
+    padding: 1.2rem;
+  }
+  .SecAssessmentquestion .progressBarDiv #StepProgressTabs li {
+    min-width: 15rem;
+  }
+  .SecAssessmentquestion .TestComtainerSec {
+    padding: 2rem;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .secHead {
+    gap: 0;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .Messdes .counterPointer li {
+    max-width: 100%;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .Messdes .rowDiv {
+    flex-wrap: wrap;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .Messdes .rowDiv .left {
+    width: 100%;
+  }
+  .SecAssessmentquestion .TestComtainerSec .completeContent .Messdes .rowDiv .rightDes {
+    width: 100%;
+  }
+  .SecOurContributors .secHead {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .SecOurContributors .secHead .textArea {
+    width: 100%;
+  }
+  .SecOurContributors .contentArea .OurContributorsSlide .owl-nav {
+    position: static;
+  }
+}
+@media screen and (max-width: 599px) {
+  html,
+  body {
+    font-size: 2.667vw;
+  }
+  .container {
+    max-width: 95vw;
+  }
+  .secHead {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .secHead .textArea {
+    width: 100%;
+  }
+  .SecInitiatives .secHead {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .SecInitiatives .secHead .textArea {
+    width: 100%;
+  }
+  .SecInitiatives .contentArea .InitiativesSlider .item .h3 {
+    font-size: 1.25rem;
+  }
+  .SecInitiatives .contentArea .InitiativesSlider .item .sliderDes .BlogImg img {
+    height: 31rem;
+  }
+  .SecInitiatives .contentArea .InitiativesSlider .owl-nav {
+    top: -7rem;
+  }
+  .SecResources .secHead {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .SecResources .secHead .textArea {
+    width: 100%;
+  }
+  .SecResources .contentArea .SecResourcesSlider .item {
+    margin: 0.099rem;
+  }
+  .SecResources .contentArea .SecResourcesSlider .item .blogdes {
+    padding: 1.25rem 0.625rem;
+  }
+  .SecResources .contentArea .SecResourcesSlider .item .blogdes .h3 {
+    font-size: 1.25rem;
+    line-height: 2rem;
+    min-height: 4.5rem;
+  }
+  .SecResources .contentArea .SecResourcesSlider .owl-nav {
+    top: -7rem;
+  }
+  .SecBlogs .secHead {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .SecBlogs .secHead .textArea {
+    width: 100%;
+  }
+  .SecBlogs .contentArea .SecBlogsSlider .item .blogdes .h3 {
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+  }
+  .SecBlogs .contentArea .SecBlogsSlider .owl-nav {
+    top: -7rem;
+  }
+  .InitiativesListing .contentArea .rowDiv .col-3 {
+    width: 100%;
+  }
+  .OurTeamListing .contentArea ul {
+    gap: 1rem;
+  }
+  .OurTeamListing .contentArea ul li {
+    width: 100%;
+  }
+  .SecArticleDetals .contentArea .articleInfo ul {
+    flex-wrap: wrap;
+  }
+  .SecArticleDetals .contentArea .articleInfo ul li {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+  }
+  .SecArticleDetals .contentArea .articleInfo ul li img {
+    width: 2.188rem;
+    height: 2.188rem;
+  }
+  .SecOurCollaborators .rowDiv,
+  .SecFeaturedLogo .rowDiv {
+    justify-content: center;
+  }
+  .SecOurCollaborators .rowDiv .imgWrap,
+  .SecFeaturedLogo .rowDiv .imgWrap {
+    max-width: 100% !important;
+    width: 47%;
+  }
+  .SecFeaturedLogo .rowDiv .imgWrap {
+    width: 90% !important;
+  }
+  .SecresponsibleResources .secHead .textArea {
+    width: calc(100% - 12rem);
+  }
+  .SecresponsibleResources .contentArea ul li {
+    gap: 1rem;
+  }
+  .SecresponsibleResources .contentArea ul li .imgWrap {
+    width: 5rem;
+    height: 5rem;
+  }
+  .SecresponsibleResources .contentArea ul li .des {
+    width: calc(100% - 6rem);
+  }
+}
+@media screen and (max-width: 479px) {
+  html,
+  body {
+    font-size: 3vw;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent .BlogAuthorDiv .AuthorDetails ul {
+    flex-wrap: wrap;
+  }
+  .SecBlogDetails .contentArea .rowDiv .mainContent .BlogAuthorDiv .AuthorDetails ul li {
+    width: 100%;
+  }
+}/*# sourceMappingURL=responsive.css.map */
