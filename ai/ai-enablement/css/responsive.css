@@ -1,0 +1,298 @@
+@media screen and (max-width: 1199px) {
+  .who-attend .desc {
+    min-height: 60px;
+  }
+  .who-attend .whoattenditem .descbox {
+    bottom: -26%;
+  }
+}
+@media screen and (max-width: 1023px) {
+  .resp-menu {
+    display: block;
+  }
+  .common-btn {
+    padding: 16px;
+    font-size: 16px;
+  }
+  .common-space {
+    padding: 30px 0;
+  }
+  .heading {
+    font-size: 32px;
+    line-height: 120%;
+  }
+  .header-menu .nav-menu {
+    position: fixed;
+    top: 70px;
+    right: -300px;
+    width: 100%;
+    max-width: 300px;
+    height: 100%;
+    background-color: var(--mahroon-color);
+    padding: 20px;
+    transition: all linear 0.5s;
+    z-index: -1;
+  }
+  .header-menu .menu-list .menu-item {
+    width: 100%;
+    text-align: left;
+    padding: 0;
+  }
+  .header-menu .menu-list .menu-item a {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+  }
+  .header-menu .main-box.show .nav-menu {
+    right: 0;
+  }
+  .header-menu .main-box.show .resp-menu span:nth-of-type(2) {
+    display: none;
+  }
+  .header-menu .main-box.show .resp-menu span:nth-of-type(1) {
+    transform: rotate(45deg);
+    position: relative;
+    top: 8px;
+  }
+  .header-menu .main-box.show .resp-menu span:nth-of-type(3) {
+    transform: rotate(-45deg);
+    position: relative;
+    top: 6px;
+  }
+  .home-banner h1 {
+    font-size: 32px;
+    line-height: 120%;
+  }
+  .home-banner p {
+    font-size: 20px;
+    line-height: 120%;
+  }
+  .home-banner .common-btn {
+    margin-top: 20px;
+  }
+  .partnersec {
+    padding: 20px 0;
+  }
+  .partnersec .title {
+    margin-bottom: 20px;
+  }
+  .overview {
+    overflow: hidden;
+  }
+  .overview .overviewbox {
+    flex-wrap: wrap;
+  }
+  .overview .left,
+  .overview .right {
+    width: 100%;
+  }
+  .overview .desc {
+    margin-top: 10px;
+    color: #333;
+  }
+  .objective .objectivelist {
+    margin-top: 20px;
+  }
+  .objective .objectiveitem {
+    width: 47%;
+  }
+  .objective .objectiveitem img {
+    width: 100%;
+  }
+  .why-attend .attendlist {
+    margin-top: 20px;
+  }
+  .why-attend .attenditem {
+    width: 31%;
+  }
+  .who-attend .whoattendlist {
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .who-attend .whoattenditem {
+    width: 100%;
+  }
+  .who-attend .whoattenditem .descbox {
+    bottom: 1%;
+  }
+  .who-attend .desc {
+    min-height: auto;
+  }
+  .program-schedule .item {
+    width: 32%;
+    flex: auto;
+  }
+  .program-schedule .item .img-wrapper {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+  }
+  .program-schedule .item .content-wrapper {
+    width: 100%;
+  }
+  .program-schedule .item p {
+    margin-top: 20px;
+  }
+  .program-schedule .item .popup {
+    flex-direction: column;
+  }
+  .program-schedule .item .text {
+    font-size: 20px;
+  }
+  .program-schedule .item .heading {
+    font-size: 28px;
+    line-height: 120%;
+  }
+  .program-schedule .item .tbd,
+  .program-schedule .item .date {
+    font-size: 16px;
+    line-height: 120%;
+  }
+  .we-offer .heading-wrapper {
+    margin-bottom: 20px;
+  }
+  .we-offer .listitem {
+    width: 46%;
+  }
+  .program-offer .tabdata {
+    margin-top: 20px;
+    position: initial;
+    border-radius: 0;
+  }
+  .program-offer .tabs {
+    position: initial;
+    padding: 0;
+    flex-wrap: nowrap;
+    overflow-y: auto;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+  }
+  .program-offer .tab {
+    min-width: -moz-fit-content;
+    min-width: fit-content;
+  }
+  .program-offer .tab-content {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .program-offer .descsec {
+    top: 0;
+  }
+  .program-offer .maintitle {
+    font-size: 20px;
+  }
+  .speaker .items {
+    margin-top: 20px;
+  }
+  .speaker .item {
+    width: 31%;
+  }
+  .faq-sec .faq-content {
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .faq-sec .faq-left,
+  .faq-sec .faq-right {
+    width: 100%;
+  }
+  .partner-support .mainbox {
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .objective .objectiveitem {
+    width: 100%;
+  }
+  .objective .desc {
+    min-height: auto;
+  }
+  .why-attend .attenditem {
+    width: 100%;
+  }
+  .who-attend .title {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .program-schedule .bg-img {
+    display: none;
+  }
+  .program-schedule .item {
+    width: 49%;
+    padding: 30px 15px;
+  }
+  .program-schedule .item .popup {
+    top: 0;
+    bottom: 0;
+    width: 95%;
+    max-height: 60vh;
+    height: -moz-max-content;
+    height: max-content;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.2);
+    flex-direction: column;
+    row-gap: 30px;
+  }
+  .program-schedule .item:hover .popup {
+    height: -moz-max-content;
+    height: max-content;
+  }
+  .program-schedule .item .content-wrapper {
+    padding: 15px;
+  }
+  .program-schedule .item .img-wrapper {
+    display: flex;
+    display: none;
+  }
+  .program-schedule .item .text {
+    font-size: 22px;
+    line-height: 30px;
+    margin-top: 15px;
+  }
+  .we-offer .listitem {
+    width: 100%;
+  }
+  .program-offer .tab-content {
+    min-height: 200px;
+  }
+  .program-offer .tab-content .imgsec {
+    max-height: 200px;
+  }
+  .program-offer .tab-content .imgsec img {
+    -o-object-fit: cover;
+       object-fit: cover;
+    width: auto;
+  }
+  .speaker .item {
+    width: 100%;
+  }
+  .footer-div img {
+    width: 100%;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .footer-div .footer-row .col-50 {
+    max-width: 100%;
+    text-align: center;
+  }
+  .footer-div .footer-row .col-50 .social-info ul {
+    justify-content: center;
+    width: 100%;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+    font-size: 20px;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row .Contact-info {
+    text-align: center;
+    font-size: 16px;
+  }
+  .footer-div .footer-row .footer-logo {
+    max-width: 25rem;
+    margin: 0 auto 2.5rem;
+  }
+}/*# sourceMappingURL=responsive.css.map */

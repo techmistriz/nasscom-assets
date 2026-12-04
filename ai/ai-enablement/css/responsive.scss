@@ -1,0 +1,372 @@
+@media screen and (max-width: 1199px) {
+  .who-attend {
+    .desc {
+      min-height: 60px;
+    }
+    .whoattenditem {
+      .descbox {
+        bottom: -26%;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .resp-menu {
+    display: block;
+  }
+  .common-btn {
+    padding: 16px;
+    font-size: 16px;
+  }
+  .common-space {
+    padding: 30px 0;
+  }
+  .heading {
+    font-size: 32px;
+    line-height: 120%;
+  }
+  .header-menu {
+    .nav-menu {
+      position: fixed;
+      top: 70px;
+      right: -300px;
+      width: 100%;
+      max-width: 300px;
+      height: 100%;
+      background-color: var(--mahroon-color);
+      padding: 20px;
+      transition: all linear 0.5s;
+      z-index: -1;
+    }
+
+    .menu-list {
+      .menu-item {
+        width: 100%;
+        text-align: left;
+        padding: 0;
+
+        a {
+          display: block;
+          width: 100%;
+          padding: 10px 0;
+        }
+      }
+    }
+
+    .main-box.show {
+      .nav-menu {
+        right: 0;
+      }
+
+      .resp-menu {
+        span {
+          &:nth-of-type(2) {
+            display: none;
+          }
+
+          &:nth-of-type(1) {
+            transform: rotate(45deg);
+            position: relative;
+            top: 8px;
+          }
+
+          &:nth-of-type(3) {
+            transform: rotate(-45deg);
+            position: relative;
+            top: 6px;
+          }
+        }
+      }
+    }
+  }
+  .home-banner {
+    h1 {
+      font-size: 32px;
+      line-height: 120%;
+    }
+    p {
+      font-size: 20px;
+      line-height: 120%;
+    }
+    .common-btn {
+      margin-top: 20px;
+    }
+  }
+  .partnersec {
+    padding: 20px 0;
+    .title {
+      margin-bottom: 20px;
+    }
+  }
+  .overview {
+    overflow: hidden;
+    .overviewbox {
+      flex-wrap: wrap;
+    }
+    .left,
+    .right {
+      width: 100%;
+    }
+    .desc {
+      margin-top: 10px;
+      color: #333;
+    }
+  }
+  .objective {
+    .objectivelist {
+      margin-top: 20px;
+    }
+    .objectiveitem {
+      width: 47%;
+      img {
+        width: 100%;
+      }
+    }
+  }
+  .why-attend {
+    .attendlist {
+      margin-top: 20px;
+    }
+    .attenditem {
+      width: 31%;
+    }
+  }
+  .who-attend {
+    .whoattendlist {
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .whoattenditem {
+      width: 100%;
+      .descbox {
+        bottom: 1%;
+      }
+    }
+    .desc {
+      min-height: auto;
+    }
+  }
+  .program-schedule {
+    .item {
+      width: 32%;
+      flex: auto;
+
+      .img-wrapper {
+        width: 100%;
+        border-radius: 10px 10px 0 0;
+      }
+
+      .content-wrapper {
+        width: 100%;
+      }
+
+      p {
+        margin-top: 20px;
+      }
+      .popup {
+        flex-direction: column;
+      }
+      .text {
+        font-size: 20px;
+      }
+      .heading {
+        font-size: 28px;
+        line-height: 120%;
+      }
+      .tbd,
+      .date {
+        font-size: 16px;
+        line-height: 120%;
+      }
+    }
+  }
+  .we-offer {
+    .heading-wrapper {
+      margin-bottom: 20px;
+    }
+    .listitem {
+      width: 46%;
+    }
+  }
+  .program-offer {
+    .tabdata {
+      margin-top: 20px;
+      position: initial;
+      border-radius: 0;
+    }
+    .tabs {
+      position: initial;
+      padding: 0;
+      flex-wrap: nowrap;
+      overflow-y: auto;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    .tab {
+      min-width: fit-content;
+    }
+    .tab-content {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .descsec {
+      top: 0;
+    }
+    .maintitle {
+      font-size: 20px;
+    }
+  }
+  .speaker {
+    .items {
+      margin-top: 20px;
+    }
+    .item {
+      width: 31%;
+    }
+  }
+  .faq-sec {
+    .faq-content {
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .faq-left,
+    .faq-right {
+      width: 100%;
+    }
+  }
+  .partner-support {
+    .mainbox {
+      gap: 20px;
+    }
+  }
+}
+@media screen and (max-width: 767px) {
+  .objective {
+    .objectiveitem {
+      width: 100%;
+    }
+    .desc {
+      min-height: auto;
+    }
+  }
+  .why-attend {
+    .attenditem {
+      width: 100%;
+    }
+  }
+  .who-attend {
+    .title {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+  }
+  .program-schedule {
+    .bg-img {
+      display: none;
+    }
+
+    .item {
+      width: 49%;
+      padding: 30px 15px;
+
+      .popup {
+        top: 0;
+        bottom: 0;
+        width: 95%;
+        max-height: 60vh;
+        height: max-content;
+        box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.2);
+        flex-direction: column;
+        row-gap: 30px;
+      }
+
+      &:hover {
+        .popup {
+          height: max-content;
+        }
+      }
+
+      .content-wrapper {
+        padding: 15px;
+      }
+
+      .img-wrapper {
+        display: flex;
+        display: none;
+      }
+
+      .text {
+        font-size: 22px;
+        line-height: 30px;
+        margin-top: 15px;
+      }
+    }
+  }
+  .we-offer {
+    .listitem {
+      width: 100%;
+    }
+  }
+  .program-offer {
+    .tab-content {
+      min-height: 200px;
+      .imgsec {
+        max-height: 200px;
+        // display: none;
+        img {
+          object-fit: cover;
+          width: auto;
+        }
+      }
+    }
+  }
+  .speaker {
+    .item {
+      width: 100%;
+    }
+  }
+  .footer-div {
+    img {
+      width: 100%;
+    }
+    .footer-row {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+
+      .col-50 {
+        max-width: 100%;
+        text-align: center;
+        .social-info {
+          ul {
+            justify-content: center;
+            width: 100%;
+          }
+        }
+      }
+
+      .h1 {
+        text-align: center;
+        font-size: 20px;
+      }
+
+      .h3 {
+        text-align: center;
+      }
+
+      .Contact-info {
+        text-align: center;
+        font-size: 16px;
+      }
+
+      .footer-logo {
+        max-width: 25rem;
+        margin: 0 auto 2.5rem;
+      }
+    }
+  }
+}
+@media screen and (max-width: 599px) {
+}
