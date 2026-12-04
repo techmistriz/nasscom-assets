@@ -1,0 +1,1748 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>nasscom | The trade association of Indian IT BPM industry</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="assets/images/Fav-icon-White-new.png">
+    <title>nasscom | The trade association of Indian IT BPM industry</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick-theme.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/homestyle.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style-destop.css">
+    
+    <!-- <link rel="stylesheet" href="assets/css/style-mobile.css"> -->
+</head>
+
+
+<style>
+    section a {
+        text-decoration: none;
+    }
+</style>
+
+<body class="nwhome">
+
+    <section class="cookies-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-1">
+                    <div class="cookies-image">
+                        <img src="assets/images/gif-cookies.gif" alt="gif-cookies" width="100%">
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="cookies-content">
+                        <p><b>Cookies</b></p>
+                        <p>We use cookies to enable essential website functionality, improve your browsing experience,
+                            and analyze site usage. You can manage your cookie preferences at any time through Cookie
+                            Settings or your browser settings. View <a href="#">Privacy Statement</a> | <a
+                                href="#">Cookies Classification</a></p>
+                        <div class="cookies-ratio">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+                                <label class="form-check-label" for="switchCheckDefault">Essential cookies</label>
+                            </div>
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" role="switch" id="switchCheckChecked"
+                                    checked>
+                                <label class="form-check-label" for="switchCheckChecked">Non-essential cookies
+                                    (Site24x7, Clarity)</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="cookies-button">
+                        <a href="#" class="cookies-accept">ACCEPT ALL</a>
+                        <a href="#" class="cookies-reject">REJECT ALL</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <header class="header_home">
+        <div class="container">
+            <div class="row">
+                <div class="top-head">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="mainlogo">
+                                <a href="/">
+                                    <img src="assets/images/Logo-White.svg" alt="">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-md-9">
+                            <div class="mainmenu">
+                                <ul>
+                                    <li class="nav_hasdropdown">
+                                        <a href="membership.html">membership</a>
+                                        <ul class="nav_submenu">
+                                            <li><a href="membership.html">Membership Details </a></li>
+                                            <li><a href="membership_form_single.html">Become a Member </a></li>
+                                            <li><a href="regional.html">Regional Council Members</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav_hasdropdown">
+                                        <a href="#">focus areas</a>
+                                        <ul class="nav_submenu focus-nav-submenu">
+                                            <li class="nav_hasdropdown"><a href="#">Deep Tech</a></li>
+                                            <li class="nav_hasdropdown market-industry-parent">
+                                                <a href="#">Market & Industry</a>
+                                                <ul class="nav_submenu market-industry-dropdown">
+                                                    <li><a href="global-trade-dev.html" target="_blank">Global Trade
+                                                            Dev</a></li>
+                                                    <li><a href="sme-landscape.html" target="_blank">SME Landscape</a>
+                                                    </li>
+                                                    <li><a href="gcc.html" target="_blank">GCC</a></li>
+                                                    <li><a href="engineering-rd.html" target="_blank">Engineering
+                                                            R&D</a></li>
+                                                    <li><a href="bpm.html" target="_blank">BPM</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav_hasdropdown"><a href="#">Diversity & Inclusion</a></li>
+                                            <li class="nav_hasdropdown"><a href="#">Talent</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="perspectives.html">perspectives</a></li>
+                                    <li><a href="voices-grid.html">voices</a></li>
+                                    <li><a href="policy.html">policy advocacy</a></li>
+                                    <li><a href="events.html">events & awards</a></li>
+                                </ul>
+                            </div>
+                            <div class="hamburger_icon">
+                                <a class="toggle_icon on" href="">
+                                    <img src="assets/images/lucide_menu.svg">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom-head bottom_header_menu">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="leftmenu">
+                                <ul>
+                                    <li><a href="about-us.html">ABOUT US</a></li>
+                                    <li><a href="people.html">people of nasscom</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="rightblock fordesk">
+                                <div class="rightmenu">
+                                    <ul>
+                                        <li><a href="reach-us.html">reach us</a></li>
+                                        <li><a href="media-and-press.html">media & press</a></li>
+                                        <li><a href="membership.html">become a member</a></li>
+                                        <!-- <li><a href="https://www.nasscomfoundation.org/" target="_blank">Foundation</a> -->
+                                        </li>
+                                        <li><a href="career.html">careers</a></li>
+                                    </ul>
+                                </div>
+                                <div class="iconblock search_iconblock">
+                                    <a href="#" class="hide_element"><img src="assets/images/icon-search-home.svg"></a>
+                                    <a href="" class="search_margin">Search</a>
+                                    <a href="#">login</a>
+                                </div>
+                            </div>
+
+                            <div class="rightblock formobile">
+                                <div class="rightmenu bottom_right_menu">
+
+                                    <ul class="bottom_mobile_menu">
+                                        <li><a href="events.html">events</a></li>
+                                        <li><a href="membership.html">become a member</a></li>
+                                        <li><a href="career.html">careers</a></li>
+                                        <!-- <li><a href="https://www.nasscomfoundation.org/" target="_blank">Foundation</a></li> -->
+                                    </ul>
+                                </div>
+                                <div class="iconblock search_iconblock mobile_search_menu">
+                                    <li><a href="#" class="search_margin">Search</a></li>
+                                    <!-- <li><a href="#">login</a></li> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <div class="nsm_fix-nav-inner mobile-fix-nav-inner">
+
+        <div class="mobilemenu_logo">
+            <a href="/">
+                <img src="assets/images/Logo-White.svg" alt="Nasscom" width="100%">
+            </a>
+        </div>
+        <ul class="nsm_navbar-inner focus-navbar-inner">
+            <li><a href="#">Login</a></li>
+            <li><a href="membership.html">membership</a></li>
+            <li class="has_children focus_has_children">
+                <a href="#">focus areas</a>
+                <ul class="dropdown_menu">
+                    <li class="nav_hasdropdown"><a href="#">Deep Tech</a></li>
+                    <li class="nav_hasdropdown market-industry-parent">
+                        <a href="#">Market & Industry</a>
+                        <ul class="nav_submenu market-industry-dropdown">
+                            <li><a href="global-trade-dev.html" target="_blank">Global Trade Dev</a></li> 
+                            <li><a href="sme-landscape.html" target="_blank">SME Landscape</a></li>
+                            <li><a href="gcc.html" target="_blank">GCC</a></li>
+                            <li><a href="engineering-rd.html" target="_blank">Engineering R&D</a></li>
+                            <li><a href="bpm.html" target="_blank">BPM</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav_hasdropdown"><a href="#">Diversity & Inclusion</a></li>
+                    <li class="nav_hasdropdown"><a href="#">Talent</a></li>
+                </ul>
+            </li>
+            <li><a href="perspectives.html">perspectives</a></li>
+            <li><a href="voices-grid.html">voices</a></li>
+            <li><a href="policy.html">policy advocacy</a></li>
+            <li><a href="events.html">events & awards</a></li>
+        </ul>
+
+        <ul class="nsm_navbar-moreinner">
+            <li><a href="about-us.html">about us</a></li>
+            <li><a href="people.html">people of nasscom</a></li>
+            <li><a href="reach-us.html">reach us</a></li>
+            <li><a href="media-and-press.html">media & press</a></li>
+            <li><a href="membership.html">become a member</a></li>
+            <li><a href="career.html">careers</a></li>
+            <!-- <li><a href="https://www.nasscomfoundation.org/" target="_blank">Foundation</a></li> -->
+        </ul>
+        <div class="hamburger_icon">
+            <a class="close_icon" href="">
+                <img src="assets/images/mobilemenu_close.png" class="close_icon_image">
+            </a>
+        </div>
+    </div>
+
+    <section class="new_homepage_banner_section">
+        <div class="swiper key_initiatives_slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="home_slider_content">
+                        <div class="key_initiatives-image">
+                            <video autoplay="" muted="" loop="" playsinline="">
+                                <source src="assets/images/home-page-banner-slider-video.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="slider_video_content">
+                            <h3>Nasscom launches policy exploration projects with ISRO for Mars mission</h3>
+                            <a href="#">LEARN MORE</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="home_slider_content">
+                        <div class="key_initiatives-image">
+                            <video autoplay="" muted="" loop="" playsinline="">
+                                <source src="assets/images/home-page-banner-slider-video2.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="slider_video_content">
+                            <h3>The future of data centres is in India, and the world is looking.</h3>
+                            <a href="#">LISTEN TO THE PODCAST</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="home_slider_content">
+                        <div class="key_initiatives-image">
+                            <video autoplay="" muted="" loop="" playsinline="">
+                                <source src="assets/images/home-page-banner-slider-video3.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="slider_video_content">
+                            <h3>Vibe-Engineering, the next frontier for automotives.</h3>
+                            <a href="#">PURCHASE THE REPORT</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+        <div class="custom-arrow key-custom-prev">
+            <img src="assets/images/home-page-banner-left-arrow.png" alt="right_arrow" width="100%">
+        </div>
+        <div class="custom-arrow key-custom-next">
+            <img src="assets/images/home-page-banner-right-arrow.png" alt="left_arrow" width="100%">
+        </div>
+    </section>
+
+
+    <!-- <section class="splash-screen">
+        <div class="container">
+            <div class="row">
+                <video preload="none" autoplay="false" muted loop playsinline id="splashVideo" loading="lazy"
+                    poster="assets/images/banner-cover.jpg">
+                    <source src="assets/images/main-home-graphic.mp4" type="video/mp4" />
+                </video>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-9">
+                    <div id="demo" class="main-banner-text carousel slide" data-bs-ride="carousel" data-interval="4000">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <h2 class="tag-title animate__animated animate__bounceInRight">Industry association for
+                                    India's $245 billion technology sector.</h2>
+                            </div>
+                            <div class="carousel-item">
+                                <h2 class="tag-title animate__animated animate__bounceInRight">3,000+ members: services,
+                                    products, startups</h2>
+                            </div>
+                            <div class="carousel-item">
+                                <h2 class="tag-title animate__animated animate__bounceInRight">Empowering innovation,
+                                    entrepreneurship, and skills</h2>
+                            </div>
+                            <div class="carousel-item">
+                                <h2 class="tag-title animate__animated animate__bounceInRight">Over 3 decades of impact
+                                    and expertise in driving influence</h2>
+                            </div>
+                            <div class="carousel-item">
+                                <h2 class="tag-title animate__animated animate__bounceInRight">Delivering insights,
+                                    hosting leading events, and shaping policies</h2>
+                            </div>
+                            <div class="carousel-item">
+                                <h2 class="tag-title animate__animated animate__bounceInRight">Driving diversity,
+                                    inclusion, sustainability, and trust</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <section class="empowering-nasscom desktop-empowering-nasscom">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <h2 class="new_home_section_heading">Empowering Nasscom Members</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="videobrick new_page_videobrick">
+                        <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                            poster="assets/images/Policy-Advocacy-Holder.jpg">
+                            <source src="assets/images/Card-1-alt_Compressed.mp4" type="video/mp4" />
+                        </video>
+                        <div class="video-title">Policy Advocacy</div>
+                        <a href="https://nasscom.in/policy-advocacy" target="_blank">
+                            <div class="overlay-context">
+                                <p>Advocating for policies that drive progress, support innovation, and foster
+                                    technological advancements.  </p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+
+                    <div class="videobrick new_page_videobrick">
+                        <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                            poster="assets/images/Industry-Knowledge-Holder.jpg">
+                            <source src="assets/images/empowering-video2.mp4" type="video/mp4" />
+                        </video>
+                        <div class="video-title">Industry Knowledge</div>
+                        <a href="https://nasscom.in/perspectives " target="_blank">
+                            <div class="overlay-context">
+                                <p>Our flagship publications and insights shape agendas, empowering members with deeper
+                                    insights into India's tech industry and the global economy.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="videobrick new_page_videobrick">
+                        <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                            poster="assets/images/Skilling-and-Training.jpg">
+                            <source src="assets/images/empowering-video3.mp4" type="video/mp4" />
+                        </video>
+                        <div class="video-title">Talent</div>
+                        <a href="https://nasscom.in/talent-council " target="_blank">
+                            <div class="overlay-context">
+                                <p>opportunity for members to build future-ready tech talent through skilling,
+                                    collaboration, and innovation, driving India’s global leadership.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="videobrick new_page_videobrick">
+                        <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                            poster="assets/images/Build-Power-Connections.jpg">
+                            <source src="assets/images/empowering-video4.mp4" type="video/mp4" />
+                        </video>
+                        <div class="video-title">Build Powerful Connections</div>
+                        <a href="https://nasscom.in/events " target="_blank">
+                            <div class="overlay-context">
+                                <p>Network with global innovators, influencers, and visionaries at Nasscom events to
+                                    explore future tech, collaborate, and unlock growth opportunities.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="empowering-nasscom mobile-empowering-nasscom">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <h2 class="new_home_section_heading">Empowering Nasscom Members</h2>
+                </div>
+            </div>
+            <div class="empowering-slider swiper">
+                <div class="swiper-wrapper">
+                    <div class=" swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="videobrick new_page_videobrick">
+                            <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                                poster="assets/images/Policy-Advocacy-Holder.jpg">
+                                <source src="assets/images/Card-1-alt_Compressed.mp4" type="video/mp4" />
+                            </video>
+                            <div class="video-title">Policy Advocacy</div>
+                            <a href="https://nasscom.in/policy-advocacy" target="_blank">
+                                <div class="overlay-context">
+                                    <p>Advocating for policies that drive progress, support innovation, and foster
+                                        technological advancements.  </p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class=" swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+
+                        <div class="videobrick new_page_videobrick">
+                            <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                                poster="assets/images/Industry-Knowledge-Holder.jpg">
+                                <source src="assets/images/empowering-video2.mp4" type="video/mp4" />
+                            </video>
+                            <div class="video-title">Industry Knowledge</div>
+                            <a href="https://nasscom.in/perspectives " target="_blank">
+                                <div class="overlay-context">
+                                    <p>Our flagship publications and insights shape agendas, empowering members with
+                                        deeper
+                                        insights into India's tech industry and the global economy.</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class=" swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="videobrick new_page_videobrick">
+                            <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                                poster="assets/images/Skilling-and-Training.jpg">
+                                <source src="assets/images/empowering-video3.mp4" type="video/mp4" />
+                            </video>
+                            <div class="video-title">Talent</div>
+                            <a href="https://nasscom.in/talent-council " target="_blank">
+                                <div class="overlay-context">
+                                    <p>opportunity for members to build future-ready tech talent through skilling,
+                                        collaboration, and innovation, driving India’s global leadership.</p>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class=" swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="videobrick new_page_videobrick">
+                            <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                                poster="assets/images/Build-Power-Connections.jpg">
+                                <source src="assets/images/empowering-video4.mp4" type="video/mp4" />
+                            </video>
+                            <div class="video-title">Build Powerful Connections</div>
+                            <a href="https://nasscom.in/events " target="_blank">
+                                <div class="overlay-context">
+                                    <p>Network with global innovators, influencers, and visionaries at Nasscom events to
+                                        explore future tech, collaborate, and unlock growth opportunities.</p>
+                                </div>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="swiper-pagination empowering-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sample_quiz_section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="play_sample_quiz">
+                        <div class="play_sample_content" data-aos="fade-up" data-aos-delay="500"
+                            data-aos-duration="1000" data-aos-easing="ease-in-out">
+                            <h3>Sample quiz title comes here</h3>
+                            <p>Join us for an engaging quiz on India's dynamic tech landscape. Test your knowledge and
+                                win exciting prizes. </p>
+                            <div class="play_divider"></div>
+                            <a href="#">PLAY QUIZ</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="new-spotlight new_page_spotlight">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="new_sub_heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">Opinion highlight of the week from Nasscom</div>
+                    <h2 class="new_home_section_heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">Spotlight</h2>
+                </div>
+                <div class="col-md-12">
+                    <div class="spotlight-image">
+                        <img src="assets/images/newspotlightimage.jpg" alt="" width="100%" data-aos="fade-up"
+                            data-aos-delay="300" data-aos-duration="500" data-aos-easing="ease-in-out">
+                        <div class="spotlight-overlay news_potlight_overlay">
+                            <div class="row justify-content-center">
+                                <div class="col-md-10" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                    data-aos-easing="ease-in-out">
+                                    <h3>Nasscom-DSCI Annual Information Security Summit (AISS) 2024, Key Discussions
+                                    </h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="spotlight-context new_spotlight_context">
+                        <div class="row justify-content-center">
+                            <div class="col-md-8" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                data-aos-easing="ease-in-out">
+                                <p>AISS, an industry-led conference, is characterized by presence of a diverse set of
+                                    stakeholders, themes, sub themes, topics and sub-topics, multiple tracks, varied
+                                    session formats and plethora of activities and experiences that make up for a rich
+                                    three-day engagement and learning experience.</p><br />
+
+
+                                <p class="mb-0"><strong>Watch out for Key Discussions on:</strong></p>
+                                <ul>
+                                    <li>Regulatory Landscape & Security Compliance</li>
+                                    <li>Cyber Risk Appetite: what it means for Organizations</li>
+                                    <li>National Security Obligations behind Cyber Security</li>
+                                </ul><br />
+
+
+                                <p class="mb-0"><strong>Attend exclusive Report Launches on:</strong></p>
+                                <ul>
+                                    <li>India Cyber Threat Report 2025 – by DSCI & Seqrite</li>
+                                    <li>India's Cybersecurity Regulations in a Dynamic Environment – by DSCI & SAP</li>
+                                    <li>Reimagining Security in the era powered by Gen AI – by DSCI & nasscom</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="action-btn"><a href="#" target="_blank">GRAB YOUR PASS</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="become_member_section">
+
+        <!-- Background Video -->
+        <video autoplay muted loop playsinline preload="metadata" poster="assets/images/membership-cover.jpg">
+            <source src="assets/images/Members-BG_compressed.mp4" type="video/mp4">
+        </video>
+
+        <!-- Overlay -->
+        <div class="member-overlay"></div>
+
+        <!-- Top Content Box -->
+        <div class="member-content-box">
+
+            <span class="sub-heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                data-aos-easing="ease-in-out">
+                Be Part of India’s Tech Growth Story
+            </span>
+
+            <h2 class="section-heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                data-aos-easing="ease-in-out">
+                Become a Nasscom Member
+            </h2>
+
+            <p class="top-desc" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                data-aos-easing="ease-in-out">
+                Ready to move from exploring technology potential to creating real-world technology impact?
+            </p>
+
+            <div class="become-description" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                data-aos-easing="ease-in-out">
+                <p>
+                    With Nasscom, you don’t just witness India’s digital growth, you help shape it.
+                    Join a powerful network that brings together the entire tech ecosystem, leaders,
+                    innovators, and changemakers, working collectively to define the future of technology
+                    and drive India’s TECHADE on the global stage.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="container">
+            <!-- Cards -->
+            <div class="swiper member-slider">
+
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="member-card">
+                            <img src="assets/images/become-nasscom-slider-image1.jpg"
+                                alt="become-nasscom-slider-image1">
+
+                            <div class="card-overlay"></div>
+
+                            <div class="card-content">
+                                <h4>Shape the Future</h4>
+
+                                <p>Be at the forefront of India’s technological revolution and influence industry
+                                    direction</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="member-card">
+                            <img src="assets/images/become-nasscom-slider-image2.jpg"
+                                alt="become-nasscom-slider-image2">
+
+                            <div class="card-overlay"></div>
+
+                            <div class="card-content">
+                                <h4>Strategic Networking</h4>
+
+                                <p>Connect with industry leaders, peers, and decision-makers across the tech ecosystem
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="member-card">
+                            <img src="assets/images/become-nasscom-slider-image3.jpg"
+                                alt="become-nasscom-slider-image3">
+
+                            <div class="card-overlay"></div>
+
+                            <div class="card-content">
+                                <h4>Knowledge & Insights</h4>
+
+                                <p>Exclusive access to curated learning, research, and best practices to stay ahead</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="member-card">
+                            <img src="assets/images/become-nasscom-slider-image4.jpg"
+                                alt="become-nasscom-slider-image4">
+
+                            <div class="card-overlay"></div>
+
+                            <div class="card-content">
+                                <h4>Branding & Visibility</h4>
+
+                                <p>Showcase your organisation and amplify your presence in the industry</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="member-card">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop"
+                                alt="">
+
+                            <div class="card-overlay"></div>
+
+                            <div class="card-content">
+                                <h4>Collaboration Opportunities</h4>
+
+                                <p>
+                                    Engage in partnerships that drive innovation and business growth
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="swiper-pagination"></div>
+
+            </div>
+
+            <div class="action-btn" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                data-aos-easing="ease-in-out">
+                <a href="https://www.nasscom.in/membership" target="_blank">
+                    Become A Member
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="eventsawads_section desktop_eventsawads_section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-7">
+                    <div class="eventsawads_heading">
+                        <span data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">Be Where the Tech World Comes Together</span>
+                        <h2 class="section-heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">Events & Awards</h2>
+                        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">At Nasscom events, the industry doesn’t just gather, it
+                            evolves. Where leaders connect, ideas
+                            gain momentum, and excellence takes centre stage.</p>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="eventsawads_colum" data-aos="fade-up" data-aos-delay="300" data-aos-duration="300"
+                        data-aos-easing="ease-in-out">
+                        <video autoplay="" muted="" loop="" playsinline="">
+                            <source src="assets/images/eventsawads_section_video.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="eventsawads_content" data-aos="fade-up" data-aos-delay="500" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <h4>Nasscom Technology and Innovation Summit 2025</h4>
+                        <p>Join us in Neo-Mumbai for unparalleled tech insights, networking opportunities, and a deep
+                            dive into future innovations.</p>
+                        <a href="#">LEARN MORE</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="awardcard_grid">
+                        <img src="assets/images/eventsawads_section_image1.jpg" alt="eventsawads_section_image1"
+                            width="100%">
+                        <div class="awardcard_grid_content">
+                            <h5>AI in Healthcare Summit</h5>
+                            <h5>7–9 May 2026</h5>
+                            <p>Discover the future of medicine with AI innovations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="awardcard_grid">
+                        <img src="assets/images/eventsawads_section_image2.jpg" alt="eventsawads_section_image2"
+                            width="100%">
+                        <div class="awardcard_grid_content">
+                            <h5>Annual Tech Conference 2026</h5>
+                            <h5>20–22 September 2026</h5>
+                            <p>Join industry leaders for keynotes, networking, and workshops.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="awardcard_grid">
+                        <img src="assets/images/eventsawads_section_image3.jpg" alt="eventsawads_section_image3"
+                            width="100%">
+                        <div class="awardcard_grid_content">
+                            <h5>Global Sustainability Summit</h5>
+                            <h5>10–12 November 2026</h5>
+                            <p>Explore innovative solutions for a sustainable future.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12 awardcard_button_column">
+                    <div class="awardcard_grid_button" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <a href="https://www.nasscom.in/events" target="_blank">DISCOVER IDEAS SHAPING THE FUTURE OF
+                            TECH</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="eventsawads_section mobile_eventsawads_section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-7">
+                    <div class="eventsawads_heading">
+                        <span data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">Be Where the Tech World Comes Together</span>
+                        <h2 class="section-heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">Events & Awards</h2>
+                        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">At Nasscom events, the industry doesn’t just gather, it
+                            evolves. Where leaders connect, ideas
+                            gain momentum, and excellence takes centre stage.</p>
+                    </div>
+                </div>
+                <div class="col-md-12">
+                    <div class="eventsawads_colum" data-aos="fade-up" data-aos-delay="300" data-aos-duration="300"
+                        data-aos-easing="ease-in-out">
+                        <video autoplay="" muted="" loop="" playsinline="">
+                            <source src="assets/images/eventsawads_section_video.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="eventsawads_content" data-aos="fade-up" data-aos-delay="500" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <h4>Nasscom Technology and Innovation Summit 2025</h4>
+                        <p>Join us in Neo-Mumbai for unparalleled tech insights, networking opportunities, and a deep
+                            dive into future innovations.</p>
+                        <a href="#">LEARN MORE</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class=" eventaward-slider swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="awardcard_grid">
+                            <img src="assets/images/eventsawads_section_image1.jpg" alt="eventsawads_section_image1"
+                                width="100%">
+                            <div class="awardcard_grid_content">
+                                <h5>AI in Healthcare Summit</h5>
+                                <h5>7–9 May 2026</h5>
+                                <p>Discover the future of medicine with AI innovations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="awardcard_grid">
+                            <img src="assets/images/eventsawads_section_image2.jpg" alt="eventsawads_section_image2"
+                                width="100%">
+                            <div class="awardcard_grid_content">
+                                <h5>Annual Tech Conference 2026</h5>
+                                <h5>20–22 September 2026</h5>
+                                <p>Join industry leaders for keynotes, networking, and workshops.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">
+                        <div class="awardcard_grid">
+                            <img src="assets/images/eventsawads_section_image3.jpg" alt="eventsawads_section_image3"
+                                width="100%">
+                            <div class="awardcard_grid_content">
+                                <h5>Global Sustainability Summit</h5>
+                                <h5>10–12 November 2026</h5>
+                                <p>Explore innovative solutions for a sustainable future.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination empowering-pagination"></div>
+            </div>
+
+            <div class="col-md-12 awardcard_button_column">
+                <div class="awardcard_grid_button" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <a href="https://www.nasscom.in/events" target="_blank">DISCOVER IDEAS SHAPING THE FUTURE OF
+                        TECH</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="meet_the_council from_nasscom_section" id="council">
+        <div class="container container_section">
+            <div class="row justify-content-center">
+                <div class="col-md-9">
+                    <div class="meet-the-council-heading">
+                        <span data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">Key highlights of our communication that matters to
+                            you.</span>
+                        <h2 class="section-heading" data-aos="fade-up" data-aos-delay="400" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">From Nasscom</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper meet_the_council_slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="container">
+                            <div class="row council_row">
+                                <div class="col-md-5 tablet-full-width">
+                                    <div class="slider_video_content" data-aos="fade-up" data-aos-delay="300"
+                                        data-aos-duration="500" data-aos-easing="ease-in-out">
+                                        <h4>Scaling Success: A BPM Leadership Story | Invensis</h4>
+                                        <p><b>WEEKLY FEATURE</b> <br> This week we feature Gopinath Gulipalli of
+                                            Invensis Technologies discussing why the Business Process Management (BPM)
+                                            sector is a premier career choice.</p>
+                                        <b class="takeaways">KEY TAKEAWAYS</b>
+                                        <ul class="takeaways">
+                                            <li>Professional Growth: The industry offers a trajectory from team
+                                                leadership to managing large-scale, multi-million dollar global
+                                                operations.</li>
+                                            <li>Career Versatility: Roles span process consulting, automation,
+                                                operations, and stakeholder management.</li>
+                                            <li>Core Competencies: Success in the fast-paced BPM environment
+                                                requires strategic problem-solving, strong communication, adaptability,
+                                                and leadership.</li>
+                                        </ul>
+                                        <a href="#">READ MORE</a>
+                                    </div>
+                                </div>
+                                <div class="col-md-7 tablet-full-width">
+                                    <div class="slider-image-wrap" data-aos="fade-up" data-aos-delay="300"
+                                        data-aos-duration="500" data-aos-easing="ease-in-out">
+                                        <video autoplay="" muted="" loop="" playsinline="">
+                                            <source src="assets/images/from-nasscom-slider-video1.mp4" type="video/mp4">
+                                        </video>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="container">
+                            <div class="row council_row">
+                                <div class="col-md-5 tablet-full-width">
+                                    <div class="slider_video_content" data-aos="fade-up" data-aos-delay="300"
+                                        data-aos-duration="500" data-aos-easing="ease-in-out">
+                                        <h4>Scaling Success: A BPM Leadership Story | Invensis</h4>
+                                        <p><b>WEEKLY FEATURE</b> <br> This week we feature Gopinath Gulipalli of
+                                            Invensis Technologies discussing why the Business Process Management (BPM)
+                                            sector is a premier career choice.</p>
+                                        <b class="takeaways">KEY TAKEAWAYS</b>
+                                        <ul class="takeaways">
+                                            <li>Professional Growth: The industry offers a trajectory from team
+                                                leadership to managing large-scale, multi-million dollar global
+                                                operations.</li>
+                                            <li>Career Versatility: Roles span process consulting, automation,
+                                                operations, and stakeholder management.</li>
+                                            <li>Core Competencies: Success in the fast-paced BPM environment
+                                                requires strategic problem-solving, strong communication, adaptability,
+                                                and leadership.</li>
+                                        </ul>
+                                        <a href="#">READ MORE</a>
+                                    </div>
+                                </div>
+                                <div class="col-md-7 tablet-full-width">
+                                    <div class="slider-image-wrap" data-aos="fade-up" data-aos-delay="300"
+                                        data-aos-duration="500" data-aos-easing="ease-in-out">
+                                        <video autoplay="" muted="" loop="" playsinline="">
+                                            <source src="assets/images/from-nasscom-slider-video1.mp4" type="video/mp4">
+                                        </video>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="custom-arrow custom-prev">
+                <img src="assets/images/right_arrow.png" alt="right_arrow" width="100%">
+            </div>
+            <div class="custom-arrow custom-next">
+                <img src="assets/images/left_arrow.png" alt="left_arrow" width="65%">
+            </div>
+            <!-- <hr class="meet_the_line"> -->
+        </div>
+    </section>
+
+    <section class="ecosystem_section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="ecosystem_heading">
+                        <span data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">Lorem ipsum dolor sit amet</span>
+                        <h2 class="section-heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">Enabling a Safer Digital Ecosystem</h2>
+                        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">In a digital-first world, cybersecurity is no longer optional,
+                            it’s foundational to trust.
+                            Every transaction, interaction, and innovation depends on systems that are secure,
+                            resilient, and reliable. Data Security Council of India (DSCI) works at the intersection of
+                            technology, policy, and collaboration to help build a safer, trusted digital ecosystem,
+                            where innovation can thrive without compromise.</p>
+                        <a href="#" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">EXPLORE OUR IMPACT</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="swiper ecosystem-slider">
+                    <div class="swiper-wrapper">
+
+                        <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">
+                            <a href="https://www.techsagar.in/" target="_blank">
+                                <div class="ecosystem_grid_card">
+                                    <img src="assets/images/ecosystem-slider-image1.jpg" alt="cybersecurity-research"
+                                        width="100%">
+                                    <div class="ecosystem_card_content">
+                                        <h5 data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">TECH SAGAR</h5>
+                                        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">TechSagar unlocks India’s cyber tech
+                                            landscape, helping you discover the
+                                            right
+                                            partners, solutions, and opportunities to drive innovation.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">
+                            <a href="https://www.dsci.in/content/csr-cyber" target="_blank">
+                                <div class="ecosystem_grid_card">
+                                    <img src="assets/images/ecosystem-slider-image2.jpg" alt="cybersecurity-research"
+                                        width="100%">
+                                    <div class="ecosystem_card_content">
+                                        <h5 data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">CSR CYBER</h5>
+                                        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">The DSCI is empowering the next generation
+                                            with skills to build a secure,
+                                            privacy-first digital future. Through initiatives like CyberShikshaa, Cyber
+                                            Vaahini, and...</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">
+                            <a href="https://www.dsci.in/content/threat-intelligence-and-research-tir" target="_blank">
+                                <div class="ecosystem_grid_card">
+                                    <img src="assets/images/ecosystem-slider-image3.jpg" alt="cybersecurity-research"
+                                        width="100%">
+                                    <div class="ecosystem_card_content">
+                                        <h5 data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">THREAT INTELLIGENCE & RESEARCH</h5>
+                                        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">As cyber threats grow smarter; security needs
+                                            to stay one step ahead. Through
+                                            Threat Intelligence & Research (TIR), DSCI is building advanced capabilities
+                                            to
+                                            detect...</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="swiper-slide" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                            data-aos-easing="ease-in-out">
+                            <a href="#">
+                                <div class="ecosystem_grid_card">
+                                    <img src="assets/images/ecosystem-slider-image1.jpg" alt="cybersecurity-research"
+                                        width="100%">
+                                    <div class="ecosystem_card_content">
+                                        <h5 data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">TECH SAGAR</h5>
+                                        <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                                            data-aos-easing="ease-in-out">TechSagar unlocks India’s cyber tech
+                                            landscape, helping you discover the
+                                            right
+                                            partners, solutions, and opportunities to drive innovation.</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stayinform stayinform_section">
+        <div class="stayinform_video">
+            <video autoplay muted loop playsinline preload="metadata">
+                <source src="assets/images/stayinform-background-image.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="container stayinform_container">
+            <div class="row">
+                <div class="col-md-12">
+                    <span data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">Insights, advocacy, and key updates from Nasscom</span>
+                    <h2 class="section-heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">Stay Informed</h2>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <a href="#">
+                        <div class="staycard">
+                            <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                                poster="assets/images/stay-informed-cover-one.jpg">
+                                <source src="assets/images/insights-and-publications.mp4" type="video/mp4" />
+                            </video>
+                            <h3>Insights and Publications</h3>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <a href="#">
+                        <div class="staycard">
+                            <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                                poster="assets/images/stay-informed-cover-two.jpg">
+                                <source src="assets/images/policy-advocacy.mp4" type="video/mp4" />
+                            </video>
+                            <h3>Policy Advocacy</h3>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <a href="voices-grid.html">
+                        <div class="staycard">
+                            <video preload="none" autoplay="false" muted loop playsinline loading="lazy"
+                                poster="assets/images/stay-informed-cover-three.jpg">
+                                <source src="assets/images/press-updates.mp4" type="video/mp4" />
+                            </video>
+                            <h3>Nasscom Voices</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="latest-events latest_events_section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-9">
+                    <span data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">Insights, advocacy, and key updates from Nasscom</span>
+                    <h2 class="section-heading" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                        data-aos-easing="ease-in-out">Powering India’s AI & Deeptech Revolution</h2>
+                    <p data-aos="fade-up" data-aos-delay="300" data-aos-duration="500" data-aos-easing="ease-in-out">
+                        Nasscom brings together the best of AI, deeptech, and startups to build a future-ready
+                        innovation
+                        ecosystem. Through Nasscom AI and Deeptech initiatives, we empower innovators, enterprises, and
+                        startups to build, scale, and lead, bridging cutting-edge technology, capital, and policy. From
+                        strengthening AI capabilities to accelerating world-class Deeptech startups, we’re shaping India
+                        into a global powerhouse of next-gen innovation.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+                    <div class="card-block">
+                        <div class="lt-eventcard new_lt_eventcard" style="background:
+                                linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                                url('assets/images/deeptech-revolution-section-image1.jpg');
+                                background-size: cover;
+                                background-position: center;">
+                        </div>
+
+                        <a href="https://nasscom.in/ai/" target="_blank">
+                            <div class="lt-eventcontext">
+                                <p>Nasscom Technology Confluence 2024 brings together industry leaders, innovators, and
+                                    policymakers to explore the latest advancements in emerging technologies. Join us
+                                    for insightful sessions, networking opportunities, and a roadmap to shape the future
+                                    of India's tech landscape.</p>
+                            </div>
+                        </a>
+
+                        <div class="down-context animate__animated">
+                            <h2>Nasscom AI</h2>
+                            <h6>The voice of India’s AI ecosystem,</h6>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300" data-aos-duration="500"
+                    data-aos-easing="ease-in-out">
+
+                    <div class="card-block">
+                        <div class="lt-eventcard new_lt_eventcard" style="background:
+                                linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                                url('assets/images/deeptech-revolution-section-image2.jpg');
+                                background-size: cover;
+                                background-position: center;">
+                        </div>
+
+                        <a href="https://nasscom.in/deeptech/" target="_blank">
+                            <div class="lt-eventcontext">
+                                <p>Nasscom Design & Engineering Summit 2025 unites visionaries and experts to redefine
+                                    innovation at the intersection of design and technology. Dive into transformative
+                                    ideas, cutting-edge solutions, and the future of engineering excellence.</p>
+                            </div>
+                        </a>
+
+                        <div class="down-context">
+                            <h2>Nasscom Deeptech</h2>
+                            <h6>Priming India’s deeptech ecosystem</h6>
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+                <!-- <div class="col-md-6">
+                    <div class="card-block">
+                        <div class="lt-eventcard"
+                            style="background-image:url(assets/images/Nasscom-Future-Forge-2025.jpg);">
+                        </div>
+
+                        <a href="#">
+                            <div class="lt-eventcontext">
+                                <p>Deep Tech is revolutionizing industries—from combating climate change to transforming
+                                    healthcare. With India's scientific talent and thriving startup ecosystem, Nasscom
+                                    is driving innovation to position the country as a global leader in deep tech.</p>
+                            </div>
+                        </a>
+
+                        <div class="down-context">
+                            <h2>Nasscom Future Forge 2025</h2>
+                            <h6>05-11 Jan 2025</h6>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card-block">
+                        <div class="lt-eventcard"
+                            style="background-image:url(assets/images/Smart-Manufacturing-Research-Conclave-25.jpg);">
+                        </div>
+
+                        <a href="#">
+                            <div class="lt-eventcontext">
+                                <p>Join industry leaders, tech experts, and innovators as we bridge the gap between
+                                    cutting-edge research and real-world applications in manufacturing.</p>
+                            </div>
+                        </a>
+
+                        <div class="down-context">
+                            <h2>Smart Manufacturing Research Conclave, 25</h2>
+                            <h6>22-24 Feb 2025</h6>
+                        </div>
+                    </div>
+
+                </div> -->
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="nsm_footer-homepage new_homepage_footer">
+        <div class="container pb-5">
+            <div class="row align-items-end pb-4">
+                <div class="col-md-6">
+                    <div class="footer_logo home_footer_logo">
+                        <img src="assets/images/Logo-White.svg" alt="" width="100%">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="nsm_footer-social">
+                        <a href="https://www.youtube.com/NasscomVideos" target="_blank"><img
+                                src="assets/images/mdi_youtube-footer.svg" class="youtub_icon"></a>
+                        <a href="https://x.com/nasscom" target="_blank"><img
+                                src="assets/images/prime_twitter-footer.svg" class="twitternass"></a>
+                        <a href="https://www.instagram.com/nasscom_in/" target="_blank"> <img
+                                src="assets/images/ri_instagram-fill-footer.svg"></a>
+                        <a href="https://www.linkedin.com/company/nasscom-india/" target="_blank"><img
+                                src="assets/images/mdi_linkedin-footer.svg"></a>
+                        <a href="https://www.facebook.com/nasscomOfficial/" target="_blank"> <img
+                                src="assets/images/fe_facebook-footer.svg"></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- <div class="row customcontain">
+                <div class="col-md-12">
+                    <div class="scroll-footerslider">
+                        <div class="item">
+                            <div class="nsm_withimage-block nsm_block_footer">
+                                <img src="assets/images/footer-dummy-image.png" width="100%">
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="nsm_withtext-block widget-reddark nsm_block_footer">
+                                <div class="nsm_desc">Indian IT industry is powering key services–healthcare, banking, insurance, supply chains, telecom, internet & more in this crisis. Our employees are amongst India’s unsung heroes & as an industry we applaud their commitment & contribution. Indian IT industry is powering key services–healthcare, banking, insurance, supply chains, telecom, internet & more in this crisis. Our employees are amongst India’s unsung heroes & as an industry we applaud their commitment & contribution.</div>
+                                <div class="nsm_detail">
+                                    <div class="label">@nasscom</div>
+                                    <div class="date">20 Mar, 2023</div>
+                                </div>
+                            </div> 
+                        </div>
+                        <div class="item">
+                            <div class="nsm_withimage-block nsm_block_footer">
+                                <img src="assets/images/footer-dummy-image.png" width="100%">
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="nsm_withtext-block widget-reddark nsm_block_footer">
+                                <div class="nsm_desc">Indian IT industry is powering key services–healthcare, banking, insurance, supply chains, telecom, internet & more in this crisis. Our employees are amongst India’s unsung heroes & as an industry we applaud their commitment & contribution.</div>
+                                <div class="nsm_detail">
+                                    <div class="label">@nasscom</div>
+                                    <div class="date">20 Mar, 2023</div>
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-3">
+                    <h3 class="hastagfooter">#TechCredibleIndia</h3>
+                </div>
+                <div class="col-md-9">
+                    <div class="footer_links">
+                        <a href="#">MEMBERSHIP</a>
+                        <a href="#"> CAREERS </a>
+                        <a href="#"> REACH US</a>
+                        <a href="#"> PRIVACY & DATA POLICY</a>
+                        <!-- <a href="#">Refund & Cancellation Policy</a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </footer>
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.9/slick.min.js"></script>
+    <script src="assets/js/my-script.js"></script>
+    <script src="assets/js/homescript.js"></script>
+    <script src="assets/js/mycustom.js"></script>
+    
+
+
+
+    <script>
+        $('.has_children').on('click', function () {
+            $(this).toggleClass("bold");
+            $(this).children(".dropdown_menu").slideToggle(280);
+        });
+
+        $('.dropdown_menu li').on('click', function () {
+            $(this).toggleClass("active");
+        });
+    </script>
+
+
+
+    <script>
+
+        $(".hamburger_icon .toggle_icon").click(function (e) {
+            e.preventDefault();
+            $(this).toggleClass("on");
+            $(".nsm_fix-nav-inner").slideDown("slow");
+        });
+
+        $(".hamburger_icon .close_icon").click(function (e) {
+            e.preventDefault();
+            $(this).toggleClass("on");
+            $(".nsm_fix-nav-inner").slideUp("fast");
+        });
+    </script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper('.meet_the_council_slider', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            speed: 1200, // 1.2 second animation
+            autoplay: {
+                delay: 10000,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true, // Hover par slider hold hoga
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            }
+        });
+
+        // Custom arrows
+        document.querySelector('.custom-prev').addEventListener('click', function () {
+            swiper.slidePrev();
+        });
+
+        document.querySelector('.custom-next').addEventListener('click', function () {
+            swiper.slideNext();
+        });
+
+    </script>
+
+    <script>
+        var swiper4 = new Swiper('.key_initiatives_slider', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: true,
+            speed: 1200, // 1.2 second animation
+            autoplay: {
+                delay: 9000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+
+
+        });
+
+        // ⭐ Custom arrows (unique)
+        document.querySelector('.key-custom-prev').addEventListener('click', function () {
+            swiper4.slidePrev();
+        });
+
+        document.querySelector('.key-custom-next').addEventListener('click', function () {
+            swiper4.slideNext();
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".member-slider", {
+            slidesPerView: 4,
+            spaceBetween: 20,
+            loop: true,
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 1,
+                },
+
+                576: {
+                    slidesPerView: 2,
+                },
+
+                992: {
+                    slidesPerView: 4,
+                }
+            }
+        });
+    </script>
+
+    <script>
+        var swiper = new Swiper(".ecosystem-slider", {
+            slidesPerView: 3,
+            spaceBetween: 20,
+            loop: true,
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 1,
+                },
+
+                576: {
+                    slidesPerView: 2,
+                },
+
+                992: {
+                    slidesPerView: 3,
+                }
+            }
+        });
+    </script>
+
+    <script>
+        var swiper = new Swiper(".empowering-slider", {
+            slidesPerView: 3,
+            spaceBetween: 20,
+            loop: true,
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 1,
+                },
+
+                576: {
+                    slidesPerView: 2,
+                },
+
+                992: {
+                    slidesPerView: 3,
+                }
+            }
+        });
+    </script>
+
+    <script>
+        var swiper = new Swiper(".eventaward-slider", {
+            slidesPerView: 3,
+            spaceBetween: 20,
+            loop: true,
+
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            breakpoints: {
+                0: {
+                    slidesPerView: 1,
+                },
+
+                576: {
+                    slidesPerView: 2,
+                },
+
+                992: {
+                    slidesPerView: 3,
+                }
+            }
+        });
+    </script>
+
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 500,
+            easing: 'ease-in-out',
+            once: true
+        });
+    </script>
+
+    <script>
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                document.querySelector('.cookies-section').classList.add('show');
+            }, 300);
+        });
+    </script>
+
+    <!-- <script>
+        document.querySelectorAll('.market-industry-parent > a').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+
+                const parent = this.closest('.market-industry-parent');
+
+                parent.classList.toggle('showdrop');
+            });
+        });
+    </script> -->
+
+    <script>
+        document.querySelectorAll(
+            '.market-industry-dropdown > li > a'
+        ).forEach(function (link) {
+
+            link.addEventListener('click', function (e) {
+
+                e.stopPropagation();
+
+                // Sabhi se active remove
+                document.querySelectorAll(
+                    '.market-industry-dropdown > li > a'
+                ).forEach(function (item) {
+                    item.classList.remove('active-submenu');
+                });
+
+                // Clicked link ko active
+                this.classList.add('active-submenu');
+
+            });
+
+        });
+    </script>
+
+    <script>
+        document.querySelectorAll('.dropdown_menu > li > a').forEach(function (link) {
+            link.addEventListener('click', function () {
+
+                document.querySelectorAll('.dropdown_menu > li > a')
+                    .forEach(function (item) {
+                        item.classList.remove('active-submenu');
+                    });
+
+                this.classList.add('active-submenu');
+            });
+        });
+    </script>
+
+    <!-- <script>
+        $(document).ready(function () {
+
+            
+            if (window.innerWidth >= 992) {
+
+                $(".nav_hasdropdown").on("mouseenter", function () {
+                    $(this).addClass("showdrop");
+                });
+
+                $(".nav_hasdropdown").on("mouseleave", function () {
+                    $(this).removeClass("showdrop");
+                });
+
+            }
+
+            
+            $(document).on("click", ".market-industry-parent > a", function (e) {
+
+                if (window.innerWidth < 992) {
+
+                    e.preventDefault();
+                    e.stopImmediatePropagation();
+
+                    var parent = $(this).parent(".market-industry-parent");
+
+                    if (parent.hasClass("showdrop")) {
+                        parent.removeClass("showdrop");
+                    } else {
+                        parent.addClass("showdrop");
+                    }
+
+                }
+
+            });
+
+        });
+    </script> -->
+
+    <!-- <script>
+        
+(function () {
+    function initMainMenu() {
+        const menus = document.querySelectorAll(".mainmenu > ul > li");
+
+        console.log("Main menu items found:", menus.length);
+
+        menus.forEach(function (menu) {
+            menu.addEventListener("mouseenter", function () {
+                this.classList.add("showdrop");
+                console.log("Hover detected:", this);
+            });
+
+            menu.addEventListener("mouseleave", function () {
+                this.classList.remove("showdrop");
+            });
+        });
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initMainMenu);
+    } else {
+        initMainMenu();
+    }
+})();
+
+    </script> -->
+
+
+</body>
+
+</html>
