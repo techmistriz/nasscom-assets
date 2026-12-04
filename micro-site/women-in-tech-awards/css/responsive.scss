@@ -1,0 +1,513 @@
+@media screen and (max-width: 1199px) {
+  .container {
+    padding: 0 20px;
+  }
+  .header-menu {
+    .nav-flex {
+      padding: 10px 0;
+      .menu-items {
+        .resp-toggle {
+          display: block;
+          width: 36px;
+          height: 36px;
+          background: #c23630;
+          border-radius: 5px;
+          padding: 10px 8px;
+          cursor: pointer;
+          span {
+            display: block;
+            width: 100%;
+            height: 2px;
+            background: #fff;
+            &:nth-of-type(2) {
+              margin: 5px 0;
+            }
+          }
+        }
+        ul {
+          position: fixed;
+          width: 100%;
+          height: 100%;
+          overflow: auto;
+          top: 0;
+          right: -260px;
+          max-width: 260px;
+          background: linear-gradient(102.1deg, #c23630 23.95%, #581212 92.33%);
+          padding-top: 60px;
+          transition: all linear 0.5s;
+          flex-direction: column;
+          color: #ffffff;
+          //   display: none;
+          &.show {
+            // display: block;
+            right: 0;
+          }
+          .close {
+            width: 30px;
+            height: 30px;
+            background: #fff;
+            border-radius: 50%;
+            display: block;
+            opacity: 1;
+            font-size: 18px;
+            text-align: center;
+            line-height: 28px;
+            font-weight: 300;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            cursor: pointer;
+          }
+          li {
+            padding: 0;
+            width: 100%;
+            text-align: left;
+            a {
+              color: #fff;
+              display: block;
+              padding: 10px 20px;
+              font-size: 18px;
+              font-weight: 300;
+              line-height: 1.5;
+            }
+          }
+        }
+      }
+    }
+  }
+  .banner-sec {
+    height: auto;
+    .container {
+      .banner-txt {
+        width: 50%;
+      }
+      .banner-ryt-img {
+        width: 45%;
+      }
+      .partner-sec {
+        ul {
+          li {
+            img {
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+  .partner-sec {
+    ul {
+      li {
+        img {
+          width: 100%;
+        }
+      }
+    }
+  }
+  .milestone {
+    .main-box {
+      .items-sec {
+        .item {
+          img {
+            width: 100%;
+          }
+          .text-sec {
+            left: 0;
+            .txt-box {
+              max-width: 170px;
+              .date {
+                margin: 0;
+              }
+            }
+            img {
+              width: auto;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 1023px) {
+  .banner-sec {
+    .container {
+      .banner-txt {
+        .upper-txt {
+          padding-bottom: 10px;
+          .big-txt {
+            font-size: 36px;
+            line-height: 40px;
+          }
+          .sm-txt {
+            font-size: 32px;
+            line-height: 36px;
+          }
+        }
+        .bottom-txt {
+          padding-top: 10px;
+          .title {
+            font-size: 28px;
+            line-height: 32px;
+            span {
+              font-size: 38px;
+              line-height: 40px;
+            }
+          }
+          .txt {
+            font-size: 18px;
+            line-height: 22px;
+          }
+        }
+      }
+      .banner-ryt-img {
+        img {
+          width: 100%;
+        }
+      }
+    }
+    .container {
+      .partner-sec {
+        ul {
+          justify-content: center;
+          li {
+            width: 28%;
+          }
+        }
+      }
+    }
+  }
+  .partner-sec {
+    ul {
+      li {
+        width: 40%;
+        &:nth-of-type(2) {
+          img {
+            width: auto;
+          }
+        }
+      }
+    }
+  }
+  .about-award {
+    .container {
+      .item-box {
+        align-items: flex-start;
+        overflow: hidden;
+        &:before {
+          display: none;
+        }
+        &:after {
+          display: none;
+        }
+        .left {
+          padding-top: 20px;
+        }
+      }
+    }
+  }
+  .award-categories {
+    ul {
+      li {
+        flex-wrap: wrap;
+        .img-sec {
+          width: 100%;
+          margin-bottom: 20px;
+        }
+        .txt-sec {
+          width: 100%;
+        }
+        &:nth-child(even) {
+          .img-sec {
+            order: 1;
+          }
+          .txt-sec {
+            order: 2;
+          }
+        }
+      }
+    }
+  }
+  .milestone {
+    .main-box {
+      .items-sec {
+        .item {
+          width: 50%;
+        }
+      }
+    }
+  }
+  .faq {
+    .faq-box {
+      flex-wrap: wrap;
+      .list-items {
+        width: 100%;
+        li {
+          &:first-of-type {
+            border-top: 0;
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 767px) {
+  .heading {
+    font-size: 32px;
+    line-height: 36px;
+    margin-bottom: 10px;
+  }
+  .banner-sec {
+    // height: calc(100vh - 10px);
+    padding-top: 70px;
+    &:after {
+      display: none;
+    }
+    &:before {
+      display: none;
+    }
+    .container {
+      position: static;
+      justify-content: center;
+      .banner-txt {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+        .upper-txt {
+          border-image-source: none;
+          border-bottom: 1px solid #cccccc;
+        }
+      }
+      .banner-ryt-img {
+        width: 100%;
+        text-align: center;
+        overflow: hidden;
+        &:before {
+          display: none;
+        }
+        img {
+          width: auto;
+        }
+      }
+      .partner-sec {
+        position: relative;
+        ul {
+          li {
+            margin: 10px 0;
+            width: 60%;
+          }
+        }
+      }
+    }
+    .banner-img {
+      display: none;
+    }
+  }
+  .partner-sec {
+    margin: 0;
+    ul {
+      flex-wrap: wrap;
+      li {
+        width: 100%;
+        border: 1px solid #cccccc;
+        margin: 20px 0;
+        padding: 10px;
+        span {
+          font-size: 18px;
+          line-height: 20px;
+          margin-bottom: 10px;
+        }
+      }
+    }
+  }
+  .overview {
+    padding: 20px 0;
+    p {
+      font-size: 16px;
+      line-height: 20px;
+    }
+  }
+  .about-award {
+    .container {
+      .item-box {
+        flex-wrap: wrap;
+        .left {
+          width: 100%;
+          order: 2;
+          padding: 10px;
+          .heading {
+            font-size: 28px;
+            line-height: 32px;
+            text-align: center;
+          }
+          p {
+            font-size: 16px;
+            line-height: 20px;
+            text-align: center;
+          }
+        }
+        .right {
+          width: 100%;
+          order: 1;
+          padding-left: 20px;
+        }
+      }
+    }
+  }
+  .instruction-participation {
+    padding: 20px 0;
+    ul {
+      padding: 0;
+      li {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 15px 20px 15px 40px;
+        &:before {
+          left: 12px;
+          top: 18px;
+        }
+      }
+    }
+  }
+  .award-categories {
+    padding: 20px 0;
+    ul {
+      padding: 0;
+      li {
+        padding-bottom: 20px;
+        .txt-sec {
+          .title {
+            font-size: 20px;
+            line-height: 24px;
+          }
+        }
+        .img-sec {
+          img {
+            height: auto;
+          }
+        }
+      }
+    }
+  }
+  .one-apply {
+    padding: 20px 0;
+    .heading {
+      margin-bottom: 10px;
+    }
+    .sub-heading {
+      font-size: 20px;
+      line-height: 24px;
+      margin-bottom: 10px;
+    }
+  }
+  .milestone {
+    padding: 20px 0;
+    .main-box {
+      padding: 40px 0;
+      .heading {
+        margin-bottom: 20px;
+      }
+      .items-sec {
+        .item {
+          width: 90%;
+          margin: 0 auto;
+          .text-sec {
+            .txt-box {
+              .txt {
+                font-size: 16px;
+                line-height: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .faq {
+    padding-bottom: 20px;
+    .faq-box {
+      margin: 0;
+      .list-items {
+        li {
+          &:last-of-type {
+            border: 0;
+          }
+          .faq-ques {
+            font-size: 16px;
+            line-height: 20px;
+            padding: 10px 60px 10px 10px;
+            &:before {
+              top: 12px;
+            }
+          }
+          .faq-ans {
+            font-size: 16px;
+            line-height: 20px;
+            padding: 0px 10px 20px 10px;
+          }
+        }
+      }
+    }
+  }
+  .footer-sec {
+    padding-top: 20px;
+    .footer-bottom {
+      flex-wrap: wrap;
+      .left {
+        width: 100%;
+        text-align: center;
+      }
+      .right {
+        width: 100%;
+        text-align: center;
+        padding-top: 10px;
+        margin-top: 10px;
+        border-top: 1px solid #514632;
+      }
+    }
+  }
+}
+@media screen and (max-width: 424px) {
+  .banner-sec {
+    .container {
+      .banner-txt {
+        .upper-txt {
+          .big-txt {
+            font-size: 32px;
+            line-height: 36px;
+          }
+          .sm-txt {
+            font-size: 28px;
+            line-height: 32px;
+          }
+        }
+        .bottom-txt {
+          .title {
+            font-size: 24px;
+            line-height: 28px;
+            span {
+              font-size: 30px;
+            }
+          }
+          .txt {
+            margin: 0;
+          }
+        }
+      }
+      .banner-ryt-img {
+        img {
+          height: 250px;
+          width: auto;
+        }
+      }
+    }
+  }
+  .milestone {
+    .main-box {
+      .items-sec {
+        .item {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
