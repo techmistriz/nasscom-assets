@@ -1,0 +1,458 @@
+@media (max-width: 1369px) {
+  .banner .maintxt {
+    font-size: 42px;
+    line-height: 48px;
+  }
+  .banner .smtxt {
+    font-size: 30px;
+    line-height: 38px;
+    margin-top: 10px;
+  }
+  .banner .smtxt span {
+    font-size: 36px;
+  }
+}
+@media (max-width: 1199px) {
+  .header-menu .nav-flex {
+    padding: 10px;
+  }
+  .resp-toggle {
+    display: block;
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(90deg, #0f3a68 0%, #b33634 100%);
+    border-radius: 5px;
+    padding: 10px 8px;
+    cursor: pointer;
+  }
+  .resp-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #fff;
+  }
+  .resp-toggle span:nth-of-type(2) {
+    margin: 5px 0;
+  }
+  .menu-items .close {
+    display: block;
+  }
+  .menu-items {
+    order: 3;
+    margin-left: auto;
+  }
+  .menu-items ul {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    top: 0;
+    right: -260px;
+    max-width: 260px;
+    background: linear-gradient(90deg, #0f3a68 0%, #b33634 100%);
+    /* background: linear-gradient(102.1deg, #F72C6B 23.95%, #3E1A72 92.33%); */
+    padding-top: 60px;
+    transition: all linear 0.5s;
+    flex-direction: column;
+  }
+  .menu-items ul.show {
+    right: 0;
+  }
+  .menu-items ul li {
+    padding: 0;
+    width: 100%;
+    text-align: left;
+  }
+  .header-menu .nav-flex .menu-items ul li a {
+    color: #fff;
+    display: block;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.5;
+  }
+  .header-menu .nav-flex .menu-items ul li a:hover {
+    background: #fff;
+    color: var(--30, #453e3e);
+  }
+  .menu-items ul .close {
+    width: 30px;
+    height: 30px;
+    background: #fff;
+    border-radius: 50%;
+    display: block;
+    opacity: 1;
+    font-size: 18px;
+    text-align: center;
+    line-height: 28px;
+    font-weight: 300;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    cursor: pointer;
+  }
+  .container {
+    padding: 0 20px;
+  }
+  .banner .maintxt {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  .banner .smtxt {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .banner .smtxt span {
+    font-size: 28px;
+  }
+  .areainterest .tabcontent img {
+    width: 100%;
+    display: block;
+  }
+  .tabitems {
+    overflow-y: auto;
+  }
+  .tabitems .tabitem {
+    min-width: fit-content;
+  }
+  .benefits .imgsec img {
+    height: 100%;
+    width: 100%;
+    /* display: block; */
+    object-fit: cover;
+    object-position: center center;
+  }
+  .milestone .txtarea {
+    min-height: 140px;
+  }
+  .milestone .milestoneitem:nth-child(even) {
+    margin-top: 140px;
+  }
+  .areainterest .descsec {
+    padding: 20px 10px;
+  }
+}
+@media (max-width: 1023px) {
+  .header-menu .nav-flex .logo {
+    max-width: 150px;
+  }
+  .header-menu .nav-flex .logo img {
+    width: 100%;
+    display: block;
+  }
+  .header-menu .nav-flex {
+    padding: 10px 0;
+  }
+  .banner .maintxt {
+    font-size: 24px;
+    line-height: 120%;
+  }
+  .banner .smtxt {
+    font-size: 18px;
+    margin-top: 5px;
+    line-height: 120%;
+  }
+  .banner .smtxt span {
+    font-size: 20px;
+  }
+  .banner .uppertxt {
+    margin-bottom: 10px;
+  }
+  .banner .banner-txt p {
+    margin: 10px 0;
+    font-size: 16px;
+  }
+  .banner .banner-txt .btn a {
+    padding: 10px 15px;
+
+    font-size: 16px;
+  }
+  .banner .uppertxt {
+    max-width: 72%;
+  }
+  .banner-bottom {
+    padding: 10px 0;
+  }
+  .banner-bottom .flex-box .title {
+    font-size: 18px;
+    line-height: 120%;
+  }
+  .banner-bottom .flex-box .logo-img {
+    max-width: 150px;
+
+  }
+  .banner-bottom .flex-box .logo-img img {
+    width: 100%;
+    display: block;
+  }
+  .aboutus {
+    padding: 20px 0;
+    overflow: hidden;
+  }
+  .aboutus .left {
+    width: 45%;
+  }
+  .heading {
+    font-size: 24px;
+  }
+  .aboutus .desc {
+    margin-top: 10px;
+  }
+  .aboutus .subtitle {
+    font-size: 18px;
+  }
+  .areainterest {
+    padding: 20px 0;
+  }
+  .areainterest .tabingdata {
+    margin-top: 20px;
+  }
+  .areainterest .tabitem {
+    font-size: 16px;
+  }
+  .areainterest .tabcontent img {
+    min-height: 400px;
+    object-fit: cover;
+    object-position: left;
+  }
+  .areainterest .title {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .benefits {
+    padding: 20px 0;
+  }
+  .benefits .headingwrapper p {
+    font-size: 16px;
+  }
+  .benefits .beneitsboxes {
+    margin-top: 20px;
+    gap: 30px;
+  }
+  .benefits .title {
+    font-size: 18px;
+    line-height: 120%;
+    margin-bottom: 15px;
+  }
+  .benefits .listitem {
+    font-size: 16px;
+    line-height: 120%;
+  }
+  .eligiblity {
+    padding: 20px 0;
+  }
+  .eligiblity .eligiblity-box {
+    flex-wrap: wrap;
+  }
+  .eligiblity .eligiblity-box .eligiblity-item {
+    width: 100%;
+  }
+  .eligiblity .title {
+    font-size: 18px;
+  }
+  .milestone {
+    padding: 20px 0;
+  }
+  .milestone .milestonebox {
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  .milestone .milestoneitem {
+    width: 45%;
+  }
+  .milestone .milestoneitem:nth-child(even) .txtarea {
+    order: 1;
+  }
+  .milestone .milestoneitem:nth-child(even) .imgarea {
+    order: 2;
+  }
+  .milestone .milestoneitem:nth-child(even) {
+    margin: 0;
+  }
+  .milestone .txtarea {
+    min-height: 110px;
+  }
+  .milestone .txtarea span {
+    font-size: 18px;
+  }
+  .jury {
+    padding: 20px 0;
+  }
+  .jury ul {
+    margin-top: 20px;
+  }
+  .jury ul li {
+    width: 45%;
+  }
+  .winner {
+    padding: 20px 0;
+  }
+  .winner .winnerboxes {
+    margin-top: 20px;
+  }
+  .winner .smbox {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .winner .title {
+    text-align: center;
+  }
+  .winner .logolist {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .winner .logobox {
+    width: 22%;
+  }
+  .winner .msgbox .mainbox {
+    text-align: center;
+  }
+  .resource {
+    padding: 20px 0;
+  }
+  .resource .resourcebtnsec {
+    margin-top: 20px;
+  }
+  .resource .resourcebtn {
+    text-align: center;
+  }
+  .resource .videobox {
+    margin-top: 30px;
+  }
+  .resource .title {
+    font-size: 18px;
+    line-height: 120%;
+    margin-bottom: 20px;
+  }
+  .faq {
+    padding: 20px 0;
+  }
+  .faq .flex-box {
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .faq .flex-box .box-sm {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .banner .banner-img .desktop {
+    display: none;
+  }
+  .banner .banner-img .mobile {
+    display: block;
+  }
+  .banner .container {
+    align-items: center;
+    justify-content: center;
+    top: 0;
+  }
+  .banner img {
+    width: 100%;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    text-align: center;
+  }
+  .footer-div .footer-row .col-50 {
+    max-width: 100%;
+  }
+  .footer-div .footer-row .col-50 .social-info ul {
+    justify-content: center;
+    width: 100%;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row .Contact-info {
+    text-align: center;
+  }
+  .footer-div .footer-row .footer-logo {
+    max-width: 25rem;
+    margin: 0 auto 2.5rem;
+  }
+  .footer-div .footer-row .footer-logo img {
+    width: 100%;
+    display: block;
+  }
+  .aboutus .mainbox {
+    flex-wrap: wrap;
+  }
+  .aboutus .left {
+    width: 100%;
+  }
+  .aboutus .right {
+    width: 100%;
+  }
+  .areainterest .tabcontent img {
+    min-height: 450px;
+  }
+  .benefits .beneitsboxes .smbox {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .benefits .imgsec {
+    width: 100%;
+  }
+  .benefits .descdetail {
+    width: 100%;
+  }
+  .benefits .beneitsboxes .smbox:nth-child(odd) .imgsec {
+    order: 1;
+  }
+  .benefits .beneitsboxes .smbox:nth-child(odd) .descdetail {
+    order: 2;
+  }
+  .milestone .milestoneitem {
+    width: 100%;
+  }
+  .jury ul li {
+    width: 100%;
+  }
+  .winner .logobox {
+    width: 46%;
+  }
+  .resource .resourcebtn {
+    font-size: 16px;
+  }
+  .resource .resourcebtnsec {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .resource .mainvideo {
+    width: auto;
+  }
+  .footer-div .footer-row .Contact-info {
+    font-size: 16px;
+  }
+  .faq .faq-ques {
+    font-size: 16px;
+  }
+  .faq .faq-ans {
+    font-size: 16px;
+  }
+}
+@media (max-width: 599px) {
+  .banner .banner-txt .btn a {
+    padding: 8px 15px;
+  }
+  .banner-bottom .flex-box .title {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  .banner-bottom .flex-box .logo-img img {
+    width: 100%;
+  }
+  .areainterest p {
+    font-size: 13px;
+    line-height: 18px;
+  }
+}
