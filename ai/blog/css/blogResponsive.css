@@ -1,0 +1,241 @@
+@media screen and (max-width: 1600px) {
+  .BlogInnerBanner {
+    margin-bottom: 2rem;
+    background: var(--color-red);
+  }
+  .BlogInnerBanner .BlogInnerBannerImg {
+    display: none;
+  }
+  .BlogInnerBanner .container {
+    position: initial;
+  }
+  .BlogInnerBanner:before {
+    display: none;
+  }
+  .BlogInnerBanner .bottom-banner {
+    position: initial;
+    margin-top: 1rem;
+  }
+}
+@media screen and (max-width: 1440px) {
+  html,
+  body {
+    font-size: 1vw;
+  }
+  .container {
+    max-width: 75vw;
+  }
+}
+@media screen and (max-width: 1200px) {
+  html,
+  body {
+    font-size: 1.333vw;
+  }
+  .container {
+    max-width: 80vw;
+  }
+  .h1 {
+    font-size: 3rem;
+    line-height: 3.5rem;
+    margin-bottom: 1rem;
+  }
+  .BlogBanner .container .BlogBannerContent .h1 {
+    font-size: 2.5rem;
+    line-height: 3.25rem;
+  }
+  .BlogInnerBanner .BlogInnerBannerImg {
+    height: 65vh;
+  }
+  .BlogInnerBanner .container .BlogInnerBannerContent .h1 {
+    font-size: 2rem;
+    line-height: 2.875rem;
+  }
+  .BlogInnerBanner .bottom-banner {
+    max-width: 57rem;
+    bottom: -18rem;
+  }
+}
+@media screen and (max-width: 1023px) {
+  .BlogInnerBanner {
+    margin-bottom: 20rem;
+  }
+  .BlogInnerBanner .BlogInnerBannerImg {
+    height: 55vh;
+  }
+}
+@media screen and (max-width: 991px) {
+  html,
+  body {
+    font-size: 1.615vw;
+  }
+  .container {
+    max-width: 90vw;
+  }
+  .BlogInnerBanner {
+    margin-bottom: 2rem;
+  }
+  .BlogInnerBanner .BlogInnerBannerImg {
+    height: 100%;
+    min-height: 50vh;
+  }
+  .BlogInnerBanner .bottom-banner {
+    position: static;
+    max-width: 100%;
+  }
+  .BlogInnerBanner .bottom-banner .img {
+    height: auto;
+  }
+  .SecBlogPage .contentArea .CardIteam {
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 0.063rem solid #ccc;
+  }
+  .SecBlogPage .contentArea .CardIteam .rowDiv {
+    row-gap: 2rem;
+  }
+  .SecBlogPage .contentArea .CardIteam .rowDiv .des {
+    width: 100%;
+    max-width: 100%;
+  }
+  .SecBlogPage .contentArea .CardIteam .rowDiv .imgWrap {
+    max-width: 100%;
+    order: -1;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .footer-div .footer-row .col-50 {
+    max-width: 100%;
+  }
+  .footer-div .footer-row .col-50 .social-info ul {
+    justify-content: center;
+    width: 100%;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row .Contact-info {
+    text-align: center;
+  }
+  .footer-div .footer-row .footer-logo {
+    max-width: 25rem;
+    margin: 0 auto 2.5rem;
+  }
+}
+@media screen and (max-width: 767px) {
+  html,
+  body {
+    font-size: 2.086vw;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation ul {
+    flex-wrap: wrap;
+    position: fixed;
+    right: -25rem;
+    max-width: 18rem;
+    background: var(--color-red);
+    gap: 0;
+    top: 4.5rem;
+    z-index: 1;
+    border-radius: 1rem;
+    box-shadow: 0 0 0.625rem rgba(0, 0, 0, 0.2);
+    transition: all 1s ease;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation ul li {
+    position: relative;
+    width: 100%;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation ul li::before {
+    display: none;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation ul li a {
+    padding: 1rem;
+    border-bottom: 0.063rem solid #fff;
+    color: #fff;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation ul li:last-child a {
+    border: none;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation .resp-toggle {
+    display: block;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation .resp-toggle span {
+    transition: all 1s ease;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation.showNavigation .resp-toggle span {
+    transition: all 1s ease;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation.showNavigation .resp-toggle span:nth-of-type(1) {
+    transform: rotate(-45deg);
+    top: 0.625rem;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation.showNavigation .resp-toggle span:nth-of-type(2) {
+    display: none;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation.showNavigation .resp-toggle span:nth-of-type(3) {
+    transform: rotate(45deg);
+    bottom: 0.625rem;
+  }
+  .BlogHeader .BlogNavBar .BlogNavigation.showNavigation ul {
+    right: 0;
+    transition: all 1s ease;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .footer-div .footer-row .col-50 {
+    max-width: 100%;
+  }
+  .footer-div .footer-row .col-50 .social-info ul {
+    justify-content: center;
+    width: 100%;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row .Contact-info {
+    text-align: center;
+  }
+  .footer-div .footer-row .footer-logo {
+    max-width: 25rem;
+    margin: 0 auto 2.5rem;
+  }
+  .BlogMainContent .BlogContent .BlogAuthorDiv .AuthorDetails ul {
+    flex-wrap: wrap;
+  }
+  .BlogMainContent .BlogContent .BlogAuthorDiv .AuthorDetails ul li {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 599px) {
+  html,
+  body {
+    font-size: 2.667vw;
+  }
+  .container {
+    max-width: 95vw;
+  }
+  .BlogBanner .container .BlogBannerContent .h1 {
+    font-size: 1.75rem;
+    line-height: 2.5rem;
+  }
+}
+@media screen and (max-width: 479px) {
+  html,
+  body {
+    font-size: 3.368vw;
+  }
+}/*# sourceMappingURL=blogResponsive.css.map */
