@@ -1,0 +1,202 @@
+@media (max-width: 767px) {
+    .winner_compendium .action-btn a {
+        background: var(--white-primary);
+        padding: 22px 50px;
+        border-radius: 60px;
+        font-family: var(--bold-font);
+        color: var(--red-primary);
+        text-transform: uppercase;
+        text-decoration: none;
+        font-size: 15px;
+        line-height: 25px;
+        display: inline-block;
+        width: max-content;
+        margin-top: 20px;
+    }
+
+    .header_home .top-head {
+        background: var(--red-primary);
+        padding: 6.5vw 3.5vw !important;
+        border-radius: 0vw;
+    }
+
+    .hamburger_close_icon {
+        position: absolute;
+        top: 10.5vw;
+        right: 3%;
+        display: block;
+    }
+
+    .sepmenu::before {
+        display: none;
+    }
+
+    .mymodal .modalpopup_button a {
+        font-size: 14px;
+        line-height: 24px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        text-decoration: none;
+        background-color: #c33531;
+        color: #fff;
+        padding: 15px 30px;
+        border: 2px solid #c33531;
+        border-radius: 60px;
+    }
+
+    .mymodal .modal-copy p {
+        font-family: var(--medium-font);
+        font-size: 18px;
+        line-height: 28px;
+        text-align: left;
+        color: var(--black-primary);
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .nasscom-special-awards .col-md-8 {
+        padding-right: 0px;
+    }
+
+    .faq-title h2 {
+        font-size: 7.5vw;
+        line-height: 9.3vw;
+        font-family: var(--bold-font);
+        color: var(--red-primary);
+        margin: 0;
+        text-align: center;
+        margin-bottom: 8vw;
+    }
+
+    .faq-section .accordion-button {
+        background-color: #c62828 !important;
+        color: #fff !important;
+        border-radius: 12px !important;
+        font-weight: bold;
+        padding: 24px 15px;
+        font-size: 15px;
+        font-family: var(--bold-font);
+        line-height: 23px;
+        height: auto;
+    }
+
+    .accordion-body p {
+        font-size: 14px;
+        line-height: 22px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+    }
+
+    .accordion-body ul li {
+        font-size: 14px;
+        line-height: 22px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+    }
+
+    .accordion-body table {
+        width: 100% !important;
+    }
+
+    .faq-section .tab-content {
+        width: 100%;
+        margin: auto;
+    }
+
+    .former-winner-dates-colum {
+        display: flex;
+        gap: 0px;
+        justify-content: center;
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+
+    .why-participate-section .title_h4 {
+        font-size: 7.5vw;
+        line-height: 9.3vw;
+        font-family: var(--bold-font);
+        color: rgba(255, 255, 255, 1);
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    .why-participate-section .desc ul li {
+        font-size: 3.95vw;
+        line-height: 6.85vw;
+        color: var(--black-primary);
+        font-family: var(--regular-font);
+    }
+
+    .gallery_slider_section .swiper-pagination {
+        display: block;
+    }
+
+    .gallery_slider_section .custom-arrow {
+        display: none;
+    }
+
+    .gallery_slider_section .swiper-pagination {
+        display: block;
+        margin-top: 45px;
+        position: relative !important;
+    }
+
+    .gallery_slider_section .title_h4 {
+        font-size: 7.5vw;
+        line-height: 9.3vw;
+        font-family: var(--bold-font);
+        color: var(--red-primary);
+        margin-bottom: 35px;
+        text-align: center;
+    }
+
+    .double-service-logo img {
+        width: 150px !important;
+    }
+
+    .why-participate-section .slick-arrow-custom {
+        display: none !important;
+    }
+
+    .why-participate-section {
+        padding: 80px 0px;
+        position: relative;
+        height: 720px;
+    }
+
+    .why-participate-section .slick-dots {
+        display: block !important;
+    }
+
+    .why-participate-section .slick-dots li button {
+        font-size: 0;
+        width: 14px;
+        height: 14px;
+        border: 3px solid rgba(255, 255, 255, 1);
+        border-radius: 50%;
+        background: transparent;
+        transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .why-participate-section .slick-dots li.slick-active button {
+        background-color: rgba(255, 255, 255, 1);
+        border-color: rgba(255, 255, 255, 1);
+    }
+    .why-participate-section .slick-dots li button:before{
+        display: none;
+    }
+    .why-participate-section .slick-dots {
+    position: absolute;
+    bottom: -62px;
+    display: block;
+    width: 100%;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+.gallery_slider_section .swiper-slide img{
+  height: auto;
+  width: 100%;
+  object-fit: cover;
+}
+}

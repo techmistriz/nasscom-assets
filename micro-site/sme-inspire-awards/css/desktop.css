@@ -1,0 +1,159 @@
+@media (min-width: 768px) and (max-width: 1499px) {
+    .top-head-spacing .sepmenu::before {
+        content: '';
+        height: 18px;
+        width: 1px;
+        background: var(--white-primary);
+        display: block;
+        position: absolute;
+        top: 25px;
+        left: 0;
+    }
+
+    .top-head-spacing .mainmenu ul li a {
+        padding: 30px 9px;
+    }
+
+    .mainmenu ul li.dropdown .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0px;
+        min-width: 128px;
+        background: #fff;
+        display: none;
+        flex-direction: column;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+        padding: 0px 0px 0px 0px;
+        border-radius: 0px;
+        border: none;
+    }
+
+    .banner-nasscom-new {
+        background: url(../images/banner-bg.png);
+        background-size: cover;
+        height: 900px !important;
+        position: relative;
+    }
+
+    .banner-overlay {
+        position: absolute;
+        top: 65%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        z-index: 2;
+        color: #fff;
+    }
+
+    .mymodal .modal-copy p {
+        font-family: var(--medium-font);
+        font-size: 26px;
+        line-height: 36px;
+        text-align: left;
+        color: var(--black-primary);
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .faq-title h2 {
+        font-family: var(--bold-font);
+        color: var(--red-primary);
+        margin: 0;
+        font-size: 36px;
+        line-height: 54.2px;
+        letter-spacing: -0.02em;
+        text-align: center;
+        margin-bottom: 38px;
+    }
+
+    .faq-section .accordion-button {
+        background-color: #c62828 !important;
+        color: #fff !important;
+        border-radius: 12px !important;
+        font-weight: bold;
+        padding: 24px 30px;
+        font-size: 17px;
+        font-family: var(--bold-font);
+        line-height: 27px;
+    }
+
+    .important-info-new {
+        padding: 45px 0px 35px 0px !important;
+    }
+
+    .why-participate-section .title_h4 {
+        font-family: var(--bold-font);
+        color: rgba(255, 255, 255, 1);
+        margin: 0;
+        font-size: 36px;
+        line-height: 54.2px;
+        letter-spacing: -0.02em;
+        text-align: center;
+        margin-bottom: 70px;
+    }
+    .why-participate-section .desc ul li{
+        font-size: 14px;
+        line-height: 26px;
+        font-family: var(--regular-font);
+        color: var(--black-primary);
+        width: 100%;
+        margin: auto;
+    }
+     .gallery_slider_section .title_h4 {
+        font-family: var(--bold-font);
+        color: var(--red-primary);
+        margin: 0;
+        font-size: 36px;
+        line-height: 54.2px;
+        letter-spacing: -0.02em;
+        text-align: center;
+        margin-bottom: 35px;
+    }
+    .gallery_slider_section .custom-prev {
+    left: 19px;
+}
+.gallery_slider_section .custom-next {
+  right: 19px;
+}
+.why-participate-section .slick-prev {
+    left: -65px;
+}
+.why-participate-section .slick-next {
+    right: -28px;
+}
+.why-participate-section .slick-arrow-custom img {
+    width: 45px;
+    height: 45px;
+}
+}
+
+@media (min-width: 768px) and (max-width: 1366px) {
+    .banner-overlay {
+        position: absolute;
+        top: 75%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        z-index: 2;
+        color: #fff;
+    }
+    .why-participate-section .hs_video_frame_content h5 {
+    font-size: 14px;
+    line-height: 24px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: rgba(255, 255, 255, 1);
+    text-align: center;
+    margin: 30px 0px 15px 0px;
+}
+.why-participate-section .hs_video_frame_content p {
+    font-size: 14px;
+    line-height: 23px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    color: rgba(255, 255, 255, 1);
+    text-align: center;
+    /* margin: 25px 0px 10px 0px; */
+}
+}

@@ -1,0 +1,53 @@
+@media (max-width: 767px){
+    .winner_compendium .action-btn a {
+    background: var(--white-primary);
+    padding: 22px 50px;
+    border-radius: 60px;
+    font-family: var(--bold-font);
+    color: var(--red-primary);
+    text-transform: uppercase;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 25px;
+    display: inline-block;
+    width: max-content;
+    margin-top: 20px;
+}
+
+    .header_home .top-head {
+        background: var(--red-primary);
+        padding: 6.5vw 3.5vw!important;
+        border-radius: 0vw;
+    }
+        .hamburger_close_icon {
+        position: absolute;
+        top: 10.5vw;
+        right: 3%;
+        display: block;
+    }
+    .sepmenu::before{
+        display: none;
+    }
+     .mymodal .modalpopup_button a{
+  font-size: 14px;
+    line-height: 24px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    text-decoration: none;
+    background-color: #c33531;
+    color: #fff;
+    padding: 15px 30px;
+    border: 2px solid #c33531;
+    border-radius: 60px;
+}
+.mymodal .modal-copy p {
+        font-family: var(--medium-font);
+        font-size: 18px;
+        line-height: 28px;
+        text-align: left;
+        color: var(--black-primary);
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+}
