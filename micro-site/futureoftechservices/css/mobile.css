@@ -1,0 +1,176 @@
+@media (max-width: 767px) {
+    .main-banner-text h2 {
+        font-size: 24px;
+        line-height: 34px;
+        text-align: left;
+    }
+    .main-banner-text h3 {
+        font-size: 9.6vw;
+        line-height: 13.6vw;
+        width: 100%;
+        text-align: left;
+}
+    .main-banner-text .sep-ele {
+        padding-bottom: 4vw;
+        padding-left: 0vw;
+        padding-right: 0;
+        margin: 3vw 0 3vw 0;
+        width: 100%;
+        font-size: 28px;
+        line-height: 38px;
+        color: var(--white-primary);
+        text-align: left;
+    }
+    .main-banner-text h5 {
+        font-size: 24px;
+        line-height: 34px;
+        text-align: left;
+        color: #ffffff;
+        border-top: 1px solid #fff;
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+        .main-banner-text h5 {
+        font-size: 24px;
+        line-height: 34px;
+        text-align: left;
+        color: #ffffff;
+        border-top: 1px solid #fff;
+        margin-top: 10px;
+        padding-top: 10px;
+    }
+    .overview_section h2 {
+    font-size: 32px;
+    line-height: 42px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #C33531;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.overview_section p {
+    font-size: 14px;
+    line-height: 23px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    color: #000000;
+    text-align: center;
+}
+.description {
+    max-width: 680px;
+    margin: 0 auto 30px;
+    font-size: 26px;
+    line-height: 36px;
+    font-family: var(--light-font);
+    font-weight: 300;
+}
+    .video-wrapper {
+        position: relative;
+        overflow: hidden;
+        border-radius: 10px;
+        height: 660px;
+    }
+    .thematic_heading h2 {
+    font-size: 32px;
+    line-height: 42px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #C33531;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.thematic_content h5 {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    margin: 0px;
+}
+.thematic_content p {
+    font-size: 18px;
+    line-height: 27px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    margin: 0px;
+    margin-top: 10px;
+}
+.landingpage .key-insights .title_h4 {
+        font-family: var(--medium-font);
+        color: var(--red-primary);
+        margin: 0;
+        font-size: 32px;
+        line-height: 42px;
+        letter-spacing: -0.02em;
+        text-align: center;
+        margin-bottom: 15px;
+        font-weight: 500;
+    }
+    .confirm_button a {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    margin: 0px;
+    color: #ffffff;
+    background: linear-gradient(87.56deg, #C93733 22.47%, #900804 88.62%);
+    padding: 40px 50px;
+    border-radius: 100px;
+    text-decoration: none;
+}
+.confirm_button {
+    padding: 40px 0px;
+}
+.look_forward_section p {
+    font-size: 20px;
+    line-height: 30px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0px;
+}
+.contact_us .col-md-3 h2 {
+    font-size: 28px;
+    font-family: var(--bold-font);
+    color: #C33531;
+    margin-bottom: 10px;
+    font-weight: 700;
+    margin-top: 20px;
+    line-height: 38px;
+}
+.contact_us .col-md-9 ul li {
+    font-size: 14px;
+    line-height: 22px;
+    font-family: var(--regular-font);
+    color: #000000;
+    text-align: left;
+    font-weight: 400;
+    list-style: none;
+    white-space: normal;
+}
+.key-insights .bormentor {
+        margin-top: 25px;
+        margin-bottom: 50px;
+    }
+    .btn-know-more {
+    display: inline-block;
+    padding: 18px 30px;
+    font-size: 14px;
+    font-family: var(--medium-font);
+    background-color: transparent;
+    color: #fff;
+    border-radius: 50px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid #fff;
+}
+.sepmenu::before {
+    content: '';
+    height: 18px;
+    width: 1px;
+    background: transparent;
+    display: block;
+    position: absolute;
+    top: -3px;
+    left: 0;
+}
+}

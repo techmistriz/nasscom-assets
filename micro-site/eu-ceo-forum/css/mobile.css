@@ -1,0 +1,454 @@
+@media (max-width: 767px) {
+    .header_home .top-head {
+        background: var(--red-primary);
+        padding: 6.5vw 3.5vw;
+        border-radius: 0vw;
+    }
+
+    .nsm_navbar-inner li {
+        padding: 3vw 0vw;
+        text-align: center;
+        list-style: none;
+    }
+
+    .dropdown-toggle {
+        text-decoration: none;
+        color: var(--white-primary);
+        text-transform: uppercase;
+        font-family: var(--regular-font);
+        font-size: 6.97vw;
+        line-height: 9.97vw;
+    }
+
+    .nav_hasdropdown .dropdown-menu {
+        display: none;
+        position: relative;
+        padding-left: 15px;
+    }
+
+    .dropdown-menu {
+        background-color: transparent;
+        border: none;
+    }
+
+    .nsm_navbar-inner li {
+        padding: 2vw 0vw;
+        text-align: center;
+        list-style: none;
+    }
+
+    .dropdown-menu li a {
+        text-decoration: none;
+        color: var(--white-primary);
+        text-transform: uppercase;
+        font-family: var(--regular-font);
+        font-size: 5vw;
+        line-height: 7vw;
+    }
+
+    .dropdown-toggle::after {
+        display: none;
+    }
+
+    .nav_hasdropdown.open .dropdown-menu {
+        display: block !important;
+    }
+
+    .sepmenu::before {
+        display: none;
+    }
+
+    .carousel-item img {
+        width: 100px;
+        height: auto;
+    }
+
+    .landingpage .main-banner-text .sep-ele {
+        font-size: 22px;
+        font-weight: 500;
+        line-height: 32px;
+        color: var(--white-primary);
+        /* border-bottom: 1px solid var(--white-primary); */
+        margin: 0px 0px 20px 0px;
+        font-family: var(--medium-font);
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .section_heading {
+        font-size: 32px;
+        line-height: 42px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #C33531;
+        margin: 0px 0px 10px 0px;
+        text-align: center;
+    }
+
+    .introduction_section p {
+        font-size: 14px;
+        line-height: 24px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+    }
+
+    .key_insights_new h1 {
+        font-size: 32px;
+        line-height: 42px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #C33531;
+        margin: 50px 0px 15px 0px;
+        text-align: center;
+    }
+
+    .key-insights .bormentor {
+        border: 1px solid #000;
+        margin-top: 20px;
+        margin-bottom: 50px;
+    }
+
+    .vision_mission p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+    }
+
+    .vision_mission_colum {
+        margin-bottom: 50px;
+    }
+
+    .vision_mission_section .section_heading {
+        margin: 0px 0px 15px 0px;
+    }
+
+    .video_section video {
+        border-radius: 10px;
+        width: 100%;
+    }
+
+    .list-section p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--bold-font);
+        color: var(--black-primary);
+        font-weight: 700;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+    .our_focus_section .content-block {
+        width: 100%;
+        margin: 0px auto 15px;
+    }
+
+    .our_focus_section .content-block p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #000;
+        text-align: center;
+    }
+
+    .our_focus_section .vedio_iframe h5 {
+        font-size: 18px;
+        line-height: 28px;
+        font-family: var(--bold-font);
+        color: var(--black-primary);
+        font-weight: 700;
+        margin-top: 15px;
+        height: 60px;
+    }
+
+    .our_focus_section .vedio_iframe p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--regular-font);
+        color: var(--black-primary);
+        font-weight: 400;
+        margin-top: 15px;
+    }
+
+    .our_focus_line {
+        opacity: 1;
+        margin: 50px 0px 50px 0px;
+    }
+
+    .perks_content p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        text-align: center;
+        margin-top: 15px;
+        margin-bottom: 30px;
+    }
+
+    .engineer-the-future {
+        background-color: #721818;
+        padding: 75px 0px 20px 0px;
+        margin-top: 35px;
+    }
+
+    .engineer-the-future p {
+        font-size: 17px;
+        line-height: 28px;
+        font-family: var(--medium-font);
+        color: #ffffff;
+        text-align: center;
+        margin-bottom: 50px;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        font-weight: 500;
+    }
+
+    .video-wrapper {
+        position: relative;
+        overflow: hidden;
+        border-radius: 10px;
+        height: 350px;
+    }
+
+    element.style {}
+
+    @media (max-width: 767px) {
+        .our_focus_section .vedio_iframe h5 {
+            font-size: 18px;
+            line-height: 28px;
+            font-family: var(--bold-font);
+            color: var(--black-primary);
+            font-weight: 700;
+            margin-top: 15px;
+            height: 50px;
+        }
+    }
+
+    .past_engagements .vedio_iframe h5 {
+        font-size: 18px;
+        line-height: 28px;
+        font-family: var(--bold-font);
+        color: var(--black-primary);
+        font-weight: 700;
+        margin-top: 25px;
+        height: 30px;
+    }
+
+    .our_focus_section a {
+        background: linear-gradient(to right, #c33531, #9d1f1a);
+        font-size: 14px;
+        line-height: 24px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #fff;
+        text-decoration: none;
+        padding: 20px 35px;
+        border-radius: 50px;
+    }
+
+    .media_insight_colum h5 {
+        font-size: 15px;
+        line-height: 26px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #C33531;
+        padding: 20px 20px 0px 20px;
+        height: 100px;
+    }
+
+    .mail_colum p {
+        font-size: 19px;
+        line-height: 29px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        margin-bottom: 0px;
+        text-align: center;
+    }
+
+    .involved_section h2 {
+        font-size: 32px;
+        line-height: 42px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        margin-bottom: 0px;
+        text-align: center;
+        color: #C33531;
+    }
+
+    .involved_section_button a {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #C33531;
+        background-color: #fff;
+        text-decoration: none;
+        padding: 20px 25px;
+        border-radius: 50px;
+    }
+
+    .involved_section_button {
+        margin-top: 50px;
+        display: grid;
+        gap: 20px;
+    }
+
+    .our_focus_section .slick-dots {
+        display: block !important;
+    }
+
+    .sv_video .slick-dots li button {
+        font-size: 0;
+        width: 14px;
+        height: 14px;
+        border: 3px solid var(--red-primary);
+        border-radius: 50%;
+        background: transparent;
+        transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .slick-dots li button:before {
+        display: none;
+    }
+
+    .sv_video .slick-dots li.slick-active button {
+        background-color: var(--red-primary);
+        border-color: var(--red-primary);
+    }
+
+    .erd_hrline_second {
+        opacity: 1;
+        margin: 15px 22px 40px 10px;
+        width: 95% !important;
+    }
+
+    .slick-dots {
+        position: absolute;
+        bottom: -60px;
+        display: block;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        text-align: center;
+    }
+
+    .slick-dotted.slick-slider {
+        margin-bottom: 100px;
+    }
+
+    .mail_colum br {
+        display: none !important;
+    }
+
+    .youtube__logo--width {
+        width: 74px !important;
+    }
+
+    .nsm_footer-homepage .nsm_footer-social img {
+        width: 13.8vw;
+        margin-right: 0;
+    }
+
+    .media_insight_colum a {
+        background: transparent !important;
+        color: #C33531 !important;
+        padding: 0px !important;
+    }
+
+    .media_insight_colum .media_parha {
+        height: 170px;
+    }
+
+    .hamburger_icon {
+        position: absolute;
+        top: 5.5vw;
+        right: 3%;
+        display: block;
+    }
+
+    .close_icon {
+        position: absolute;
+        top: 40px;
+        right: 0px;
+    }
+
+    .introduction_section ul li {
+        font-size: 14px;
+        line-height: 24px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+    }
+
+    .description {
+        max-width: 680px;
+        margin: 0px;
+        font-size: 15px;
+        line-height: 25px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+    }
+
+    .vision_mission_heading h2 {
+        font-size: 32px;
+        line-height: 42px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: rgba(195, 53, 49, 1);
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .key-initiatives-wrapper {
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        height: 580px;
+    }
+
+    .key-initiatives-content .sub-heading {
+        font-size: 16px;
+        line-height: 26px;
+        margin-bottom: 10px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+    }
+
+    .key-initiatives-content h2 {
+        font-size: 38px;
+        line-height: 48px;
+        font-family: var(--light-font);
+        font-weight: 300;
+        color: #fff;
+    }
+
+    .key-initiatives-content .description {
+        max-width: 765px;
+        /* margin: 0 auto 40px; */
+        font-size: 24px;
+        line-height: 34px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        margin-bottom: 15px;
+    }
+    .euforum-banner-logo h5 {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: rgba(255, 255, 255, 1);
+}
+#vision, #objectives, #initiatives, #members, #gallery {
+  scroll-margin-top: 150px;
+} 
+.involved_section p {
+    font-size: 19px;
+    line-height: 29px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #fff;
+}
+}
