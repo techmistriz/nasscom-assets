@@ -1,0 +1,214 @@
+@media (min-width:768px) and (max-width:1499px){
+    .landingpage .main-banner-text h5 {
+        font-size: 30px;
+        font-weight: 500;
+        line-height: 40px;
+        color: var(--white-primary);
+        /* border-bottom: 1px solid var(--white-primary); */
+        margin: 0 0 0 0;
+        font-family: var(--medium-font);
+        margin-top: 50px;
+        text-align: center;
+    }
+    .introduction_heading{
+      font-size: 42px;
+    line-height: 52px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #C33531;
+    text-align: center;
+    margin-bottom: 30px;
+    }
+    .introduction_section p{
+       font-size: 20px;
+    line-height: 30px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    }
+    .introduction_section{
+          padding: 50px 0px 0px 0px;
+    }
+    .key_initiatives_section p{
+       font-size: 18px;
+    line-height: 28px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    padding: 0px 145px;
+    }
+    .intro_line{
+      margin: 40px 0px 60px 0px;
+    opacity: 1;
+    }
+        .mail_colum p {
+        font-size: 24px;
+        line-height: 34px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        margin-bottom: 0px;
+        text-align: center;
+    }
+     .nsm_footer-homepage .nsm_footer-social img {
+        width: 59px;
+        margin-left: 16px;
+        margin-right: 0;
+    }
+        .linkeicon {
+        width: 64px !important;
+    }
+     .twitternass {
+        width: 50px !important;
+    }
+      .instaicon {
+        width: 58px !important;
+    }
+    .nsm_footer-homepage .footer_logo {
+        width: 300px;
+        height: 80px;
+    }
+    .youtube__logo--width {
+    width: 80px !important;
+}
+.mainmenu ul li.dropdown .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    min-width: 178px;
+    background: #fff;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    padding: 0px 0px 30px 0px;
+    border-radius: 0px;
+    border: none;
+}
+.sepmenu::before {
+    content: '';
+    height: 18px;
+    width: 1px;
+    background: var(--white-primary);
+    display: block;
+    position: absolute;
+    top: 29px;
+    left: 10px;
+}
+.meet_the_council .custom-arrow {
+    position: absolute;
+    top: 38%;
+    transform: translateY(-50%);
+    color: #000;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 0;
+}
+.custom-next {
+    right: 25px;
+}
+.custom-prev {
+    left: 25px;
+}
+.grid_content h4 {
+    font-size: 15px;
+    line-height: 25px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #C33531;
+    padding: 15px 15px 0px 15px;
+    height: 70px;
+}
+.gallery_slider_section .coverage-custom-prev {
+    left: 25px;
+}
+.gallery_slider_section .coverage-custom-next {
+    right: 25px;
+}
+.key-custom-prev {
+    left: 25px;
+}
+.key-custom-next {
+    right: 25px;
+}
+.key_initiatives_section .slider_video_content h5 {
+    font-size: 30px;
+    line-height: 40px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+    padding: 0px 128px;
+}
+.know_more a {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    margin-bottom: 40px;
+}
+.introduction_section h5 {
+    font-size: 20px;
+    line-height: 30px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    text-align: center;
+    color: #C33531;
+    margin-top: 35px;
+}
+.engineering_heading h2 {
+    font-size: 38px;
+    line-height: 48px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 80px;
+    color: #C33531;
+}
+.engineering_grids h5 {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    text-align: center;
+    color: #000;
+}
+.gettouch_content h2 {
+    font-size: 56px;
+    line-height: 66px;
+    font-family: var(--medium-font);
+    font-weight: 400;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 40px;
+}
+.gettouch_section {
+    background-color: #000000;
+    padding: 70px;
+}
+.source_grid p {
+    font-size: 20px;
+    line-height: 30px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    text-align: center;
+    margin-top: 18px;
+}
+}
+
+@media (min-width:768px) and (max-width:1366px){
+    .compendium_content {
+    background-color: #DEDEDE80;
+    padding: 20px;
+    border-radius: 0px 0px 10px 10px;
+    height: 195px;
+}
+}

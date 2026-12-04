@@ -1,0 +1,306 @@
+@media screen and (max-width: 1199px) {
+  .heading {
+    margin-bottom: 50px;
+  }
+  .benefits .header-wrapper {
+    margin-bottom: 40px;
+  }
+  .benefits .header-wrapper .sm-txt {
+    max-width: 600px;
+  }
+  .banner-sec .container:before {
+    height: 15vh;
+  }
+  .banner-sec .container:after {
+    height: 15vh;
+  }
+  .main-sec-box .left {
+    width: 48%;
+  }
+  .main-sec-box .right {
+    width: 45%;
+  }
+  .container.sec-container:after {
+    right: -20px;
+  }
+  .container.sec-container-alternate:after {
+    left: -20px;
+  }
+  .mile-option ul li .des {
+    padding: 5px !important;
+  }
+  .supported-by-sec .heading {
+    margin-bottom: 40px;
+  }
+  .supported-by-sec .content .support-pr-logo {
+    margin-bottom: 40px;
+  }
+  .supported-by-sec .content .text p {
+    font-size: 18px;
+    line-height: 24px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .resp-menu {
+    display: block;
+  }
+  .header-menu .nav-menu {
+    position: fixed;
+    top: 0px;
+    right: -300px;
+    width: 100%;
+    max-width: 300px;
+    height: 100%;
+    background-color: var(--mahroon-color);
+    padding: 70px 20px;
+    transition: all linear 0.5s;
+    z-index: -1;
+  }
+  .header-menu .menu-list .menu-item {
+    width: 100%;
+    text-align: left;
+    padding: 0;
+  }
+  .header-menu .menu-list .menu-item a {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+  }
+  .header-menu .main-box.show .nav-menu {
+    right: 0;
+  }
+  .header-menu .main-box.show .resp-menu span:nth-of-type(2) {
+    display: none;
+  }
+  .header-menu .main-box.show .resp-menu span:nth-of-type(1) {
+    transform: rotate(45deg);
+    position: relative;
+    top: 8px;
+  }
+  .header-menu .main-box.show .resp-menu span:nth-of-type(3) {
+    transform: rotate(-45deg);
+    position: relative;
+    top: 6px;
+  }
+  .main-sec-box {
+    gap: 70px;
+  }
+  .main-sec-box .left {
+    width: 100%;
+    min-height: initial;
+  }
+  .main-sec-box .right {
+    width: 100%;
+  }
+  .main-sec-box .right img {
+    max-width: 100%;
+    margin: auto;
+  }
+  .main-sec-box.alternate .right {
+    order: 2;
+  }
+  .container.sec-container:after {
+    right: 0px;
+    width: 120vh;
+    top: 200px;
+  }
+  .container.sec-container-alternate:after {
+    right: 0px;
+    width: 120vh;
+    top: 200px;
+  }
+  .container.sec-container-alternate::before {
+    right: auto;
+    left: 130px;
+  }
+  .banner-sec {
+    position: relative;
+    height: 500px;
+  }
+  .banner-sec .banner-img {
+    height: 100%;
+  }
+  .banner-sec img {
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: 80% center;
+       object-position: 80% center;
+  }
+  .banner-sec .container:before {
+    height: 10vh;
+  }
+  .banner-sec .container:after {
+    height: 10vh;
+  }
+  .benefits .container {
+    padding: 60px 15px 30px 15px;
+  }
+  .benefits .container:before {
+    display: none;
+  }
+  .benefits .header-wrapper {
+    margin-bottom: 20px;
+    gap: 20px;
+  }
+  .benefits .header-wrapper .sm-txt {
+    max-width: 100%;
+    text-align: center;
+    line-height: 26px;
+  }
+  .benefits .header-wrapper .heading {
+    width: 100%;
+    margin: 0px 0 20px;
+    text-align: center;
+  }
+  .benefits .benefits-box {
+    gap: 20px;
+  }
+  .benefits .benefits-box .box-sm {
+    width: 48%;
+  }
+  .benefits .upper {
+    gap: 20px;
+    margin-bottom: 10px;
+  }
+  .benefits .upper .title {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 28px;
+    color: var(--red-color);
+  }
+  .benefits .below-txt {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    color: var(--black-color);
+  }
+  .benefits .lower-txt {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 15px;
+    color: var(--black-color);
+    margin-top: 30px;
+  }
+  .Milestone-sec {
+    padding: 0px 0 40px;
+  }
+  .Milestone-sec .head-part {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .Milestone-sec .head-part .text {
+    width: 100%;
+  }
+  .Milestone-sec .mile-option {
+    padding-top: 30px;
+  }
+  .Milestone-sec .mile-option ul {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .Milestone-sec .mile-option ul::before {
+    display: none;
+  }
+  .Milestone-sec .mile-option ul li {
+    width: 48%;
+  }
+  .program-structure {
+    padding-top: 60px;
+  }
+  .program-structure .list-items {
+    max-height: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+  .program-structure .eligiblity-selection .listing {
+    margin-top: 20px;
+  }
+  .program-structure .eligiblity-selection .box-sm {
+    width: 100%;
+    padding: 20px;
+  }
+  .footer-main {
+    padding: 40px 0;
+  }
+  .footer-main .content .info-p {
+    font-size: 15px;
+  }
+  .footer-main .content .social-media {
+    padding: 20px;
+  }
+  .footer-main .content .copy-right-p {
+    font-size: 14px;
+  }
+  .supported-by-sec {
+    padding: 40px 0;
+  }
+  .supported-by-sec .heading {
+    margin-bottom: 20px;
+  }
+  .supported-by-sec .content .support-pr-logo {
+    margin-bottom: 20px;
+  }
+  .supported-by-sec .content .text p {
+    font-size: 18px;
+  }
+  .supported-by-sec .content .text .common-button {
+    margin-top: 30px;
+  }
+  .res-form-embabed-sec {
+    padding: 40px 0px;
+  }
+  .res-form-embabed-sec .heading {
+    margin-bottom: 20px;
+  }
+}
+@media screen and (max-width: 599px) {
+  .heading {
+    margin-bottom: 30px;
+  }
+  .heading span {
+    display: block;
+    font-size: 28px;
+    line-height: 32px;
+  }
+  .banner-sec .container:before {
+    left: 20px;
+  }
+  .banner-sec .container:after {
+    left: 20px;
+  }
+  .banner-sec .container .banner-txt {
+    max-width: 100%;
+    margin-left: 20px;
+  }
+  .banner-sec .container .banner-txt .main-txt {
+    color: var(--white-color);
+  }
+  .banner-sec .container .banner-txt .register-btn {
+    margin-top: 40px;
+  }
+  .overview .container.sec-container::before {
+    left: 20px;
+  }
+  .benefits .benefits-box .box-sm {
+    width: 100%;
+  }
+  .the-participants .heading {
+    margin-bottom: 20px;
+  }
+  .the-participants .heading span {
+    font-size: 26px;
+  }
+  .Milestone-sec .mile-option ul li {
+    width: 100%;
+  }
+  .Milestone-sec .mile-option ul li .des p {
+    font-size: 18px;
+  }
+  .container.sec-container:after {
+    display: none;
+  }
+  .container.sec-container-alternate:after {
+    display: none;
+  }
+}/*# sourceMappingURL=responsive.css.map */
