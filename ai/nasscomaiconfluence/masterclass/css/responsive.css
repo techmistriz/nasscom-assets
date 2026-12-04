@@ -1,0 +1,262 @@
+:root {
+  --white-color: #ffffff;
+  --black-color: #000000;
+}
+
+@media (max-width: 1199px) {
+  .header-menu {
+    padding: 10px 0;
+  }
+  .header-menu .resp {
+    display: flex;
+  }
+  .header-menu .close {
+    display: flex;
+  }
+  .header-menu.fixed .header-box .menu-list a {
+    color: var(--white-color);
+  }
+  .header-menu .navigation {
+    position: fixed;
+    right: -100%;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    max-height: 100vh;
+    overflow-y: auto;
+    background: linear-gradient(102.17deg, #581212 0%, #c23630 100%);
+    transition: all 0.5s ease-in-out;
+    width: 300px;
+  }
+  .header-menu .navigation.show {
+    right: 0px;
+  }
+  .header-menu .header-box .menu-list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .header-menu .header-box .menu-list a {
+    color: var(--white-color);
+  }
+  .header-menu .header-box .menu-list li {
+    width: 100%;
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .header-menu .header-box .menu-list li.btn a {
+    padding: 0;
+    background: none;
+  }
+  .why-attend .attend-list {
+    max-width: 800px;
+  }
+}
+@media (max-width: 1023px) {
+  .container {
+    padding: 0 20px;
+  }
+  .banner .banner-img .desktop {
+    display: none;
+  }
+  .banner .banner-img .mobile {
+    display: block;
+    min-height: 400px;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  .who-attend .attend-list {
+    flex-wrap: wrap;
+  }
+  .who-attend .attend-list .item {
+    width: 48%;
+  }
+  .what-learn:before {
+    display: none;
+  }
+  .what-learn:after {
+    display: none;
+  }
+  .what-learn .learn-list .item {
+    width: 48%;
+  }
+  .why-attend .attend-list {
+    max-width: 640px;
+  }
+  .what-know .main-box .left {
+    width: 50%;
+  }
+}
+@media (max-width: 767px) {
+  .common-spacing {
+    padding: 20px 0;
+  }
+  .heading {
+    font-size: 28px;
+    line-height: 34px;
+    margin-bottom: 20px;
+  }
+  .heading-wrapper {
+    margin-bottom: 20px;
+  }
+  .heading-wrapper .sub-heading {
+    font-size: 17px;
+    line-height: 24px;
+  }
+  .banner {
+    margin: 0;
+  }
+  .banner .logo {
+    top: 15px;
+    max-width: 150px;
+  }
+  .banner .logo img {
+    width: 100%;
+  }
+  .banner .banner-txt {
+    max-width: 250px;
+  }
+  .banner .banner-txt .main-txt {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .banner .banner-txt .main-txt span {
+    font-size: 14px;
+    line-height: 20px;
+    margin-bottom: 5px;
+  }
+  .banner .banner-txt .date-venue {
+    margin: 10px 0;
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .banner .banner-txt .date-venue .date,
+  .banner .banner-txt .date-venue .venue {
+    padding-left: 28px;
+  }
+  .banner .banner-txt .register-btn {
+    margin-top: 24px;
+  }
+  .banner .banner-txt .register-btn .common-btn {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+  .banner-bottom {
+    padding: 30px 0;
+  }
+  .banner-bottom .main-box {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .banner-bottom .main-box .txt {
+    font-size: 24px;
+    line-height: 28px;
+  }
+  .banner-bottom .main-box .logo-unit img {
+    width: 100%;
+  }
+  .overview .overview-txt .txt {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .who-attend .attend-list .item {
+    width: 100%;
+  }
+  .what-learn .main-txt {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .what-learn .learn-list .item {
+    width: 100%;
+  }
+  .why-attend .container {
+    padding: 0 35px;
+  }
+  .what-know .main-box {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .what-know .main-box .left {
+    width: 100%;
+  }
+  .what-know .main-box .right {
+    width: 100%;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .footer-div .footer-row img {
+    width: 100%;
+  }
+  .footer-div .footer-row .col-50 {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .footer-div .footer-row .col-50 .social-info ul {
+    justify-content: center;
+    width: 100%;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row .Contact-info {
+    text-align: center;
+    font-size: 1.25rem;
+    text-align: center;
+  }
+  .footer-div .footer-row .footer-logo {
+    max-width: 25rem;
+    margin: 0 auto 2.5rem;
+  }
+}
+@media (max-width: 424px) {
+  .heading {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .banner .logo {
+    margin: 0;
+    max-width: 70px;
+  }
+  .banner-bottom .main-box .logo-unit:before {
+    font-size: 6px;
+  }
+  .heading-wrapper .sub-heading {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  .who-attend .attend-list .item .txt {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .what-learn .learn-list .item .txt {
+    padding: 24px 20px 15px 0px;
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .why-attend .attend-list .item {
+    font-size: 16px;
+    line-height: 24px;
+    padding: 20px 20px 20px 40px;
+  }
+  .what-know .main-box .left {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  .what-know .main-box .left .title {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  .cost .imp-line {
+    font-size: 20px;
+  }
+  .info li p {
+    text-align: center;
+  }
+}/*# sourceMappingURL=responsive.css.map */
