@@ -1,0 +1,104 @@
+@media (min-width:768px) and (max-width:1499px){
+    .landingpage .main-banner-text h5 {
+        font-size: 30px;
+        font-weight: 500;
+        line-height: 40px;
+        color: var(--white-primary);
+        /* border-bottom: 1px solid var(--white-primary); */
+        margin: 0 0 0 0;
+        font-family: var(--medium-font);
+        margin-top: 50px;
+        text-align: center;
+    }
+    .introduction_heading{
+      font-size: 42px;
+    line-height: 52px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #C33531;
+    text-align: center;
+    margin-bottom: 30px;
+    }
+    .introduction_section p{
+       font-size: 17px;
+    line-height: 27px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    }
+    .introduction_section{
+          padding: 50px 0px 0px 0px;
+    }
+    .key_initiatives_section p{
+       font-size: 17px;
+    line-height: 27px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    }
+    .intro_line{
+      margin: 40px 0px;
+    opacity: 1;
+    }
+        .mail_colum p {
+        font-size: 24px;
+        line-height: 34px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        margin-bottom: 0px;
+        text-align: center;
+    }
+     .nsm_footer-homepage .nsm_footer-social img {
+        width: 59px;
+        margin-left: 16px;
+        margin-right: 0;
+    }
+        .linkeicon {
+        width: 64px !important;
+    }
+     .twitternass {
+        width: 50px !important;
+    }
+      .instaicon {
+        width: 58px !important;
+    }
+    .nsm_footer-homepage .footer_logo {
+        width: 300px;
+        height: 80px;
+    }
+    .youtube__logo--width {
+    width: 80px !important;
+}
+.what_to_expect_content ul li {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+}
+.what_to_expect_content h4 {
+    font-size: 23px;
+    line-height: 33px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #C33531;
+}
+.past_engagements_content h5 {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+}
+.past_engagements_content ul li {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+}
+.past_engagements_content p{
+    font-size: 16px;
+    line-height: 26px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+}
+.key-features .mt-4 {
+    margin-top: 50px !important;
+}
+}
