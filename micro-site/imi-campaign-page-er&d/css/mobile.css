@@ -1,0 +1,341 @@
+@media(max-width:767px){
+    .landingpage .main-banner-text h5 {
+        font-size: 25px;
+        font-weight: 500;
+        line-height: 35px;
+        color: var(--white-primary);
+        /* border-bottom: 1px solid var(--white-primary); */
+        margin: 0 0 0 0;
+        font-family: var(--medium-font);
+        margin-top: 40px;
+        text-align: center;
+    }
+    .introduction_heading{
+      font-size: 30px;
+        line-height: 40px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #C33531;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+    .introduction_section p{
+     font-size: 14px;
+        line-height: 24px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        text-align: left;
+        margin-top: 24px;
+    }
+    .introduction_section{
+          padding: 50px 0px 0px 0px;
+    }
+    .key_initiatives_section p {
+        font-size: 15px;
+        line-height: 25px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        padding: 0px;
+    }
+    .intro_line{
+      margin: 40px 0px;
+    opacity: 1;
+    }
+        .landingpage .main-banner-text .sep-ele {
+        font-size: 23px;
+        font-weight: 500;
+        line-height: 33px;
+        color: var(--white-primary);
+        border-bottom: 0px solid var(--white-primary);
+        margin: 0 0 0 0;
+        font-family: var(--medium-font);
+        margin-top: 18px;
+        text-align: center;
+        padding-bottom: 40px;
+    }
+    .landingpage .main-banner-text h3 {
+        font-size: 88px;
+        line-height: 90.4px;
+        color: var(--white-primary);
+        font-family: var(--medium-font);
+        width: 100%;
+        text-align: center;
+        font-weight: 500;
+    }
+    .landingpage .main-banner-text h3 {
+        font-size: 42px;
+        line-height: 52px;
+        color: var(--white-primary);
+        font-family: var(--medium-font);
+        width: 100%;
+        text-align: center;
+        font-weight: 500;
+    }
+    .mail_colum p {
+    font-size: 20px;
+    line-height: 30px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    margin-bottom: 0px;
+    text-align: center;
+}
+.sepmenu::before {
+    display: none;
+}
+.nsm_navbar-inner li {
+        padding: 2.3vw 0vw;
+        text-align: center;
+        list-style: none;
+    }
+        .nsm_navbar-inner li a {
+        text-decoration: none;
+        color: var(--white-primary);
+        text-transform: uppercase;
+        font-family: var(--regular-font);
+        font-size: 6.97vw;
+        line-height: 11.35vw;
+        list-style: none;
+    }
+        .hamburger_icon {
+        position: absolute;
+        top: 4.5vw;
+        right: 3%;
+        display: block;
+    }
+      .youtube__logo--width {
+        width: 74px !important;
+    }
+    .nsm_footer-homepage .nsm_footer-social img {
+        width: 13.8vw;
+        margin-right: 0;
+    }
+    .mid-video-section {
+    padding: 20px 0px 40px 0px;
+}
+    .dropdown-toggle {
+        text-decoration: none;
+        color: var(--white-primary);
+        text-transform: uppercase;
+        font-family: var(--regular-font);
+        font-size: 6.97vw;
+        line-height: 9.97vw;
+    }
+    .nav_hasdropdown .dropdown-menu {
+        display: none;
+        position: relative;
+        padding-left: 15px;
+    }
+    .dropdown-menu li a {
+        text-decoration: none;
+        color: var(--white-primary);
+        text-transform: uppercase;
+        font-family: var(--regular-font);
+        font-size: 5vw;
+        line-height: 7vw;
+    }
+    .dropdown-toggle::after{
+        display: none;
+    }
+        .nav_hasdropdown.open .dropdown-menu {
+        display: block;
+    }
+        .dropdown-menu {
+        background-color: transparent;
+        border: none;
+    }
+    .nav_hasdropdown.open .arrow-icon {
+    transform: rotate(180deg);
+}
+/* .hamburger_icon .close_icon{
+    margin-top: 30px;
+} */
+.key_intro_line {
+    margin: 35px 0px 30px 0px;
+    opacity: 1;
+}
+.mid-video-line {
+    opacity: 1;
+    margin: 40px 0px 0px 0px;
+}
+.media_insights_section .heading_colum p {
+    font-size: 14px;
+    line-height: 24px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    text-align: center;
+}
+.grid_content {
+    background-color: #DEDEDE80;
+    padding: 0px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.meet-the-council-heading .mb-5{
+    margin-bottom: 25px!important;
+}
+.slider_video_content {
+    padding-left: 0px;
+    margin-top: 20px;
+}
+.meet_the_council_slider .slider_video_content h5 {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #C33531;
+}
+.meet_the_council_slider .slider_video_content p {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #000;
+}
+.meet_the_council .custom-arrow{
+    display: none;
+}
+.compendium_grid{
+    margin-bottom: 15px;
+}
+.report_line {
+    opacity: 1;
+    margin: 40px 0px 35px 0px;
+}
+.compendium_content h5 {
+    font-size: 17px;
+    line-height: 27px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #C33531;
+}
+.media_insights_heading p {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.media_insights_heading {
+    padding: 0px;
+}
+.media_insights_heading .mb-5{
+        margin-bottom: 25px !important;
+}
+.media_insights_section .custom-arrow{
+    display: none;
+}
+    .close_icon {
+        position: absolute;
+        top: 40px;
+        right: 0px;
+    }
+    .key_initiatives-image img {
+    width: 100%;
+    display: block;
+    border-radius: 20px;
+    height: 550px;
+    object-fit: cover;
+}
+.key_initiatives_section .slider_video_content h5 {
+    font-size: 22px;
+    line-height: 32px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+    padding: 0px;
+}
+.key_the_line {
+    opacity: 1;
+    margin: 50px 0px 50px 0px;
+}
+.key_initiatives_section .slider_video_content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    width: 95%;
+    z-index: 2;
+}
+.key_initiatives_section .custom-arrow{
+    display: none;
+}
+.introduction_section h5 {
+    font-size: 14px;
+    line-height: 24px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    text-align: left;
+    color: #C33531;
+    margin-top: 25px;
+}
+.engineering_heading h2 {
+    font-size: 32px;
+    line-height: 42px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 60px;
+    color: #C33531;
+}
+.engineering_grids h5 {
+    font-size: 16px;
+    line-height: 25px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    text-align: left;
+    color: #000;
+}
+.engineering_content {
+    height: auto;
+    margin-bottom: 15px;
+}
+.engineering_grids {
+    margin-bottom: 60px;
+}
+.gettouch_section {
+    background-color: #000000;
+    padding:70px 0px;
+}
+.gettouch_content h2 {
+    font-size: 42px;
+    line-height: 52px;
+    font-family: var(--medium-font);
+    font-weight: 400;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 30px;
+}
+.gettouch_content p {
+    font-size: 14px;
+    line-height: 24px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 0px;
+}
+.video-modal-content {
+    position: relative;
+    width: 95%;
+    max-width: 900px;
+}
+#closeModal {
+    position: absolute;
+    top: -61px;
+    right: -3px;
+    font-size: 45px;
+    color: #fff;
+    cursor: pointer;
+}
+iframe {
+    width: 100%;
+    height: 203px;
+    border: 0;
+    border-radius: 10px;
+}
+
+}
