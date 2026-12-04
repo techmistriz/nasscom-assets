@@ -152,7 +152,9 @@
         min-height: 0 !important;
         margin-bottom: 70px !important;
         padding-bottom: 0;
-        background: linear-gradient(#581212 0, #581212 calc(100% - 250px), transparent calc(100% - 250px)) !important;
+        background:
+            radial-gradient(ellipse 45% 30% at 46% 20%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
+            linear-gradient(#691f1e 0, #691f1e calc(100% - 250px), #ffffff calc(100% - 250px)) !important;
     }
 
     .chapter_banner_login .chapter_banner_colum {
@@ -202,6 +204,16 @@
 
 /* Tablet: keep the longer nav labels on one line. */
 @media (min-width: 768px) and (max-width: 1199px) {
+    .chapter_banner_login .video_content {
+        width: 80%;
+    }
+
+    .chapter_banner_login .video_content h4 {
+        font-size: 36px;
+        line-height: 48px;
+        margin-bottom: 30px;
+    }
+
     .header_home .top-head .mainmenu ul li a {
         white-space: nowrap;
         font-size: 10px;
@@ -223,7 +235,9 @@
         height: auto !important;
         margin-bottom: 50px !important;
         padding-bottom: 0;
-        background: linear-gradient(#581212 0, #581212 calc(100% - 200px), transparent calc(100% - 200px)) !important;
+        background:
+            radial-gradient(ellipse 45% 30% at 46% 20%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
+            linear-gradient(#691f1e 0, #691f1e calc(100% - 200px), #ffffff calc(100% - 200px)) !important;
     }
 
     .chapter_banner_login .chapter_banner_image {
@@ -244,5 +258,383 @@
         width: 100%;
         max-width: none;
         padding: 40px 20px;
+    }
+}
+
+/* Figma colours, all widths */
+.header_home .row .top-head {
+    background: linear-gradient(90deg, #b84339 0%, #a2322a 50%, #841c11 100%);
+}
+
+.header_home .row .bottom-head {
+    background: #f1e9e6;
+}
+
+.nsm_footer-homepage {
+    background: linear-gradient(90deg, #b84139 0%, #a0302a 45%, #831b12 100%);
+}
+
+.contact_us {
+    background-color: #ebebeb;
+}
+
+/* ==========================================================================
+   Desktop, matched to the Figma frame (designed at 1920px wide).
+   Sizes use vw so the page scales the same way the design does:
+   1920px = 100%, 1440px = 75%.
+   ========================================================================== */
+@media (min-width: 1200px) {
+
+    /* Page width: 1550px content area at 1920 */
+    .landingpage .container {
+        max-width: 80.729vw;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    /* Header */
+    .header_home {
+        top: 1.615vw;
+    }
+
+    .header_home > .container > .row {
+        margin: 0;
+    }
+
+    .header_home .row .top-head {
+        height: 5.104vw;
+        padding: 0 1.979vw;
+        background: linear-gradient(90deg, #b84339 0%, #a2322a 50%, #841c11 100%);
+        border-radius: 0.625vw 0.625vw 0 0;
+    }
+
+    .header_home .top-head .row {
+        height: 100%;
+        align-items: center;
+    }
+
+    .header_home .top-head .mainlogo,
+    .header_home .top-head .mainlogo img {
+        width: 10.521vw;
+    }
+
+    .header_home .top-head .mainmenu ul li a {
+        font-size: 0.729vw;
+        line-height: 0.833vw;
+    }
+
+    .header_home .row .bottom-head {
+        height: 3.125vw;
+        padding: 0 1.979vw;
+        background: #f1e9e6;
+        border-radius: 0 0 0.625vw 0.625vw;
+        display: flex;
+        align-items: center;
+    }
+
+    .header_home .row .bottom-head > .row {
+        width: 100%;
+        align-items: center;
+    }
+
+    .header_home .bottom-head .leftmenu ul,
+    .header_home .bottom-head .rightmenu ul {
+        margin: 0;
+    }
+
+    .header_home .bottom-head .leftmenu ul li a,
+    .header_home .bottom-head .rightmenu ul li a {
+        font-size: 0.990vw;
+        line-height: 1.250vw;
+    }
+
+    /* Hero: dark red with a soft glow behind the title, ending part-way
+       down the video box */
+    .chapter_banner_login {
+        background:
+            radial-gradient(ellipse 34% 30% at 46% 22%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
+            linear-gradient(#691f1e 0, #691f1e calc(100% - 17.135vw), #ffffff calc(100% - 17.135vw)) !important;
+        margin-bottom: 0 !important;
+    }
+
+    .chapter_banner_login .chapter_banner_colum {
+        margin-top: 14.167vw !important;
+    }
+
+    .chapter_banner_login .chapter_banner_content {
+        width: 100%;
+        margin-bottom: 1.510vw;
+    }
+
+    .chapter_banner_login .chapter_banner_content h5 {
+        font-size: 1.042vw;
+        line-height: 1.354vw;
+        margin: 0 0 1.354vw;
+    }
+
+    .chapter_banner_login .chapter_banner_content h1 {
+        font-size: 3.750vw;
+        line-height: 4.167vw;
+        margin: 0 0 2.500vw;
+    }
+
+    .chapter_banner_login .chapter_banner_content p {
+        font-size: 1.042vw;
+        line-height: 1.458vw;
+        margin: 0;
+    }
+
+    .chapter_banner_login .chapter_banner_image {
+        height: 33.854vw;
+    }
+
+    .review_form {
+        max-width: 39.948vw;
+        top: 5.208vw;
+        transform: translateX(-50%);
+    }
+
+    .chapter_banner_login .video_content h4 {
+        font-size: 2.500vw;
+        line-height: 3.021vw;
+        margin-bottom: 2.552vw;
+    }
+
+    .review_fields {
+        gap: 1.094vw 0.990vw;
+        margin-bottom: 1.979vw;
+    }
+
+    .review_fields input {
+        height: 2.396vw;
+        font-size: 0.833vw;
+        padding: 0 0.833vw;
+        border-radius: 0.312vw;
+    }
+
+    .review_consent {
+        margin-bottom: 2.292vw;
+    }
+
+    .review_form .quiz_button {
+        margin-top: 0;
+    }
+
+    .review_check:last-child {
+        margin-bottom: 0;
+    }
+
+    .review_check {
+        font-size: 0.729vw;
+        line-height: 1.146vw;
+        gap: 0.833vw;
+        margin-bottom: 1.250vw;
+    }
+
+    .review_checkbox {
+        flex-basis: 1.042vw;
+        width: 1.042vw;
+        height: 1.042vw;
+    }
+
+    .review_form .quiz_button a {
+        min-width: 20.000vw;
+        height: 4.271vw;
+        font-size: 0.938vw;
+        line-height: 4.271vw;
+        padding: 0 2.083vw;
+    }
+
+    /* Text sections */
+    .landingpage .key-insights.chapter_parha .col-md-10 {
+        width: 66.979vw;
+        flex: 0 0 auto;
+        padding: 0;
+    }
+
+    .landingpage .key-insights.chapter_parha .desc h2 {
+        font-size: 2.500vw;
+        line-height: 3.021vw;
+        margin: 0 0 1.146vw;
+    }
+
+    .landingpage .key-insights.chapter_parha .desc p,
+    .landingpage .key-insights.chapter_parha .desc li {
+        font-size: 1.042vw;
+        line-height: 1.667vw;
+    }
+
+    .landingpage .key-insights.chapter_parha .desc p {
+        margin-bottom: 0;
+    }
+
+    .landingpage .key-insights.chapter_parha .desc p + p.m-0,
+    .landingpage .key-insights.chapter_parha .desc p:not(.m-0) {
+        margin-bottom: 1.562vw;
+    }
+
+    .landingpage .key-insights.chapter_parha .desc > p:last-child {
+        margin-bottom: 0;
+    }
+
+    .landingpage .key-insights.chapter_parha .desc ol,
+    .landingpage .key-insights.chapter_parha .desc ul {
+        margin: 0;
+        padding-left: 1.667vw;
+    }
+
+    .key-insights.chapter_parha:not(.terms_section) {
+        padding: 4.635vw 0 4.948vw;
+        margin: 0;
+    }
+
+    .landingpage .key-insights.chapter_parha .desc {
+        margin: 0;
+        padding: 0;
+    }
+
+    .key-insights.chapter_parha hr.pillars {
+        margin: 1.302vw 0 3.281vw;
+        opacity: 0.25;
+    }
+
+    .key-insights.chapter_parha hr.pillars:nth-of-type(2) {
+        margin: 4.635vw 0 4.688vw;
+    }
+
+    /* Join the Conversation */
+    .quiz_page_video,
+    #upskill {
+        height: 56.250vw;
+        margin-top: 0;
+    }
+
+    .upskill_video_content {
+        width: 59.896vw;
+        top: 9.479vw;
+        transform: translateX(-50%);
+    }
+
+    .upskill_video_content span {
+        font-size: 1.042vw;
+        line-height: 1.458vw;
+    }
+
+    .upskill_video_content h3 {
+        font-size: 3.750vw;
+        line-height: 4.375vw;
+        margin: 0.625vw 0 0;
+    }
+
+    .upskill_divider {
+        width: 4.740vw;
+        height: 0.208vw;
+        margin: 2.083vw auto 2.604vw;
+    }
+
+    .upskill_divider_bottom {
+        margin: 2.344vw auto 2.708vw;
+    }
+
+    .upskill_video_content p {
+        font-size: 1.562vw;
+        line-height: 2.396vw;
+    }
+
+    .upskill_video_content p.mb-5 {
+        margin-bottom: 2.188vw !important;
+    }
+
+    .upskill_video_content a {
+        display: inline-block;
+        min-width: 19.115vw;
+        height: 4.271vw;
+        line-height: 4.271vw;
+        padding: 0 2.083vw;
+        font-size: 0.938vw;
+    }
+
+    /* Terms */
+    .landingpage .key-insights.terms_section {
+        padding: 3.125vw 0 4.531vw;
+        margin: 0;
+    }
+
+    /* Stay Connected */
+    .contact_us {
+        height: 7.604vw;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        background-color: #ebebeb;
+    }
+
+    .contact_us .container {
+        max-width: none;
+        padding: 0 4.115vw 0 8.646vw;
+    }
+
+    .contact_us .contact_us_row {
+        align-items: center;
+    }
+
+    .contact_us .col-md-3 h2 {
+        font-size: 2.396vw;
+        line-height: 2.917vw;
+        margin: 0;
+    }
+
+    .contact_us .col-md-9 ul {
+        margin: 0;
+        padding: 0;
+        justify-content: space-between;
+    }
+
+    .contact_us .col-md-9 ul li,
+    .contact_us .col-md-9 ul span,
+    .contact_us .col-md-9 ul a {
+        font-size: 1.042vw;
+        line-height: 1.562vw;
+    }
+
+    /* Footer */
+    .nsm_footer-homepage {
+        height: 15.365vw;
+        padding: 3.542vw 0 0;
+        background: linear-gradient(90deg, #b84139 0%, #a0302a 45%, #831b12 100%);
+    }
+
+    .nsm_footer-homepage .row.pb-4 {
+        padding-bottom: 1.250vw !important;
+    }
+
+    .nsm_footer-homepage .container .container {
+        padding: 0;
+    }
+
+    .footer_logo img {
+        width: 19.479vw;
+    }
+
+    .hastagfooter {
+        font-size: 1.562vw;
+        line-height: 1.875vw;
+        margin: 0;
+    }
+
+    .nsm_footer-homepage .nsm_footer-social a img {
+        width: 3.125vw;
+        height: 3.021vw;
+        object-fit: contain;
+    }
+
+    .nsm_footer-homepage .nsm_footer-social a {
+        margin: 0 0 0 1.510vw;
+    }
+
+    .footer_links a {
+        font-size: 0.938vw;
+        line-height: 1.250vw;
+        margin-left: 2.083vw;
     }
 }
