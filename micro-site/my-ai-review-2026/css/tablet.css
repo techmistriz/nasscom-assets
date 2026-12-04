@@ -7,7 +7,6 @@
        instead of a fixed height plus a width-based margin, which made the
        banner image cover the "Introduction" heading on tablets. The dark
        red band still stops part-way down the image, as on desktop. */
-    .chapter_banner_login,
     .chapter_banner_result {
         height: auto !important;
         min-height: 0 !important;
@@ -16,7 +15,7 @@
         background: linear-gradient(#581212 0, #581212 calc(100% - 280px), transparent calc(100% - 280px)) !important;
     }
 
-    .chapter_banner_login .chapter_banner_colum {
+    .chapter_banner_result .chapter_banner_colum {
         margin-top: 140px !important;
     }
 
