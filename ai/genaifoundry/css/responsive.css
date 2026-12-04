@@ -1,0 +1,322 @@
+@media (max-width: 1200px) {
+  /* 1024px */
+  body {
+    font-size: 1.125rem;
+  }
+  .sec_vision_mission::after {
+    display: none;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div .des .text {
+    max-width: 44rem;
+  }
+  .sec_eligibility_criteria {
+    background-color: var(--color-pink);
+  }
+  .sec_eligibility_criteria .container {
+    padding: 0 1.25rem;
+    border-radius: 0;
+  }
+}
+@media (max-width: 64rem) {
+  /* 1024px */
+  body {
+    font-size: 1.125rem;
+  }
+  .main-header .container .navbar .navigation .nav {
+    position: fixed;
+    width: 100%;
+    max-width: 20rem;
+    top: 4.5rem;
+    right: -22rem;
+    padding: 0.625rem 1rem;
+    background-color: var(--color-red);
+    transition: all 1s ease;
+  }
+  .main-header .container .navbar .navigation .nav ul {
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .main-header .container .navbar .navigation .nav ul li {
+    width: 100%;
+    border-bottom: 0.125rem solid var(--color-white);
+  }
+  .main-header .container .navbar .navigation .nav ul li a {
+    padding: 1rem 0;
+    color: var(--color-white);
+  }
+  .main-header .container .navbar .navigation .nav ul li a:hover, .main-header .container .navbar .navigation .nav ul li a:active {
+    background-color: var(--color-white);
+    padding: 1rem;
+  }
+  .main-header .container .navbar .navigation .nav ul li:last-child {
+    border-bottom: none;
+  }
+  .main-header .container .navbar .navigation .menu-bar {
+    position: relative;
+    display: block;
+  }
+  .main-header .container .navbar .navigation .menu-bar span {
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .nav {
+    right: 1.25rem;
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span {
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(1) {
+    transform: rotate(45deg);
+    top: 0.625rem;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(2) {
+    display: none;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(3) {
+    transform: rotate(-45deg);
+    bottom: 0.625rem;
+  }
+  .startup-benifits ul li .hover-img {
+    display: none !important;
+  }
+}
+@media (max-width: 61.938rem) {
+  /* 991px */
+  .sec_vision_mission .intro_gen_ai_div .row_div {
+    align-items: normal;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div .des {
+    width: 58%;
+    display: flex;
+    align-items: center;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div .des .text {
+    max-width: 100%;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div .img_wrap {
+    position: static;
+    margin: initial;
+    max-width: 100%;
+    width: 40%;
+    height: auto;
+  }
+  .sec_eligibility_criteria .container .Content .OfferList {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto;
+    gap: 1rem;
+  }
+  .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(1), .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(2), .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(3), .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(5) {
+    grid-column: span 2;
+    grid-row: auto;
+    height: 30rem;
+  }
+  .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(4) {
+    grid-column: span 4;
+    grid-row: auto;
+    order: 1;
+  }
+  .sec_our_team .content ul {
+    gap: 1rem;
+  }
+  .sec_our_team .content ul li {
+    width: 32%;
+  }
+  .sec_expectations_participants .Content .row_div .tab_listing ul {
+    margin-top: 1rem;
+  }
+  .sec_expectations_participants .Content .row_div .tab_listing ul li {
+    font-size: 1rem;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+    margin: 0 0 1rem;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row p {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 0;
+  }
+  .footer-div .footer-row .social-info {
+    margin: auto;
+  }
+  .footer-div .footer-row .social-info ul {
+    justify-content: center;
+  }
+  .footer-div .footer-row .left {
+    width: 100%;
+  }
+  .footer-div .footer-row .right {
+    width: 100%;
+    justify-content: center;
+  }
+  .bottom-footer .container .row_div {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .bottom-footer .container .row_div p {
+    width: 100%;
+    text-align: center;
+  }
+  .startup-benifits ul li .hover-img {
+    display: none !important;
+  }
+}
+@media (max-width: 47.938rem) {
+  /* 767px */
+  body {
+    font-size: 1.0625rem;
+  }
+  .SecHead {
+    margin-bottom: 2rem !important;
+  }
+  .SecBannerHome .BannerImg img {
+    height: 100%;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des .h1 {
+    font-size: 3rem;
+  }
+  .sec_vision_mission .row_div .img_wrap {
+    width: 100%;
+  }
+  .sec_vision_mission .row_div .des {
+    width: 100%;
+  }
+  .sec_vision_mission .intro_gen_ai_div {
+    margin: 1rem 0 0;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div {
+    align-items: normal;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div .des {
+    width: 100%;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div .des .text {
+    max-width: 100%;
+  }
+  .sec_vision_mission .intro_gen_ai_div .row_div .img_wrap {
+    width: 100%;
+  }
+  .sec_eligibility_criteria .container .Content .OfferList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(1), .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(2), .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(3), .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(5) {
+    height: 30rem;
+  }
+  .sec_eligibility_criteria .container .Content .OfferList .OfferItem:nth-child(4) {
+    grid-column: span 2;
+  }
+  .sec_gallery .Content ul li {
+    max-width: 48.5%;
+  }
+  .sec_our_team .content ul li {
+    width: 48%;
+  }
+  .sec_our_team .content ul li .teamImg img {
+    min-height: -moz-max-content;
+    min-height: max-content;
+  }
+  .sec_partners_multiple .content .partner_tabing {
+    margin-bottom: 2rem;
+  }
+  .sec_partners_multiple .content .partner_tabing ul {
+    gap: 1rem;
+  }
+  .sec_partners_multiple .content .partner_tabing_content .tab_item ul {
+    gap: 1rem;
+  }
+  .sec_partners_multiple .content .partner_tabing_content .tab_item ul li {
+    width: 100%;
+    max-width: 23%;
+  }
+  .sec_expectations_participants .Content .row_div {
+    flex-wrap: wrap;
+  }
+  .sec_expectations_participants .Content .row_div .tab_listing {
+    width: 100%;
+  }
+  .sec_expectations_participants .Content .row_div .tab_listing ul li {
+    font-size: 1.125rem;
+  }
+  .sec_expectations_participants .Content .row_div .tab_img_Wraper {
+    width: 100%;
+  }
+  .startup-benifits ul li .hover-img {
+    display: none !important;
+  }
+}
+@media (max-width: 37.438rem) {
+  /* 599px */
+  .h1 {
+    font-size: 2rem;
+    line-height: 2.5rem;
+  }
+  .section-inside-space {
+    padding: 3rem 0;
+  }
+  .SecBannerHome {
+    height: 80vh;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des .h1 {
+    font-size: 3rem;
+    line-height: 3rem;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des .h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.625rem;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des p {
+    font-size: 1.25rem;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .ImgWrap {
+    border-radius: 0 4rem 0 4rem;
+  }
+  .sec_gallery .Content ul li {
+    max-width: 100%;
+  }
+  .sec_our_team .content ul li {
+    width: 100%;
+  }
+  .sec_partners_multiple .content .partner_tabing {
+    margin-bottom: 2rem;
+  }
+  .sec_partners_multiple .content .partner_tabing ul {
+    flex-wrap: wrap;
+  }
+  .sec_partners_multiple .content .partner_tabing ul li {
+    width: 47%;
+  }
+  .sec_partners_multiple .content .partner_tabing ul li a {
+    width: 100%;
+    text-align: center;
+  }
+  .sec_partners_multiple .content .partner_tabing_content .tab_item ul li {
+    max-width: 31%;
+  }
+}
+@media (max-width: 30rem) {
+  /* 480px */
+  body {
+    font-size: 1rem;
+  }
+  .SecBannerHome .BannerContent {
+    align-items: flex-end;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des {
+    max-width: 100%;
+    text-align: center;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des .h1 {
+    text-align: center;
+  }
+  .sec_partners_multiple .content .partner_tabing_content .tab_item ul li {
+    max-width: 47%;
+  }
+}/*# sourceMappingURL=responsive.css.map */

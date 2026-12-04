@@ -1,0 +1,518 @@
+@media (max-width: 1200px) {
+    /* 1024px */
+    body {
+        font-size: 1.125rem;
+    }
+    .sec_vision_mission {
+        &::after {
+            display: none;
+        }
+        .intro_gen_ai_div {
+            .row_div {
+                .des {
+                    .text {
+                        max-width: 44rem;
+                    }
+                }
+            }
+        }
+    }
+    .sec_eligibility_criteria {
+        background-color: var(--color-pink);
+        .container {
+            padding: 0 1.25rem;
+            border-radius: 0;
+        }
+    }
+}
+@media (max-width: 64rem) {
+    /* 1024px */
+    body {
+        font-size: 1.125rem;
+    }
+    .main-header {
+        .container {
+            .navbar {
+                .navigation {
+                    .nav {
+                        position: fixed;
+                        width: 100%;
+                        max-width: 20rem;
+                        top: 4.5rem;
+                        right: -22rem;
+                        padding: 0.625rem 1rem;
+                        background-color: var(--color-red);
+                        transition: all 1s ease;
+
+                        ul {
+                            flex-wrap: wrap;
+                            gap: 0;
+                            li {
+                                width: 100%;
+                                border-bottom: 0.125rem solid var(--color-white);
+                                a {
+                                    padding: 1rem 0;
+                                    color: var(--color-white);
+                                    &:hover,
+                                    &:active {
+                                        background-color: var(--color-white);
+                                        padding: 1rem;
+                                    }
+                                }
+                                &:last-child {
+                                    border-bottom: none;
+                                }
+                            }
+                        }
+                    }
+                    .menu-bar {
+                        position: relative;
+                        display: block;
+                        span {
+                            transition: all 1s ease;
+                        }
+                    }
+                }
+            }
+        }
+        &.showNavigation {
+            .container {
+                .navbar {
+                    .navigation {
+                        .nav {
+                            right: 1.25rem;
+                            transition: all 1s ease;
+                        }
+                        .menu-bar {
+                            span {
+                                transition: all 1s ease;
+                                &:nth-of-type(1) {
+                                    transform: rotate(45deg);
+                                    top: 0.625rem;
+                                }
+                                &:nth-of-type(2) {
+                                    display: none;
+                                }
+                                &:nth-of-type(3) {
+                                    transform: rotate(-45deg);
+                                    bottom: 0.625rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .startup-benifits {
+        ul {
+            li {
+                .hover-img {
+                    display: none !important;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 61.938rem) {
+    /* 991px */
+    .sec_vision_mission {
+        .intro_gen_ai_div {
+            .row_div {
+                align-items: normal;
+                .des {
+                    width: 58%;
+                    display: flex;
+                    align-items: center;
+                    .text {
+                        max-width: 100%;
+                    }
+                }
+                .img_wrap {
+                    position: static;
+                    margin: initial;
+                    max-width: 100%;
+                    width: 40%;
+                    height: auto;
+                }
+            }
+        }
+    }
+    .sec_eligibility_criteria {
+        .container {
+            .Content {
+                .OfferList {
+                    grid-template-columns: repeat(4, 1fr);
+                    grid-template-rows: auto;
+                    gap: 1rem;
+
+                    .OfferItem {
+                        &:nth-child(1),
+                        &:nth-child(2),
+                        &:nth-child(3),
+                        &:nth-child(5) {
+                            grid-column: span 2;
+                            grid-row: auto;
+                            height: 30rem;
+                        }
+                        &:nth-child(4) {
+                            grid-column: span 4;
+                            grid-row: auto;
+                            order: 1;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .sec_our_team {
+        .content {
+            ul {
+                gap: 1rem;
+                li {
+                    width: 32%;
+                }
+            }
+        }
+    }
+    .sec_expectations_participants {
+        .Content {
+            .row_div {
+                .tab_listing {
+                    ul {
+                        margin-top: 1rem;
+                        li {
+                            font-size: 1rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .footer-div {
+        .footer-row {
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            .h1 {
+                text-align: center;
+                margin: 0 0 1rem;
+            }
+            .h3 {
+                text-align: center;
+            }
+            p {
+                text-align: center;
+                width: 100%;
+                margin-bottom: 0;
+            }
+            .social-info {
+                margin: auto;
+                ul {
+                    justify-content: center;
+                }
+            }
+            .left {
+                width: 100%;
+            }
+            .right {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    }
+    .bottom-footer {
+        .container {
+            .row_div {
+                flex-wrap: wrap;
+                gap: 0.5rem;
+                p {
+                    width: 100%;
+                    text-align: center;
+                }
+            }
+        }
+    }
+        .startup-benifits {
+        ul {
+            li {
+                .hover-img {
+                    display: none !important;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 47.938rem) {
+    /* 767px */
+    body {
+        font-size: 1.0625rem;
+    }
+    .SecHead {
+        margin-bottom: 2rem !important;
+    }
+
+    .SecBannerHome {
+        .BannerImg {
+            img {
+                height: 100%;
+            }
+        }
+        .BannerContent {
+            .container {
+                .RowDiv {
+                    .Des {
+                        .h1 {
+                            font-size: 3rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .sec_vision_mission {
+        .row_div {
+            .img_wrap {
+                width: 100%;
+            }
+            .des {
+                width: 100%;
+            }
+        }
+        .intro_gen_ai_div {
+            margin: 1rem 0 0;
+            .row_div {
+                align-items: normal;
+                .des {
+                    width: 100%;
+                    .text {
+                        max-width: 100%;
+                    }
+                }
+                .img_wrap {
+                    width: 100%;
+                }
+            }
+        }
+    }
+    .sec_eligibility_criteria {
+        .container {
+            .Content {
+                .OfferList {
+                    grid-template-columns: repeat(2, 1fr);
+                    .OfferItem {
+                        &:nth-child(1),
+                        &:nth-child(2),
+                        &:nth-child(3),
+                        &:nth-child(5) {
+                            height: 30rem;
+                        }
+                        &:nth-child(4) {
+                            grid-column: span 2;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .sec_gallery {
+        .Content {
+            ul {
+                li {
+                    max-width: 48.5%;
+                }
+            }
+        }
+    }
+    .sec_our_team {
+        .content {
+            ul {
+                li {
+                    width: 48%;
+                    .teamImg {
+                        img {
+                            min-height: max-content;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .sec_partners_multiple {
+        .content {
+            .partner_tabing {
+                margin-bottom: 2rem;
+                ul {
+                    gap: 1rem;
+                }
+            }
+            .partner_tabing_content {
+                .tab_item {
+                    ul {
+                        gap: 1rem;
+                        li {
+                            width: 100%;
+                            max-width: 23%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .sec_expectations_participants {
+        .Content {
+            .row_div {
+                flex-wrap: wrap;
+                .tab_listing {
+                    width: 100%;
+                    ul {
+                        li {
+                            font-size: 1.125rem;
+                        }
+                    }
+                }
+                .tab_img_Wraper {
+                    width: 100%;
+                }
+            }
+        }
+    }
+        .startup-benifits {
+        ul {
+            li {
+                .hover-img {
+                    display: none !important;
+                }
+            }
+        }
+    }
+}
+@media (max-width: 37.438rem) {
+    /* 599px */
+    .h1 {
+        font-size: 2rem;
+        line-height: 2.5rem;
+    }
+    .section-inside-space {
+        padding: 3rem 0;
+    }
+
+    .SecBannerHome {
+        height: 80vh;
+        .BannerContent {
+            .container {
+                .RowDiv {
+                    .Des {
+                        .h1 {
+                            font-size: 3rem;
+                            line-height: 3rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecBannerHome {
+        .BannerContent {
+            .container {
+                .RowDiv {
+                    .Des {
+                        .h1 {
+                            font-size: 2.5rem;
+                            margin-bottom: 0.625rem;
+                        }
+                        p {
+                            font-size: 1.25rem;
+                        }
+                    }
+                    .ImgWrap {
+                        border-radius: 0 4rem 0 4rem;
+                    }
+                }
+            }
+        }
+    }
+    .sec_gallery {
+        .Content {
+            ul {
+                li {
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+    .sec_our_team {
+        .content {
+            ul {
+                li {
+                    width: 100%;
+                }
+            }
+        }
+    }
+    .sec_partners_multiple {
+        .content {
+            .partner_tabing {
+                margin-bottom: 2rem;
+                ul {
+                    flex-wrap: wrap;
+                    li {
+                        width: 47%;
+                        a {
+                            width: 100%;
+                            text-align: center;
+                        }
+                    }
+                }
+            }
+            .partner_tabing_content {
+                .tab_item {
+                    ul {
+                        li {
+                            max-width: 31%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+@media (max-width: 30rem) {
+    /* 480px */
+    body {
+        font-size: 1rem;
+    }
+    .SecBannerHome {
+        .BannerContent {
+            align-items: flex-end;
+            .container {
+                .RowDiv {
+                    .Des {
+                        max-width: 100%;
+                        .h1 {
+                            text-align: center;
+                        }
+                        text-align: center;
+                    }
+                }
+            }
+        }
+    }
+    .sec_partners_multiple {
+        .content {
+            .partner_tabing_content {
+                .tab_item {
+                    ul {
+                        li {
+                            max-width: 47%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

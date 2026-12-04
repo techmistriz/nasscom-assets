@@ -1,0 +1,461 @@
+$color_1: rgba(255, 255, 255, 1);
+
+/* .navigation {
+        display: none;
+    } */
+/* .attend-content ul li:hover .mid-text p {
+        max-width: 300px;
+    } */
+/* .attend-content ul li .des .small-heading {
+        max-width: 350px !important;
+    } */
+@media screen and (max-width: 1300px) {
+  section.over-view-section {
+    padding-top: 20px;
+  }
+  .summits-tabs-content {
+    .des {
+      .img {
+        max-width: 350px;
+      }
+    }
+  }
+  .insights-glance-sec {
+    padding: 20px 0 0;
+  }
+  .tab-itms-content.tab-itms-1 {
+    top: 0;
+  }
+  .tab-itms-content.tab-itms-2 {
+    top: 80px;
+  }
+  .tab-itms-content.tab-itms-3 {
+    top: 160px;
+  }
+  .tab-itms-content.tab-itms-4 {
+    bottom: 20px;
+  }
+}
+@media screen and (max-width: 1199px) {
+  .in-side-glance-content {
+    margin-left: 0;
+    background: none;
+    &:after {
+      display: none;
+    }
+  }
+  .over-view-second-part {
+    margin: 30px 0 0;
+  }
+  .over-view-content {
+    padding: 0 0px;
+  }
+  section.over-view-section {
+    background-image: none !important;
+  }
+
+  .member-itms {
+    width: 30%;
+  }
+  .insights-glance-sec {
+    background-image: none;
+  }
+  .summits-wrapper {
+    .summits-tabs {
+      width: 28%;
+      ul {
+        li {
+          padding: 15px 40px 15px 10px;
+          font-size: 16px;
+        }
+        li.active {
+          &:after {
+            right: 10px;
+          }
+        }
+      }
+    }
+    .summits-tabs-wrapper {
+      width: 72%;
+    }
+  }
+  .over-view-second-content {
+    &:before {
+      display: none;
+    }
+    &:after {
+      display: none;
+    }
+  }
+}
+@media screen and (max-width: 1023px) {
+  .over-view-second-part {
+    background: none;
+    margin-left: 0px;
+    padding: 0px 0 40px;
+  }
+}
+@media screen and (max-width: 991px) {
+  .bn-title {
+    img {
+      margin: 0 auto 0px;
+    }
+  }
+  .insights-glance-sec {
+    padding: 20px 0 40px;
+    padding: 10px 0 0px;
+  }
+  .summits-wrapper {
+    flex-wrap: wrap;
+    .summits-tabs {
+      width: 100%;
+      display: none;
+    }
+    .summits-tabs-wrapper {
+      width: 100%;
+      padding-bottom: 50px;
+    }
+  }
+  .summits-tabs-content {
+    .des {
+      .img {
+        max-width: 100%;
+        display: none;
+      }
+      .tab-text {
+        width: 100%;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 700px;
+        margin: auto;
+        padding-top: 20px;
+      }
+      padding: 15px 0 0;
+    }
+  }
+  .tab-itms-content.tab-itms-1 {
+    top: 9px;
+  }
+  .tab-itms-content.tab-itms-4 {
+    bottom: 48px;
+  }
+  .tab-itms-content.tab-itms-3 {
+    top: 202px;
+  }
+  .tab-itms-content.tab-itms-2 {
+    top: 106px;
+  }
+  .resp-toggle {
+    display: block;
+  }
+  .close {
+    display: block;
+  }
+  .navigation {
+    position: fixed;
+    background: linear-gradient(90deg, #911831 0%, #ea522a 100%);
+    right: -300px;
+    top: 55px;
+    max-width: 300px;
+    z-index: 9;
+    padding: 30px 0;
+    transition: all linear 0.5s;
+    ul {
+      flex-wrap: wrap;
+      padding-top: 20px;
+      li {
+        list-style: none;
+        margin: 8px 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 1);
+        width: 100%;
+        &:last-child {
+          border: none;
+        }
+        a {
+          padding: 15px 0;
+          color: $color_1;
+        }
+      }
+    }
+  }
+  .navigation.show {
+    right: 0;
+  }
+  .mobile-banner {
+    display: block;
+  }
+  .desktop-banner {
+    display: none;
+  }
+  .home-banner-sec {
+    .container {
+      align-items: flex-start;
+      justify-content: center;
+      padding-top: 70px;
+    }
+    .des {
+      max-width: 100%;
+      text-align: center;
+      ul {
+        justify-content: center;
+        li {
+          width: 23%;
+          &:after {
+            right: 10px;
+            top: 0;
+          }
+        }
+      }
+    }
+  }
+
+  .spread-dt-itms {
+    width: 49%;
+    margin-bottom: 10px;
+  }
+  .partners-itms {
+    .img {
+      margin: 0 10px 20px;
+    }
+  }
+  .speakers-member {
+    justify-content: space-around;
+  }
+  .member-itms {
+    width: 45%;
+  }
+
+  .over-view-content {
+    width: 100%;
+    overflow: auto;
+  }
+  .Objectives-itms {
+    width: 32%;
+  }
+  .over-view-section {
+    .left {
+      display: none;
+    }
+    .heading {
+      text-align: center;
+    }
+    .right {
+      width: 100%;
+    }
+    .text {
+      text-align: center;
+    }
+  }
+  .over-view-second-part {
+    margin: 0px auto 0;
+  }
+  .tab-itms-content {
+    position: static;
+    width: 49%;
+    margin-bottom: 20px;
+    ul {
+      display: block;
+    }
+  }
+  .tab-text {
+    .tab-itms-content {
+      .small-heading {
+        &:after {
+          right: auto;
+          display: none;
+        }
+      }
+    }
+  }
+  .heading-tab {
+    display: block;
+  }
+  .footer-div {
+    .footer-row {
+      .col-50 {
+        .social-info {
+          ul {
+            justify-content: center;
+            width: 100%;
+            justify-content: center;
+            width: 100%;
+          }
+        }
+        max-width: 100%;
+      }
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      text-align: center;
+      .h1 {
+        text-align: center;
+        font-size: 2.75rem;
+      }
+      .h3 {
+        text-align: center;
+      }
+      .Contact-info {
+        text-align: center;
+      }
+      .footer-logo {
+        display: none;
+      }
+    }
+  }
+  .why-attend-sec {
+    .itemsec {
+      width: 45%;
+    }
+  }
+}
+@media screen and (max-width: 767px) {
+  .home-banner-sec {
+    .des {
+      ul {
+        li {
+          width: 30%;
+          line-height: 28px;
+          &:last-child {
+            width: 100%;
+          }
+          &:nth-of-type(3) {
+            &:after {
+              display: none;
+            }
+          }
+          &:after {
+            right: 0px;
+          }
+        }
+        margin-bottom: 10px;
+        padding-bottom: 5px;
+      }
+    }
+  }
+  h1 {
+    font-size: 28px;
+    line-height: 45px;
+  }
+  .spread-dt-itms {
+    width: 100%;
+    .img {
+      margin: auto;
+    }
+  }
+  .member-itms {
+    width: 45%;
+    .des {
+      .so-icon {
+        right: 78px;
+      }
+    }
+    .text {
+      padding: 10px 0;
+    }
+  }
+  .heading {
+    font-size: 30px;
+  }
+  .des {
+    .bn-title {
+      display: none;
+    }
+  }
+  .over-view-second-content {
+    gap: 20px;
+  }
+  .Objectives-itms {
+    width: 100%;
+  }
+  .why-attend-sec {
+    .itemsec {
+      width: 100%;
+    }
+  }
+}
+@media screen and (max-width: 599px) {
+  .home-banner-sec {
+    .container {
+      padding-top: 70px;
+    }
+  }
+  .bn-title {
+    line-height: 40px;
+  }
+  h1 {
+    line-height: 40px;
+  }
+  section.why-attend-sec {
+    padding: 10px 0 60px;
+  }
+  section.book-your-tiket-sec {
+    padding: 10px 0 30px;
+  }
+  section.our-speakers-sec {
+    padding: 10px 0 30px;
+  }
+  section.spread-word-sec {
+    padding: 10px 0 30px;
+  }
+  section.over-view-section {
+    padding: 10px 0 30px;
+  }
+  section.partners-sec {
+    padding: 10px 0 0;
+  }
+  .member-itms {
+    width: 100%;
+  }
+  .partners-itms-logo {
+    width: 100%;
+  }
+  .partners-itms {
+    .img {
+      margin: auto;
+    }
+    justify-content: center;
+    padding: 0 0px 40px;
+  }
+}
+@media screen and (max-width: 479px) {
+  header.header {
+    position: static;
+    background: rgba(255, 255, 255, 1);
+  }
+  .tab-itms-content {
+    width: 100%;
+    min-height: auto;
+  }
+  .member-itms {
+    width: 100%;
+  }
+  .bn-title {
+    font-size: 30px;
+    line-height: 22px;
+    font-size: 22px;
+  }
+  h1 {
+    font-size: 30px;
+    line-height: 22px;
+    font-size: 22px;
+    line-height: 30px;
+  }
+  .home-banner-sec {
+    .des {
+      ul {
+        li {
+          font-size: 18px;
+          line-height: 30px;
+          &:after {
+            font-size: 16px;
+          }
+        }
+      }
+      p {
+        font-size: 16px;
+        margin-bottom: 0;
+      }
+    }
+  }
+}
