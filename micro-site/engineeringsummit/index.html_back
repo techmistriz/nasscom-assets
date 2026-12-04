@@ -1,0 +1,1715 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Nasscom Design Engineering Summit </title>
+  <meta charset="UTF-8">
+  <meta name="description" content=" Join Nasscom Design & Engineering Summit 2025 - India's premier engineering event, where industry leaders explore and chart the course for self-evolving autonomous systems, AI, core engineering and sovereign technologies.">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/x-icon" href="images/favicon.png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick.min.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.8/slick-theme.min.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link href="css/stylesheet.css" rel="stylesheet" />
+  <link href="js/crousel.js" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="slick/slick.css" />
+  <link rel="stylesheet" type="text/css" href="slick/slick-theme.css" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SSQV1EGQM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-4SSQV1EGQM');
+  </script>
+</head>
+
+<style type="text/css">
+  .slider {
+    width: 100%;
+    /*margin: 100px auto;*/
+  }
+
+  .slick-slide {
+    margin: 0px 10px;
+  }
+
+  .slick-slide img {
+    width: 100%;
+  }
+
+  .slick-prev:before,
+  .slick-next:before {
+    color: black;
+  }
+
+  .slick-slide {
+    transition: all ease-in-out 0.3s;
+    opacity: 1;
+  }
+
+  .slick-active {
+    opacity: 1;
+  }
+
+  .slick-current {
+    opacity: 1;
+  }
+
+  .slider ul {
+    list-style: none;
+  }
+
+  .slider ul li {
+    margin: 10px;
+    padding: 0px 15px;
+  }
+
+  /* .slider .owl-carousel .owl-nav button.owl-next,
+    .owl-carousel .owl-nav button.owl-prev,
+    .owl-carousel button.owl-dot {
+      display: none;
+    } */
+  #important-information .slider .owl-carousel {
+    padding: 0;
+  }
+
+  @media (max-width: 767px) {
+    .slider ul {
+      padding: 0;
+    }
+
+    #mobileedge {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+</style>
+
+<body class="landingpage">
+
+  <!-- <div class="mymodal">
+      <div class="overlay"></div>
+      <div class="modal-copy" style="background: url('assets/images/christmasbg.webp'); background-size: cover;">
+          <div class="contxt">
+              <p>Thank You for Making #nasscomGCCSummit & Awards 2025 a Success!</p>
+              <p>The 15th edition of the Nasscom GCC Summit & Awards 2025 brought together over 1,300 global leaders and 80+ visionary speakers across 30+ dynamic sessions, exploring the bold ideas shaping the future of Global Capability Centers.</p>
+              <p>From 40 cutting-edge startups at the Tech Café to 11 power-packed roundtables, the summit delivered high-impact conversations, exclusive report launches, and wide media coverage with 80+ stories across print and digital platforms.</p>
+              <p>A heartfelt thank you to our 37 sponsors and partners.</p>
+              <p>Stay tuned to our social channels for exclusive videos, speaker highlights, and more!</p>
+              <img src="images/logo.svg" alt="" class="modallogo">
+              <div class="nsm_popup-social">
+                <a href="https://www.youtube.com/NasscomVideos" target="_blank"><img class="youtube__logo--width" src="images/mdi_youtube-red.svg"></a>
+                
+                <a href="https://www.instagram.com/nasscom_in/" target="_blank"><img alt="" src="images/ri_instagram-fill-red.svg"></a>
+                <a href="https://www.linkedin.com/company/nasscom-india/" target="_blank"><img alt="" src="images/mdi_linkedin-red.svg" class="linkeicon"></a> 
+                <a href="https://www.facebook.com/nasscomOfficial/" target="_blank">
+                  <img alt="" src="images/fe_facebook-red.svg"></a>
+              </div>
+          </div>
+          <div class="closebtn"><img src="images/lucide_x-circle.svg"></div>
+      </div>
+  </div> -->
+
+  <header class="header_home">
+    <div class="container">
+      <div class="row">
+        <div class="top-head">
+          <div class="row">
+            <div class="col-md-3">
+              <div class="mainlogo">
+                <a href="#">
+                  <img src="images/Logo-White.svg" alt="nasscom" />
+                </a>
+              </div>
+            </div>
+            <div class="col-md-9">
+              <div class="mainmenu">
+                <ul>
+                  <li><a href="#overview">overview</a></li>
+                  <!-- <li><a href="https://peoplesummit2025.sched.com/" target="_blank">AGENDA</a></li> -->
+                  <li><a href="#for_whom">SPEAKERS</a></li>
+                  <!-- <li><a href="#">SPONSORS</a></li> -->
+                  <li><a href="#registerlink">REGISTER NOW</a></li>
+                  <li><a href="#venue">CONTACT US</a></li>
+                  <li><a href="https://forms.office.com/Pages/ResponsePage.aspx?id=ouWuK3_DFkODp8x_ZhmYrszAsL_HI0BMum5il6twoh1UNFVWVFVOV1JEWEs2Uk0zUEUxM1JVWTFNRS4u" target="_blank">Agenda</a></li>
+                  <li class="sepmenu"><a href="https://nasscom.in/engineeringsummit2024/" target="_blank">DES 2024</a>
+                  </li>
+                </ul>
+              </div>
+              <div class="hamburger_icon">
+                <img alt="" src="images/lucide_menu.svg" class="toggle_icon on" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bottom-head">
+          <div class="row">
+            <div class="col-md-5">
+              <div class="leftmenu">
+                <ul>
+                  <li>
+                    <a href="#">Design & Engineering Summit 2025</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-7">
+              <div class="rightblock fordesk">
+                <div class="rightmenu">
+                  <ul>
+                    <li>
+                      <a target="_blank"
+                        href="https://forms.office.com/pages/responsepage.aspx?id=ouWuK3_DFkODp8x_ZhmYrm20AYSXUoRDmy7GQd308A9UNzFWUVo4OVlFU1FSUTJKTTdFTzJZMUxSWS4u&route=shorturl"
+                        style="text-transform: none;">Engineering The Future: Built to Think, Built to Evolve</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="rightblock formobile">
+                <div class="rightmenu">
+                  <a href="#introduction">Design & Engineering Summit 2025</a>
+                  <a target="_blank"
+                    href="https://forms.office.com/pages/responsepage.aspx?id=ouWuK3_DFkODp8x_ZhmYrm20AYSXUoRDmy7GQd308A9UNzFWUVo4OVlFU1FSUTJKTTdFTzJZMUxSWS4u&route=shorturl">Engineering The Future: Built to Think, Built to Evolve</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="nsm_fix-nav-inner">
+    <ul class="nsm_navbar-inner">
+      <li><a href="#overview">overview</a></li>
+      <!-- <li><a href="https://peoplesummit2025.sched.com/" target="_blank">AGENDA</a></li> -->
+      <li><a href="#for_whom">SPEAKERS</a></li>
+      <!-- <li><a href="#">SPONSORS</a></li> -->
+      <li><a href="#registerlink">REGISTER NOW</a></li>
+      <li><a href="#venue">CONTACT US</a></li>
+      <li><a href="https://forms.office.com/Pages/ResponsePage.aspx?id=ouWuK3_DFkODp8x_ZhmYrszAsL_HI0BMum5il6twoh1UNFVWVFVOV1JEWEs2Uk0zUEUxM1JVWTFNRS4u" target="_blank">Agenda</a></li>
+      <li class="sepmenumob">
+        <a href="https://nasscom.in/engineeringsummit/" target="_blank">DES 2024</a>
+      </li>
+    </ul>
+    <div class="hamburger_icon">
+      <img alt="" src="images/close_icon.svg" class="close_icon" />
+    </div>
+  </div>
+  <section class="banner-nasscom">
+    <video autoplay muted loop playsinline id="myVideo">
+      <source src="images/erd_images/er&d-banner-vedio.mp4" type="video/mp4" />
+    </video>
+    <div class="container">
+      <div class="row rowslider">
+        <div class="col-md-12">
+          <div id="demo" class="main-banner-text carousel carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <h2 class="tag-title animate__animated animate__fadeInUp">
+                  Nasscom
+                </h2>
+                <h3>
+                  Design & Engineering Summit
+                </h3>
+                <h4 class="sep-ele">Engineering The Future: Built to Think, Built to Evolve</h4>
+                <h3 class="date">
+                  September 11-12, 2025 | Sheraton Grand Whitefield, Bengaluru
+                </h3>
+                <div class="action-btn">
+                  <a href="#registerlink">REGISTER NOW</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5"></div>
+      </div>
+      <div class="row align-items-center buttonrow">
+        <div class="col-md-12">
+          <div class="down-arrow">
+            <a href="#overview"><img src="images/lucide_circle-arrow-down-white.svg" alt="" /></a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="key-insights">
+    <div class="container">
+      <div class="row justify-content-center mt-5">
+        <div class="col-md-5" id="overview">
+          <div class="text-left">
+            <h4 class="about">About the Event</h4>
+          </div>
+        </div>
+        <div class="col-md-5" id="overview">
+          <div class="text-right">
+            <h4 class="about_right">Engineer the future with us</h4>
+          </div>
+        </div>
+      </div>
+      <hr class="about_line">
+      <div class="row justify-content-center">
+        <div class="col-md-10">
+          <div class="desc">
+            <p>
+              In a world where technology evolves exponentially, we face a profound question: Are we building systems
+              that merely advance capabilities, or ones that fundamentally transform how innovation itself happens? The
+              17th Edition of the nasscom Design & Engineering Summit confronts this distinction head-on, bringing
+              together industry leaders, global visionaries, disruptors, and innovators who are architecting the very
+              systems that will shape and engineer our future.
+            </p>
+            <p>
+              While 2024 explored AI integration foundations, 2025 examines the critical shift toward self-evolving
+              intelligence, products that think, systems that learn, and ecosystems that adapt autonomously. As India's
+              engineering R&D impact prepares to double by 2030, we're convening those who understand that true
+              leadership means engineering with foresight.
+            </p>
+            <p>
+              Join fellow pioneers in reimagining the relationship between human ingenuity and technological capability.
+              In an increasingly fragmented world, this summit isn't about predicting the future, it's about designing
+              the frameworks that will shape it.
+            </p>
+          </div>
+          <!-- <div class="col-md-8">
+            <div class="text-center">
+              <a href="https://in.explara.com/e/peoplesummit2025" target="_blank" class="rd-btn_light"
+                >REGISTER</a>
+            </div>
+          </div> -->
+
+        </div>
+      </div>
+  </section>
+
+
+  <section class="engineer-the-future">
+    <div class="container">
+      <div class="row text-center justify-content-center">
+        <div class="col-md-8 ">
+          <h4>Engineer the future with us </h4>
+          <h5>Join us at the forefront of transformation where the next decade of innovation unfolds. Don't just witness
+            the future, engineer it with us.</h5>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="image-box">
+            <img src="images/erd_images/global.jpg" alt="global">
+          </div>
+          <div class="content-box">
+            <h5>Global Perspectives</h5>
+            <p>Gain practical, hard-won insights from accomplished global leaders who have successfully implemented
+              cutting-edge technologies to build smarter, more adaptive solutions across industries.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="image-box">
+            <img src="images/erd_images/strategic.jpg" alt="strategic">
+          </div>
+          <div class="content-box">
+            <h5>Strategic Frameworks</h5>
+            <p>Discover actionable strategic frameworks in carefully designed sessions, accelerating your implementation
+              of intelligent and self-evolving systems across sectors through industry-first engineering and design
+              methodologies.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="image-box">
+            <img src="images/erd_images/workshops.jpg" alt="workshops">
+          </div>
+          <div class="content-box">
+            <h5>Workshops & Masterclasses</h5>
+            <p>Engage in focused learning led by experienced practitioners, emphasizing practical applications and
+              measurable value. These sessions will equip you with implementable techniques for your organization.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-4">
+          <div class="image-box">
+            <img src="images/erd_images/tech_cafes.jpg" alt="tech_cafes">
+          </div>
+          <div class="content-box">
+            <h5>Tech Cafes</h5>
+            <p>Explore an exclusive showcase of emerging technologies ripe for implementation in building the next
+              generation of intelligent and adaptive products.</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="image-box">
+            <img src="images/erd_images/networking.jpg" alt="networking">
+          </div>
+          <div class="content-box">
+            <h5>Networking Opportunities</h5>
+            <p>Some of the best partnerships begin with a conversation over coffee. Establish valuable connections with
+              professionals from organizations at comparable stages of their journey towards intelligent and
+              interconnected engineering solutions. </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="image-box">
+            <img src="images/erd_images/trend-analysis.jpg" alt="trend-analysis">
+          </div>
+          <div class="content-box">
+            <h5>Trend Analysis</h5>
+            <p>In a world drowning in data but starving for insight, our sessions cut through the noise to highlight the
+              patterns and possibilities that matter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <h4>The Pillars of Transformation</h4>
+        </div>
+      </div>
+
+      <div class="row mb-5">
+        <div class="col-md-1"><h5>01</h5></div>
+        <div class="col-md-5 image-section">
+          <img src="images/erd_images/pillars_image1_new.jpg" alt="pillars_image1_new" width="100%">
+        </div>
+        <div class="col-md-5 list-section">
+          <h3>Intelligence Everywhere</h3>
+          <p>Products are no longer passive—they are becoming intelligent systems with built-in autonomy, real-time sensing, and software-defined behavior. This pillar explores how engineering teams are embedding AI-native workflows, decision loops, and continuous learning into physical products across sectors like mobility, medtech, compute, and aerospace.</p>
+          <div class="list-wrapper">            
+            <ul>
+              <li>AI-native engineering and generative workflows</li>
+              <li>Embedded autonomy and software-defined systems</li>
+              <li>Real-time responsiveness at the edge</li>
+              <li>GenAI’s impact on engineering roles and development</li>
+              <li>Bio-integrated and system-aware product design</li>
+            </ul>
+          </div>
+          <span class="read-toggle">Read More</span>                      
+        </div>
+      </div>
+
+        <div class="row mb-5 flex-md-row-reverse reverse_row">
+          <div class="col-md-1 order-md-3"><h5>02</h5></div>                    
+            <div class="col-md-5 image-section">
+              <img src="images/erd_images/pillars_image2.jpg" alt="key-conversations-image2" width="100%">
+            </div>
+            <div class="col-md-5 list-section">
+              <h3>Core Reinvented</h3>
+              <p>High-performance physical products demand more than software—they require excellence in mechanical integrity, material science, structural optimization, and manufacturability. This pillar explores how engineering leaders are modernizing the fundamentals—turning thermal, structural, and propulsion challenges into scalable, real-world innovations.</p>
+              <div class="list-wrapper">                
+                <ul>
+                <li>Thermal systems and cooling efficiency</li>
+                <li>Lightweight structures and structural durability</li>
+                <li>Propulsion, packaging, and mechanical optimization</li>
+                <li>Modular product architecture</li>
+                <li>DeepTech productization and manufacturability</li>
+              </ul>
+              </div>
+               <span class="read-toggle">Read More</span>                      
+            </div>            
+        </div>
+
+        <div class="row mb-5">
+          <div class="col-md-1"><h5>03</h5></div>
+          <div class="col-12 col-md-5 image-section">
+            <img src="images/erd_images/pillars_image3.jpg" alt="key-conversations-image3" width="100%">
+          </div>
+          <div class="col-12 col-md-5 list-section">
+            <h3>Sovereign Systems at Scale</h3>
+            <p>As sustainability and sovereignty rise on national agendas, the next leap in engineering lies in system-wide innovation—building intelligent infrastructure, emission-aware factories, and national R&D ecosystems. This pillar explores how organizations and governments are engineering future-ready infrastructure, climate tech, and space systems that serve both market and mission.</p>              
+            <div class="list-wrapper">   
+            <ul>           
+              <li>Circular and zero-waste engineering systems</li>
+              <li>Self-healing grids and clean hydrogen scale-up</li>
+              <li>Sovereign infrastructure, IP strategy, and innovation capital</li>
+              <li>Moonshot R&D: quantum, climate, and space</li>
+              <li>National-scale collaboration and execution platforms</li>                        
+            </ul>
+            </div>
+            <span class="read-toggle">Read More</span>                      
+          </div>
+        </div>
+
+      <hr class="pillars">
+    </div>
+  </section>
+
+
+  <section class="key-insights key_insights_new" id="for_whom">
+    <div class="container">
+      <div class="row ">
+        <div class="col-md-12">
+          <div class="">
+            <h4 class="title_h4">Speakers</h4>
+          </div>
+        </div>
+      </div>
+      <div class="row mentor mt-4">
+
+        <!-- <div class="col-6 col-md-3">
+          <img alt="Francois" src="images/Speakers-Images/Francois.jpg" />
+          <h2>Francois Dossa</h2>
+          <label class="mb-5">JLR</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Kevin" src="images/Speakers-Images/Kevin.jpg" />
+          <h2>Kevin Plunkett</h2>
+          <label class="mb-5">Boost Mobile / Dish Wireless, an EchoStar Company</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Dr Marco" src="images/Speakers-Images/Dr Marco.jpg" />
+          <h2>Dr. Marco Pistoia</h2>
+          <label class="mb-5">J.P. Morgan Chase</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Nandini" src="images/Speakers-Images/Nandini.jpg" />
+          <h2>Nandini Harinath</h2>
+          <label class="mb-5">ISRO</label>
+        </div> -->
+
+        <div class="col-6 col-md-3">
+          <img alt="Daniel Gheno" src="images/Speakers-Images/daniel_gheno.jpg" />
+          <h2>Daniel Gheno</h2>
+          <label class="mb-5">Schneider Electric Industries SAS</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Nick Parrotta" src="images/Speakers-Images/NickParrotta-01.jpg" />
+          <h2>Nick Parrotta</h2>
+          <label class="mb-5">HARMAN</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Paulina Chmielarz" src="images/Speakers-Images/Paulina-Chmielarz.jpg" />
+          <h2>Paulina Chmielarz</h2>
+          <label class="mb-5">JLR</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Rahul Sharma" src="images/Speakers-Images/rahul_sharma.jpg" />
+          <h2>Rahul Sharma</h2>
+          <label class="mb-5">Micromax Informatics, Bhagwati Products Limited and MiPhi Semiconductors Pvt. Ltd</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Prof. Sandeep K. Shukla" src="images/Speakers-Images/Sandeepk-Shukla.jpg" />
+          <h2>Prof Sandeep K. Shukla</h2>
+          <label class="mb-5">IIT Kanpur</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Shekhar Kashalikar" src="images/Speakers-Images/shekhar_kashalikar.jpg" />
+          <h2>Shekhar Kashalikar</h2>
+          <label class="mb-5">John Cockerill Greenko Hydrogen</label>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <img alt="Suyash Singh" src="images/Speakers-Images/Suyash-Singh.jpg" />
+          <h2>Suyash Singh</h2>
+          <label class="mb-5">GalaxEye</label>
+        </div>
+
+        <!-- <div class="col-6 col-md-3">
+          <img alt="Vivek-Joshi" src="images/Speakers-Images/Vivek-Joshi.jpg" />
+          <h2>Vivek Joshi</h2>
+          <label class="mb-5">John Deere India Pvt. Ltd. </label>
+        </div> -->
+
+      </div>
+      <!-- <div class="row">
+        <div class="col-12 col-md-12 text-center d-flex justify-content-center">
+          <a href="https://peoplesummit2025.sched.com/directory/speakers" target="_blank" class="rd-btn_light">MORE
+            SPEAKERS</a>
+        </div>
+
+      </div> -->
+      <hr class="pillars">
+    </div>
+
+  </section>
+
+  <section class="sponsor_section" id="sponsors">
+    <div class="container">
+
+      <div class="row">
+        <div class="col-md-12">
+          <div class="">
+            <h4 class="title_h4">Sponsors</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="http://www.neurealm.com/" target="_blank">
+            <h2>Digital & AI Partner</h2>
+            <img alt="Neurealm" src="images/sponsors/Neurealm.jpg">
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="https://www.kpit.com/" target="_blank">
+            <h2>Mobility Transformation Partner</h2>
+            <img alt="KPIT" src="images/sponsors/KPIT.jpg">
+          </a>
+        </div>
+
+      </div>
+
+      <div class="row justify-content-center">
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="https://www.hcltech.com/" target="_blank">
+            <h2>Platinum Sponsor</h2>
+            <img alt="HCL Tech" src="images/sponsors/HCLTech.jpg">
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="https://www.infosys.com/services/engineering-services.html" target="_blank">
+            <h2>Platinum Sponsor</h2>
+            <img alt="Infosys" src="images/sponsors/Infosys-n.jpg">
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="https://www.quest-global.com/" target="_blank">
+            <h2>Platinum Sponsor</h2>
+            <img alt="Quest Global" src="images/sponsors/Quest-Global.jpg">
+          </a>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="https://www.se.com/in/en/" target="_blank">
+            <h2>Platinum Sponsor</h2>
+            <img alt="Schneider" src="images/sponsors/Schneider.jpg">
+          </a>
+        </div>
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="https://www.wipro.com/" target="_blank">
+            <h2>Platinum Sponsor</h2>
+            <img alt="Wipro" src="images/sponsors/Wipro.jpg">
+          </a>
+        </div>
+
+      </div>
+
+      <div class="row justify-content-center">
+
+        <div class="col-6 col-md-4 text-center">
+          <a href="https://www.idaireland.com/" target="_blank">
+            <h2>Speakers' Lounge Sponsor</h2>
+            <img alt="IDA Ireland" src="images/sponsors/IDA.jpg">
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="should_attend_section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <h4>Who should attend?</h4>
+          <p>Join us at the forefront of transformation where the next decade of innovation unfolds. Don't just witness
+            the future, engineer it with us.</p>
+        </div>
+        <div class="col-md-10">
+          <div class="row justify-content-center mt-5">
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/should_attend_image1.jpg" alt="should_attend_image1" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>India R&D Centers</p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/gccs.jpg" alt="gccs" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>Global Capability Centers (GCCs)</p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/aspiring.jpg" alt="aspiring" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>Aspiring and Mature Startups</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row justify-content-center mt-5">
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/governments.jpg" alt="governments" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>Governments</p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/academicians.jpg" alt="academicians" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>Academicians</p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/consulting.jpg" alt="consulting" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>Consulting Companies & Analyst Firms</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row justify-content-center mt-5">
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/er&d.jpg" alt="er&d" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>ER&D Enthusiasts</p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/technology.jpg" alt="technology" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>Service Providers</p>
+              </div>
+            </div>
+
+            <div class="col-md-4 text-center">
+              <div class="should_attend_image">
+                <img src="images/erd_images/investors.jpg" alt="investors" width="100%">
+              </div>
+              <div class="should_attend_content">
+                <p>Investors</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="registration">
+    <div class="container" id="registration-link">
+      <div class="row mb-5">
+        <div class="col-md-12" id="registerlink">
+          <h1>Registration Details</h1>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-6 text-center">
+          <h3>FOR MEMBERS</h3>
+          <div class="row card-row">
+            <div class="col-md-6">
+              <div class="text-center mb_margin">
+                <div class="small-card soldout_card">
+                  <div class="small soldout">
+                    <p>Early Bird (till June 25)</p>
+                  </div>
+                  <div class="card-white">
+                    <p>₹10500++</p>
+                  </div>
+                </div>
+                <h5>Sold Out</h5>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="text-center mb_margin">
+                <div class="small-card">
+                  <div class="small">
+                    <p>*Regular Fee</p>
+                  </div>
+                  <div class="card-white">
+                    <p>₹12000 ++</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 text-center">
+          <h3>FOR NON-MEMBERS</h3>
+          <div class="row card-row">
+            <div class="col-md-6">
+              <div class="mb_margin">
+                <div class="small-card-new soldout_card">
+                  <div class="small small-new soldout">
+                    <p>Early Bird (till June 25)</p>
+                  </div>
+                  <div class="card-white">
+                    <p>₹12000 ++</p>
+                  </div>
+                </div>
+                <h5>Sold Out</h5>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="mb_margin">
+                <div class="small-card-new">
+                  <div class="small small-new">
+                    <p>*Regular Fee</p>
+                  </div>
+                  <div class="card-white">
+                    <p>₹14000 ++</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-7 text-center registered_information">
+          <p>*Once you've registered and paid for 3 passes, kindly email your confirmation to <a href="mailto:events@nasscom.in">events@nasscom.in</a> to receive your 20% discount code for the 4th pass. (Discount Dates: 15 July - 25 July 2025)</p>
+        </div>
+      </div>
+      <hr class="member_line">
+
+      <div class="row">
+        <div class="col-md-6 text-center">
+          <h3>Group discounts for members on regular fee</h3>
+          <div class="row card-row card-row-new">
+
+            <div class="col-md-6">
+              <div class="text-center mb_margin">
+                <div class="small-card">
+                  <div class="small">
+                    <p>5-15 registrations</p>
+                  </div>
+                  <div class="card-white">
+                    <p>10% off</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="text-center mb_margin">
+                <div class="small-card">
+                  <div class="small">
+                    <p>16-25 registrations</p>
+                  </div>
+                  <div class="card-white">
+                    <p>15% off</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 single_box">
+                <div class="text-center mb_margin">
+                  <div class="small-card">
+                    <div class="small">
+                      <p>25+ registrations</p>
+                    </div>
+                    <div class="card-white">
+                      <p>20% off</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+
+        </div>
+
+        <div class="col-md-6 text-center">
+          <h3>Group discounts for non-members on regular fee</h3>
+          <div class="row card-row">
+            <div class="col-md-6">
+              <div class="mb_margin">
+                <div class="small-card-new">
+                  <div class="small small-new">
+                    <p>5-15 registrations</p>
+                  </div>
+                  <div class="card-white">
+                    <p>10% off</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="mb_margin">
+                <div class="small-card-new">
+                  <div class="small small-new">
+                    <p>16-25 registrations</p>
+                  </div>
+                  <div class="card-white">
+                    <p>15% off</p>
+                  </div>
+                </div>
+              </div>
+            </div>            
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-md-6 single_box">
+                <div class="text-center mb_margin">
+                  <div class="small-card-new">
+                    <div class="small small-new">
+                      <p>25+ registrations</p>
+                    </div>
+                    <div class="card-white">
+                      <p>20% off</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <hr class="member_line">
+    </div>
+  </section>
+
+  <section class="Important-Information">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-12 col-md-12 text-center d-flex justify-content-center">
+          <a href="https://in.explara.com/e/ndes2025" target="_blank" class="register_now">REGISTER NOW</a>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-12">
+          <h5>TERMS & CONDITIONS</h5>
+          <ul class="custom-list">
+            <li><b>Early Bird Fee:</b> You have to make the payment within 15 days of sending your registration or by
+              June 25, 2025, whichever comes earlier, failing which the offer will not be valid. Group Discounts are not
+              applicable on the Early Bird prices.</li>
+            <li><b>Regular Fee:</b> You have to make the payment within 15 days of sending your registration or by
+              September 10, 2025, whichever comes earlier, failing which the registration will not be valid.</li>
+            <li><b>Cancellation Policy:</b> Cancellations must be confirmed in writing. The last date for request for
+              cancellation of your registration is August 13, 2025 with 75% refund. 25% of the fees would be withheld as
+              processing fees at any given point of time. Substitutions are welcome till September 8, 2025.
+            </li>
+            <li><b>Discounts:</b> Group discounts are applicable as per the group Slabs. Any cancellation will lead to a
+              revision of the ticket price as per the new group Slab.</li>
+            <li><b>Non-transferable Tickets:</b> A single ticket grants access to a single attendee to all days of the
+              conference and is strictly non-transferable. Organizers reserve the right to ban participants sharing a
+              single ticket and using the issued pass/badge with someone else's name on it from the current and future
+              events</li>
+            <li><b>Academicians Offer:</b>
+              Get a special discount per registration for academicians & faculty members. Valid ID proof required.
+              Please reach out to events@nasscom.in. T&Cs apply.</li>
+              <li><b>Government Officials Offer:</b> Get a special discount per registration. Valid ID proof required. Please reach out to events@nasscom.in. T&Cs apply.</li>
+            <li>If you have any questions or concerns regarding this, please feel free to reach out to our team at <a
+                href="#">events@nasscom.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="bormentor">
+    </div>
+  </section>
+
+
+  <section class="venue-section container" id="venue">
+    <div class="row" id="venuepage">
+      <div class="col-md-4 contact-info" id="located_at">
+        <h2 class="venue-title">Venue</h2>
+        <p><strong>Address:</strong> <br> Sheraton Grand, Whitefield, Bengaluru</p>
+        <!-- <p><strong>Phone:</strong><br> 044 2220 0000</p> -->
+        <!-- <p><strong>Email:</strong><br>Registrations: events@nasscom.in Sponsorships: sponsor@nasscom.in Speaking
+          opportunities: speakers@nasscom.in</p> -->
+      </div>
+
+      <div class="col-md-8">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.733202895984!2d77.730144!3d12.988908700000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11eec9986c7f%3A0x6e8715fd5f4e9861!2sSheraton%20Grand%20Bengaluru%20Whitefield%20Hotel%20%26%20Convention%20Center!5e0!3m2!1sen!2sin!4v1748504603055!5m2!1sen!2sin"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="container">
+      <div class="faq-title">Have Questions? We have answers</div>
+
+      <!-- Tabs -->
+      <div class="faq-tabs-wrapper">
+        <ul class="nav nav-tabs" id="faqTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="general-tab" data-bs-toggle="tab" data-bs-target="#general"
+              type="button" role="tab">General Information</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="registration-tab" data-bs-toggle="tab" data-bs-target="#registration"
+              type="button" role="tab">Registration</button>
+          </li>
+          <!-- <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#agenda" type="button" role="tab">Agenda &
+              Speakers</button>
+          </li> -->
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#venues" type="button" role="tab">Venue &
+              Accommodation</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#networking" type="button"
+              role="tab">Networking
+              & Engagement</button>
+          </li>
+          <!-- <li class="nav-item" role="presentation">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#contact" type="button" role="tab">Contact
+              us</button>
+          </li> -->
+        </ul>
+      </div>
+
+      <!-- Tab content -->
+      <div class="tab-content" id="faqTabsContent">
+        <!-- Registration tab -->
+        <div class="tab-pane fade show active" id="general" role="tabpanel">
+          <div class="accordion" id="accordionGeneral">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#general-collapse1">
+                  What are the dates and location of the Nasscom Design & Engineering Summit 2025?
+                </button>
+              </h2>
+              <div id="general-collapse1" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+                <div class="accordion-body">
+                  <p>The summit will take place on <b>September 11th & 12th, 2025</b> at the <b>Sheraton Grand
+                      Whitefield,
+                      Bengaluru.</b></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#general-collapse2">
+                  What is the theme of this year's summit?
+                </button>
+              </h2>
+              <div id="general-collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+                <div class="accordion-body">
+                  <p>The theme is <b>"Engineering the Future: Built to Think, Built to Evolve".</b></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading5">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#general-collapse3">
+                  Who should attend this summit?
+                </button>
+              </h2>
+              <div id="general-collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+                <div class="accordion-body">
+                  <p>The Nasscom Design & Engineering Summit 2025 is a must-attend event for a diverse range of
+                    stakeholders shaping the future of engineering and R&D, including professionals from <b>Product
+                      Engineering Companies</b> (covering sectors like Automotive, Energy, Semiconductors, Consumer
+                    Electronics, Industrial, Telecom and more), <b>Global Capability Centers (GCCs), Aspiring and Mature
+                      Startups, Governments, Academicians, Consulting Companies & Analyst Firms, ER&D Enthusiasts</b>
+                    and
+                    more. If you are passionate about engineering the future, driving innovation, and staying ahead of
+                    the
+                    curve in any of these or related fields, this summit is for you.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading5">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#general-collapse4">
+                  Why should I attend the Nasscom Design & Engineering Summit 2025?
+                </button>
+              </h2>
+              <div id="general-collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionGeneral">
+                <div class="accordion-body">
+                  <p>You should attend the Nasscom Design & Engineering Summit 2025 to gain comprehensive insights into
+                    the
+                    evolving landscape of engineering R&D. Connect with a diverse range of industry leaders across
+                    multiple sectors, explore industry-first approaches to design and engineering, discover actionable
+                    strategies for innovation and growth, and be part of the crucial conversations shaping the future of
+                    the field.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="registration" role="tabpanel">
+          <div class="accordion" id="accordionRegistration">
+            <!-- <div class="accordion-item">
+              <h2 class="accordion-header" id="heading1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#registration-collapse1">
+                  When does registration open?
+                </button>
+              </h2>
+              <div id="registration-collapse1" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <p>Early bird registration will open on [Insert Date]. Please visit our registration page for more  
+                    details.</p>
+                </div>
+              </div>
+            </div> -->
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#registration-collapse2">
+                  What are the registration fees?
+                </button>
+              </h2>
+              <div id="registration-collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionRegistration">
+                <div class="accordion-body">
+                  <p>Registration fees vary depending on the registration type and date. Please refer to our
+                    registration
+                    page for detailed pricing information.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#registration-collapse3">
+                  Is there a group discount available?
+                </button>
+              </h2>
+              <div id="registration-collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionRegistration">
+                <div class="accordion-body">
+                  <p>Yes, we offer group discounts for teams, please refer to the <a href="#registration-link">registration section</a></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading4">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#registration-collapse4">
+                  What is included in the registration fee?
+                </button>
+              </h2>
+              <div id="registration-collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionRegistration">
+                <div class="accordion-body">
+                  <p>Your registration typically includes access to all sessions, networking breaks, lunches, the gala
+                    dinner (if applicable).Please check the registration page for specific inclusions for each
+                    registration type.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading5">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#registration-collapse5">
+                  What is the cancellation policy?
+                </button>
+              </h2>
+              <div id="registration-collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionRegistration">
+                <div class="accordion-body">
+                  <p>Our cancellation policy can be found on the registration page. Please review it carefully before
+                    registering.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="agenda" role="tabpanel">
+          <div class="accordion" id="accordionAgenda">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#agenda-collapse1">
+                  Where can I find the summit agenda?
+                </button>
+              </h2>
+              <div id="agenda-collapse1" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <p>The detailed agenda will be available on our website and on the Sched platform [Link to Sched].
+                    Here you'll find sessions specifically addressing advancements and challenges in sectors like
+                    medical devices and aerospace, alongside other key engineering domains.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#agenda-collapse2">
+                  Who are the speakers at the summit?
+                </button>
+              </h2>
+              <div id="agenda-collapse2" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <p>We have a fantastic lineup of industry leaders and innovators from diverse sectors, including
+                    prominent figures in medical device innovation and aerospace engineering. You can find information
+                    about our confirmed speakers on the Speakers page [Link to Speakers Page].</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading5">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#agenda-collapse3">
+                  Will the sessions be recorded?
+                </button>
+              </h2>
+              <div id="agenda-collapse3" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <p>Information regarding session recordings will be shared with registered attendees after the summit.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="venues" role="tabpanel">
+          <div class="accordion" id="accordionVenues">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#venues-collapse1">
+                  Where is the Sheraton Grand Whitefield, Bengaluru located?
+                </button>
+              </h2>
+              <div id="venues-collapse1" class="accordion-collapse collapse" data-bs-parent="#accordionVenues">
+                <div class="accordion-body">
+                  <p>The Sheraton Grand Whitefield is located <a href="#located_at">at</a>.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- <div class="accordion-item">
+              <h2 class="accordion-header" id="heading2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#venues-collapse2">
+                  Are there any recommended hotels for accommodation?
+                </button>
+              </h2>
+              <div id="venues-collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionVenues">
+                <div class="accordion-body">
+                  <p>Yes, we have secured special rates at select hotels near the venue. Please visit our Venue page for
+                    more information and booking <a href="#venuepage">links</a>.</p>
+                </div>
+              </div>
+            </div> -->
+
+            <!-- <div class="accordion-item">
+              <h2 class="accordion-header" id="heading3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#venues-collapse3">
+                  What are the transportation options to the venue?
+                </button>
+              </h2>
+               <div id="venues-collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionVenues">
+                <div class="accordion-body">
+                  <p>Information on transportation options will be available on our Venue page.</p>
+                </div>
+              </div> 
+            </div> -->
+
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="networking" role="tabpanel">
+          <div class="accordion" id="accordionNetworking">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#networking-collapse1">
+                  Will there be networking opportunities at the summit?
+                </button>
+              </h2>
+              <div id="networking-collapse1" class="accordion-collapse collapse" data-bs-parent="#accordionNetworking">
+                <div class="accordion-body">
+                  <p>Yes, networking is a key aspect of the summit. You'll have the chance to connect with professionals
+                    from various sectors, during dedicated breaks, lunches, and the gala dinner.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="contact" role="tabpanel">
+          <div class="accordion" id="accordionContact">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="heading1">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#contact-collapse1">
+                  Who can I contact if I have further questions?
+                </button>
+              </h2>
+              <div id="contact-collapse1" class="accordion-collapse collapse">
+                <div class="accordion-body">
+                  <p>Please feel free to reach out to us via email at [Insert Contact Email Address] or visit our
+                    Contact Us page [Link to Contact Us Page].</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- You can add content for other tabs (General, Agenda, etc.) below similarly -->
+      </div>
+    </div>
+  </section>
+
+  <section class="contact_us">
+    <div class="container">
+      <div class="row contact_us_row">
+        <div class="col-md-3">
+          <h2>Contact us</h2>
+        </div>
+        <div class="col-md-9">
+          <ul>
+            <li>Registrations: <a style="text-decoration: none;" href="mailto:events@nasscom.in"><span>events@nasscom.in
+                  &nbsp &nbsp |</span></a></li>
+
+            <li>Sponsorships: <a style="text-decoration: none;"
+                href="mailto:sponsor@nasscom.in"><span>sponsor@nasscom.in &nbsp &nbsp |</span></a></li>
+            <li>Speaking opportunities: <a style="text-decoration: none;"
+                href="mailto:speakers@nasscom.in"><span>speakers@nasscom.in</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </div>
+  </div>
+  </section>
+  <footer class="nsm_footer-homepage">
+    <div class="container">
+      <div class="row align-items-end pb-4">
+        <div class="col-md-5">
+          <div class="footer_logo">
+            <a href="/">
+              <img src="images/Logo-White.svg" alt="nasscom" width="100%" />
+            </a>
+          </div>
+        </div>
+        <div class="col-md-7">
+          <div class="nsm_footer-social">
+            <a href="https://www.youtube.com/NasscomVideos" target="_blank">
+              <img class="youtube__logo--width" src="images/mdi_youtube.svg" />
+            </a>
+            <a href="https://x.com/nasscom" target="_blank">
+              <img src="images/imageuse/prime_twitter.svg" class="twitternass" alt="twitter" />
+            </a>
+            <a href="https://www.instagram.com/nasscom_in/" target="_blank">
+              <img alt="" src="images/ri_instagram-fill.svg" />
+            </a>
+            <a href="https://www.linkedin.com/company/nasscom-india/" target="_blank">
+              <img alt="" src="images/mdi_linkedin.svg" class="linkeicon" />
+            </a>
+            <a href="https://www.facebook.com/nasscomOfficial/" target="_blank">
+              <img alt="" src="images/fe_facebook.svg" />
+            </a>
+          </div>
+        </div>
+        <div class="clo-md-1 fix-image agenda-button">
+          <div class="agenda-text">
+            <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=ouWuK3_DFkODp8x_ZhmYrszAsL_HI0BMum5il6twoh1UNFVWVFVOV1JEWEs2Uk0zUEUxM1JVWTFNRS4u" target="_blank"><img
+                src="images/imageuse/Group-212-button.png" alt="Group-212-button" width="35">AGENDA</a>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-5">
+            <h3 class="hastagfooter">#TechCredibleIndia</h3>
+          </div>
+          <div class="col-md-7">
+            <div class="footer_links">
+              <a target="_blank" href="https://nasscom.in/membership">membership</a>
+              <a target="_blank" href="https://nasscom.in/careers"> Careers </a>
+              <a target="_blank" href="https://nasscom.in/reach-us">Reach us</a>
+              <a target="_blank" href="https://nasscom.in/privacy-policy">Privacy &amp; Data Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.9/slick.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script async src="//www.instagram.com/embed.js"></script>
+  <script src="js/my-script.js"></script>
+
+  <script>
+    $(".mymodal").fadeIn(function () {
+      // Once the modal is shown, add a class to a specific element inside the modal
+      $("html").addClass("overflowhide");
+    });
+
+    $(".closebtn").click(function () {
+      $(".mymodal").hide();
+      $("html").removeClass("overflowhide");
+    });
+  </script>
+
+  <script>
+    $(".hamburger_icon .toggle_icon").click(function () {
+      $(this).toggleClass("on");
+      $(".nsm_fix-nav-inner").slideDown("slow");
+      $("html").addClass("overhide");
+    });
+
+    $(".hamburger_icon .close_icon").click(function () {
+      $(this).toggleClass("on");
+      $(".nsm_fix-nav-inner").slideUp("fast");
+      $("html").removeClass("overhide");
+    });
+  </script>
+  <script>
+    var header = document.querySelector(".header_home");
+    var navbarHeight = header.offsetHeight;
+    var lastScrollTop = 0;
+
+    window.onscroll = function () {
+      scrollHide();
+    };
+
+    function scrollHide() {
+      var st = window.pageYOffset || document.documentElement.scrollTop;
+      console.log(st);
+      if (st > lastScrollTop) {
+        header.classList.add("hide");
+      } else {
+        header.classList.remove("hide");
+      }
+      lastScrollTop = st <= 0 ? 0 : st;
+    }
+  </script>
+  <script>
+    $(function () {
+      $(".tabs-nav a").click(function () {
+        // Check for active
+        $(".tabs-nav li").removeClass("active");
+        $(this).parent().addClass("active");
+
+        // Display active tab
+        let currentTab = $(this).attr("href");
+        $(".tabs-content .tab-item").hide();
+        $(currentTab).show();
+
+        return false;
+      });
+    });
+
+    $(".first-slider ul").owlCarousel({
+      items: 6,
+      loop: true,
+      autoplay: true,
+      nav: false,
+      dots: false,
+      slideTransition: "linear",
+      autoplayTimeout: 2000,
+      autoplaySpeed: 2000,
+      autoplayHoverPause: true,
+      responsive: {
+        0: {
+          items: 3,
+          nav: true,
+        },
+        700: {
+          items: 3,
+          nav: true,
+        },
+        800: {
+          items: 6,
+          nav: true,
+        },
+      },
+    });
+    $(".second-slider ul").owlCarousel({
+      items: 6,
+      loop: true,
+      autoplay: true,
+      nav: false,
+      dots: false,
+      rtl: true,
+      slideTransition: "linear",
+      autoplayTimeout: 2000,
+      autoplaySpeed: 2000,
+      autoplayHoverPause: true,
+      responsive: {
+        0: {
+          items: 3,
+          nav: true,
+        },
+        700: {
+          items: 3,
+          nav: true,
+        },
+        800: {
+          items: 6,
+          nav: true,
+        },
+      },
+    });
+  </script>
+  <script>
+    const track = document.querySelector(".carousel-track");
+    const items = Array.from(track.children);
+    const nextButton = document.querySelector(".next");
+    const prevButton = document.querySelector(".prev");
+    let currentIndex = 0;
+
+    function updateCarousel() {
+      const offset = -currentIndex * 100;
+      track.style.transform = `translateX(${offset}%)`;
+    }
+
+    nextButton.addEventListener("click", () => {
+      currentIndex = (currentIndex + 1) % items.length;
+      updateCarousel();
+    });
+
+    prevButton.addEventListener("click", () => {
+      currentIndex = (currentIndex - 1 + items.length) % items.length;
+      updateCarousel();
+    });
+  </script>
+  <script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+  <script type="text/javascript" src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+  <script type="text/javascript" src="slick/slick.min.js"></script>
+  <!-- <script type="text/javascript">
+      $(".regular").slick({
+        dots: false,
+        infinite: true,
+        slidesToShow: 3,
+        slidesToScroll: 3,
+        arrows: true,
+        responsive: [{
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 1,
+          
+  
+        }
+  
+      }, {
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 1,
+          infinite: true,
+          autoplay: true,
+          autoplaySpeed: 6000,
+        }
+      },  {
+        breakpoint: 480,
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+          infinite: true,
+          autoplay: true,
+          dots:true,
+          autoplaySpeed: 6000,
+        }
+      }]
+      });
+    </script> -->
+
+
+  <script type="text/javascript">
+    $(".regular").slick({
+      dots: false,
+      infinite: true,
+      slidesToShow: 3,
+      slidesToScroll: 3,
+      arrows: true, // Enable next and previous arrows
+      responsive: [
+        {
+          breakpoint: 1024,
+          settings: {
+            slidesToShow: 2,
+            slidesToScroll: 1,
+            arrows: true, // Enable arrows for this breakpoint as well
+          },
+        },
+        {
+          breakpoint: 1024,
+          settings: {
+            slidesToShow: 2,
+            slidesToScroll: 1,
+            infinite: true,
+            autoplay: true,
+            autoplaySpeed: 6000,
+            arrows: true, // Enable arrows here too
+          },
+        },
+        {
+          breakpoint: 480,
+          settings: {
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            infinite: true,
+            autoplay: true,
+            dots: false,
+            autoplaySpeed: 6000,
+            arrows: false, // Enable arrows for mobile view
+          },
+        },
+      ],
+    });
+  </script>
+
+  <script>
+    function copyEmbedCode(event, el) {
+      event.preventDefault(); // stop navigation
+
+      const embedCode = el.getAttribute("data-embed");
+
+      navigator.clipboard.writeText(embedCode).then(() => {
+        alert("Copied to clipboard!");
+      }).catch(err => {
+        alert("Failed to copy: " + err);
+      });
+    }
+  </script>
+
+  <!-- Overview  toggle button -->
+
+  <script>
+    function toggleReadMore() {
+      const content = document.getElementById("moreContent");
+      const button = document.getElementById("toggleBtn");
+
+      if (content.classList.contains("open")) {
+        content.classList.remove("open");
+        button.textContent = "Read More";
+      } else {
+        content.classList.add("open");
+        button.textContent = "Read Less";
+      }
+    }
+  </script>
+
+  <!-- Overview  toggle button -->
+
+  <!-- Key Conversations toggle button -->
+
+  <script>
+  document.addEventListener("DOMContentLoaded", function () {
+  const sections = document.querySelectorAll('.list-section');
+
+  sections.forEach(section => {
+    const listWrapper = section.querySelector('.list-wrapper');
+    const ul = listWrapper.querySelector('ul');
+    const liItems = ul.querySelectorAll('li');
+    const toggleBtn = section.querySelector('.read-toggle');
+
+    if (liItems.length > 0) {
+      // Hide items after index 2
+      liItems.forEach((li, index) => {
+        if (index >= 0) li.style.display = 'none';
+      });
+
+      // Calculate height of first 3 li items
+      let maxHeight = 0;
+      liItems.forEach((li, index) => {
+        if (index < 0) maxHeight += li.offsetHeight;
+      });
+
+      listWrapper.style.maxHeight = `${maxHeight + 30}px`; // +30 for padding
+
+      toggleBtn.addEventListener('click', () => {
+        const isExpanded = listWrapper.classList.toggle('expanded');
+
+        liItems.forEach((li, index) => {
+          if (index >= 0) li.style.display = isExpanded ? 'list-item' : 'none';
+        });
+
+        if (isExpanded) {
+          // Fully expand: set height auto (or large)
+          listWrapper.style.maxHeight = '1000px';
+        } else {
+          // Collapse to calculated height
+          listWrapper.style.maxHeight = `${maxHeight + 30}px`;
+        }
+
+        toggleBtn.textContent = isExpanded ? 'Read Less' : 'Read More';
+      });
+    } else {
+      toggleBtn.style.display = 'none';
+    }
+  });
+});
+
+</script>
+
+
+
+  <!-- Key Conversations toggle button -->
+
+
+
+
+</body>
+
+</html>

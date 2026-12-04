@@ -1,0 +1,192 @@
+@media (min-width: 768px) and (max-width: 1499px) {
+    .gallery_slider_heading h4 {
+        font-family: var(--medium-font);
+        color: var(--red-primary);
+        margin: 0;
+        font-size: 36px;
+        line-height: 46px;
+        letter-spacing: -0.02em;
+        text-align: center;
+        margin-bottom: 28px;
+        font-weight: 500;
+    }
+
+    .gallery_slider_heading h5 {
+        font-family: var(--bold-font);
+        color: var(--red-primary);
+        margin: 0;
+        font-size: 22px;
+        line-height: 32px;
+        letter-spacing: -0.02em;
+        text-align: center;
+        margin-bottom: 28px;
+        font-weight: 700;
+    }
+
+    .gallery_slider_heading ul li {
+        font-family: var(--regular-font);
+        margin: 0;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: -0.02em;
+        text-align: left;
+        font-weight: 400;
+    }
+
+    .custom-arrow {
+        position: absolute;
+        top: 64%;
+        transform: translateY(-50%);
+        color: #000;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        font-size: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+    }
+
+    .custom-prev {
+        left: 20px;
+    }
+
+    .custom-next {
+        right: 20px;
+    }
+
+    .mainmenu ul li.dropdown .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0px;
+        min-width: 141px;
+        background: #fff;
+        display: none;
+        flex-direction: column;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        z-index: 100;
+        padding: 0px 10px 20px 10px;
+        border-radius: 0px;
+        border: none;
+    }
+
+    .confluence_page_heading h1 {
+        font-size: 64px;
+        line-height: 74px;
+        font-family: var(--light-font);
+        color: #fff;
+        text-align: center;
+    }
+
+    .confluence_video h5 {
+        font-size: 38px;
+        line-height: 48px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+        margin-bottom: 90px;
+    }
+
+    .confluence_video h4 {
+        font-size: 38px;
+        line-height: 46px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+    }
+
+    .confluence_parha p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        text-align: left;
+        color: #fff;
+    }
+
+    .expect_heading h2 {
+        font-size: 48px;
+        line-height: 58px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+        color: #fff;
+        margin-bottom: 35px;
+    }
+
+    .expect_heading p {
+        font-size: 20px;
+        line-height: 30px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        text-align: center;
+        color: #fff;
+    }
+
+    .expect_heading h4 {
+        font-size: 38px;
+        line-height: 48px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+        color: #fff;
+        margin-top: 70px;
+        margin-bottom: 30px;
+    }
+
+    .speakers_colum .title_h4 {
+        font-family: var(--medium-font);
+        font-size: 38px;
+        line-height: 48px;
+        font-weight: 500;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+    .registration_only h5 {
+        font-family: var(--bold-font);
+        font-size: 28px;
+        line-height: 32px;
+        font-weight: 700;
+        text-align: center;
+        color: #fff;
+    }
+    .confluence_video {
+    color: #fff;
+    padding: 0px 0 0px;
+}
+    .confluence_video_title h2 {
+        font-size: 48px;
+        line-height: 58px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+        color: #fff;
+        margin-bottom: 20px;
+    }
+    .confluence_video_title {
+    margin-top: 40px;
+}
+.sponsor_heading h2 {
+        font-family: var(--medium-font);
+        font-size: 38px;
+        line-height: 48px;
+        font-weight: 500;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .sponsor_section h4 {
+    font-family: var(--medium-font);
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff;
+}
+    /* .content-layer{
+        margin-top: -570px!important;
+    } */
+}
