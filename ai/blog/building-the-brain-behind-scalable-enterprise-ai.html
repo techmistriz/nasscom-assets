@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nasscom AI | Building the Brain Behind Scalable Enterprise AI</title>
+    <meta name="description" content="nasscom AI | Navigating the AI Adoption Roadmap: A Guide for Business Personas to Adopt, Uplift and Thrive in the Age of Innovation"/><link rel="shortcut icon" href="images/fav.png" type="image/vnd.microsoft.icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css" />
+    <link rel="stylesheet" href="css/blogStyle.css">
+    <link rel="stylesheet" href="css/blogResponsive.css">
+      <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SSQV1EGQM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+    gtag("config", "G-4SSQV1EGQM");
+  </script>
+</head>
+
+<body>
+    <header class="BlogHeader">
+        <div class="container">
+            <div class="BlogNavBar">
+                <div class="Bloglogo">
+                    <a href="../index.html"><img src="images/nasscom.svg" alt="nasscom" width="" height=""></a>
+                </div>
+                <div class="BlogNavigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                    </ul>
+                    <div class="resp-toggle">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="BlogInnerBanner">
+        <div class="BlogInnerBannerImg">
+            <!-- <img src="images/banner.jpg" alt="Inner Banner" width="1600" height="439"> -->
+        </div>
+        <div class="container">
+            <div class="BlogInnerBannerContent">
+                <div class="h1">Building the Brain Behind Scalable Enterprise AI</div>
+                <ul>
+                    <li><img src="images/user-icon.png" alt="user icon" width="" height="">By Anuj Krishna</li>
+                </ul>
+            </div>
+        </div>
+        <div class="bottom-banner BlogMainContent-image">
+            <div class="img">
+                <img src="images/building-the-brain-behind-scalable-blog-image1.jpg" alt="building-the-brain-behind-scalable-blog-image1" width="977" height="487">
+            </div>
+        </div>
+    </section>
+    <section class="BlogMainContent BlogMainContent-start">
+        <div class="container">
+            <div class="BlogContent">
+                <div class="data-items">
+                    <div class="h1">Abstract</div>
+                    <p>Enterprise AI has reached a critical turning point. Organizations have already proven that AI works at the functional level, yet the value it creates rarely compounds across the enterprise. This piece argues that the core obstacle is not model capability but architecture. It looks at why isolated AI deployments lead to fragmented decision-making, proposes a four-layer architecture, made up of experience, orchestration, knowledge, and integration, loosely modelled on human cognition, and makes the case that governance needs to be built into the architecture itself rather than added on afterward. The true measure of AI maturity is not how many use cases are live, but whether intelligence compounds over time.</p>
+                    
+                </div>
+                <div class="data-items">
+                    <div class="h1">Introduction</div>
+                    <p>Imagine a large CPG enterprise on a typical day. The procurement system detects a supply disruption: a key supplier in a remote location has gone offline, and the supply chain team's AI tool sends out an alert. Forty minutes later, the pricing team's AI model, built by a separate vendor and running on a different data layer, recommends a promotional push on exactly the products now at risk of running out of stock. Neither system is aware the other exists.</p>
+                    <p>At the same time, customer service is handling a surge in order inquiries through a third AI assistant, unaware of both the supply issue and the pricing change about to go live. By the time a human connects the dots, if they do, the promotional push has already gone out, customer expectations have been set, and the enterprise is managing a crisis that its own AI systems helped create. </p>
+                    <p>Each system is performing well on its own: pricing is optimizing demand, supply chain is managing risk, customer service is responding to signals, and finance is projecting growth. The issue isn't underperformance, it's disconnection. AI deployments can succeed at the functional level and still add up to fragmented decision-making across the enterprise.</p>
+                    <p>The real question isn't whether AI works; it clearly does. It's why enterprise AI struggles to compound value. The answer may have less to do with models and more to do with architecture.</p>
+                   <!-- <ul class="BlogLinsting">
+                        <li>A supply disruption has just flagged in the procurement system that a key supplier in remote location has gone offline. The supply chain team's AI tool picks it up and raises an alert.</li>
+                        <li>Forty minutes later, the pricing team's AI model, which is built by a different vendor, sitting on a different data layer recommends a promotional push on exactly the products now at risk of going out of stock. Neither system knows the other exists.</li>
+                        <li>The customer service team, meanwhile, is fielding a spike in order queries, handled by a third AI assistant that has no visibility into either the supply signal or the pricing change that's about to go live.</li>
+                    </ul> -->
+
+                    <div class="h1">We have been solving for capability instead of systems!</div>
+
+                    <p>The typical response to AI underperformance has centred almost entirely on expanding capability: better models, larger context windows, more agents, more specialized use cases. Investment has flowed consistently into building intelligence, yet the scaling problem has not gone away.</p>
+                    <p>The root cause is structural. Many organizations roll out AI the same way enterprise software was rolled out over past decades, function by function and initiative by initiative: a forecasting tool in supply chain, a copilot for customer operations, an optimization model in pricing, an assistant for internal knowledge.</p>
+                    <p>Each initiative creates value in its own corner, but these efforts typically stay disconnected from one another. The result is a landscape of isolated intelligence, systems that are optimized within their own functions but unable to share context, learn collectively, or produce insight across functions. As deployments multiply, integration becomes more complex, governance becomes fragmented, and coordination costs climb. The problem is not a lack of intelligence. It is the lack of an intelligence system.</p>
+                    
+
+                    <div class="fullImg">
+                        <img src="images/building-the-brain-behind-scalable-blog-image2.jpg" alt="building-the-brain-behind-scalable-blog-image2" />
+                    </div>
+
+                    <div class="h1">From models to enterprise intelligence</div>
+                    <p>Human cognition offers a useful comparison. The brain isn't powerful because of any single function. Memory, reasoning, perception, and action are all specialized capabilities, but the brain's real strength lies in coordination: knowledge flows continuously, context is shared and learning builds over time.</p>
+                    <p>Enterprise AI needs a similar shift. The next phase isn't about deploying more AI, it's about architecting systems of intelligence, built across four layers that work together:</p>
+                    <ul class="BlogLinsting">
+                        <li><strong>The experience layer</strong> where intelligence becomes visible and actionable inside business workflows. Insights can't stay locked inside models or APIs; they need to surface where decisions get made.</li>
+                        <li><strong>The orchestration layer</strong> coordinates interactions as specialized agents and capabilities multiply. It manages workflows, routes tasks intelligently, learns continuously, and brings in human judgment where it's needed.</li>
+                        <li><strong>The knowledge foundation</strong> goes beyond enterprise data to include business context: organizational structures, KPI definitions, process semantics, metric logic, and operating models. Without this context, AI stays technically capable but operationally disconnected.</li>
+                        <li><strong>The integration layer</strong> matters because enterprise intelligence can't scale if every agent must build its own independent connections into enterprise systems. Connectivity needs to be standardized, governed, and reusable.</li>
+                    </ul> 
+                    <p>These four layers aren't independent capabilities running side by side, they form a single architecture of enterprise intelligence together. What separates a technically correct answer from a genuinely trusted enterprise answer usually comes down to how well this knowledge architecture has been built.</p>
+
+                    <div class="fullImg">
+                        <img src="images/building-the-brain-behind-scalable-blog-image3.jpg" alt="building-the-brain-behind-scalable-blog-image3" />
+                    </div>
+                    
+                    <div class="h1">Governance as an architectural layer, not a break!</div>
+                    <p>Governance is often seen as something that slows innovation down. Its importance grows as organizations scale, and it works best when it isn't bolted onto AI systems from outside but built directly into the architecture.</p>
+                    <p>That means provider abstraction, system-level guardrails, observability across workflows and agents, cost transparency, quality monitoring, auditability, and human oversight embedded directly into operational processes. Without these elements, organizations don't end up with scalable AI systems, they end up with a collection of experiments. This distinction matters because scale doesn't come from deployments alone. It comes from trust, and trust must be engineered rather than assumed.</p>
+                    
+                    <div class="h1">The real milestone is compounding intelligence!</div>
+                    <p>An AI program's maturity shouldn't be judged by how many use cases are live. The more meaningful measure is whether intelligence compounds. Does every interaction strengthen the knowledge foundation? Do capabilities learn across functions? Does each new deployment move faster than the one before it? Does the architecture evolve alongside the organization itself?</p>
+                    <p>This marks the shift from deploying AI to building enterprise intelligence. One approach produces isolated wins that stay isolated. The other produces systems that keep improving, where the tenth deployment is faster than the first, where intelligence emerges across functions instead of staying trapped in silos, and where organizational knowledge compounds instead of being rebuilt repeatedly.</p>
+                    
+
+                    <div class="fullImg">
+                        <img src="images/building-the-brain-behind-scalable-blog-image4.jpg" alt="building-the-brain-behind-scalable-blog-image4" />
+                    </div>
+
+                    <div class="h1">Conclusion</div>
+                    <p>Many enterprises today have AI. Few have architecture. The organizations that build lasting advantage from AI over the next decade will likely not be the ones with the biggest budgets or the most advanced models. They will be the ones who recognized early on that the real challenge was architectural.</p>
+                    <p>The question worth bringing into the next planning cycle isn't <i>"what AI use case should we build next."</i> It's <i>"what kind of intelligence system are we building."</i> And more importantly does it know how to learn? That single shift in framing changes everything that follows.</p>
+                    
+                </div>
+
+                <div class="BlogAuthorDiv">
+                    <div class="AuthorDetails">
+                        <ul>
+                            <li>
+                                <div class="imgWrap">
+                                    <img src="images/Anuj-Krishna.jpg" alt="Anuj-Krishna" width="70" height="70">
+                                    <a href="https://www.linkedin.com/in/anuj-krishna-5493746/" target="_blank"
+                                        class="linkedinLink">
+                                        <img src="images/linkedinTeam.svg" alt="linkedin" width="25" height="25">
+                                    </a>
+                                </div>
+                                <div class="des">
+                                    <div class="h3">Anuj Krishna</div>
+                                    <p>Co-founder & President – Growth and Technology, MathCo</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="AuthorMessage">
+                        <ul>
+                            <li>
+                                <span>Keywords:</span> <br>Enterprise AI, AI Architecture, AI Orchestration, Agentic AI, Enterprise Intelligence, AI Governance, Digital Transformation
+                            </li>
+                            <!-- <li><span>Disclaimer:</span> <br> This article is an opinion piece in interview format.</li> -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <footer class="footer-div">
+        <div class="container">
+            <div class="footer-row">
+                <div class="col-50">
+                    <div class="h1">Contact Us</div>
+                    <div class="social-info">
+                        <ul>
+                            <li><a href="https://www.linkedin.com/company/nasscom-ai" target="_blank"><img
+                                        src="images/linkedin.svg" alt="linkedin" width="50" height="50"></a></li>
+                            <li><a href="https://www.youtube.com/@nasscomAI" target="_blank"><img src="images/youtube.svg"
+                                        alt="youtube" width="50" height="50"></a></li>
+                            <li><a href="https://x.com/nasscomai" target="_blank"><img
+                                        src="images/twitter.svg" alt="twitter" width="50" height="50"></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-50">
+                    <div class="footer-logo">
+                        <img src="images/nasscom-ai-footer.svg" alt="foter logo" width="414" height="66">
+                    </div>
+                    <div class="h3">Write to Us </div>
+                    <a href="mailto:nasscomai@nasscom.in" class="Contact-info">nasscomai@nasscom.in</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <footer class="bottom-footer">
+        <div class="container">
+            <p>Copyrights © 2025. nasscom. All Rights Reserved <a href="https://nasscom.in/terms-use-and-disclaimer"
+                    target="_blank">Terms of Use & Disclaimer</a> | <a href="https://nasscom.in/privacy-policy"
+                    target="_blank">Privacy Policy</a></p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

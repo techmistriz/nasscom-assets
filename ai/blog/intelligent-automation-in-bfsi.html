@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nasscom AI | Intelligent Automation in BFSI: How Enterprises are Moving from AI Experimentation to Enterprise-Scale Operations</title>
+    <meta name="description" content="nasscom AI | Navigating the AI Adoption Roadmap: A Guide for Business Personas to Adopt, Uplift and Thrive in the Age of Innovation">
+    <link rel="shortcut icon" href="images/fav.png" type="image/vnd.microsoft.icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css" />
+    <link rel="stylesheet" href="css/blogStyle.css">
+    <link rel="stylesheet" href="css/blogResponsive.css">
+      <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SSQV1EGQM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+    gtag("config", "G-4SSQV1EGQM");
+  </script>
+</head>
+
+<body>
+    <header class="BlogHeader">
+        <div class="container">
+            <div class="BlogNavBar">
+                <div class="Bloglogo">
+                    <a href="../index.html"><img src="images/nasscom.svg" alt="nasscom" width="" height=""></a>
+                </div>
+                <div class="BlogNavigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                    </ul>
+                    <div class="resp-toggle">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="BlogInnerBanner">
+        <div class="BlogInnerBannerImg">
+            <!-- <img src="images/banner.jpg" alt="Inner Banner" width="1600" height="439"> -->
+        </div>
+        <div class="container">
+            <div class="BlogInnerBannerContent">
+                <div class="h1">Intelligent Automation in BFSI: How Enterprises are Moving from AI Experimentation to Enterprise-Scale Operations</div>
+                <ul>
+                    <li><img src="images/user-icon.png" alt="user icon" width="" height="">Raghu Pareddy & Karthik Rao</li>
+                </ul>
+            </div>
+        </div>
+        <div class="bottom-banner ">
+            <div class="img banner_image_fixed">
+                <img src="images/intelligent-automation-in-bfsi-blog-image1.jpg" alt="intelligent-automation-in-bfsi-blog-image1" width="977" height="487">
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="BlogMainContent">
+        <div class="container">
+            <div class="BlogContent">
+                <div class="data-items">
+                    <div class="h1">Abstract</div>
+                    <p>Artificial intelligence has proven its value across banking, financial services, and insurance (BFSI), yet many organizations continue to struggle with scaling successful pilots into enterprise-wide operations. The challenge is no longer model performance, but building the engineering, governance, and operational foundations required for production-grade AI. This blog examines why intelligent automation initiatives often stall, the critical role of data readiness, observability, MLOps, and regulatory compliance, and how Agentic AI raises the bar for enterprise governance. It explores what Indian BFSI institutions must build to move from isolated AI experimentation to resilient, secure, and scalable intelligent automation at enterprise scale.</p>
+                </div>
+                <div class="data-items">
+                    <div class="h1">Introduction</div>
+                    <p>Most BFSI enterprises are no longer struggling because AI technology falls short. They are struggling because the engineering, governance, and operational systems required to deploy, scale, and manage AI in production are not yet enterprise ready. While the models are capable and investments are substantial, workflows remain broken. <a href="https://nasscom.in/knowledge-center/publications/technology-sector-india-strategic-review-2026" target="_blank">Nasscom's Strategic Review 2026</a> identifies FY26 as the inflection point where India's technology industry shifted from AI experimentation to enterprise-scale, function-specific deployment. For BFSI, which the <a href="https://nasscom.in/knowledge-center/publications/nasscom-ai-adoption-index" target="_blank">Nasscom AI Adoption Index 2022</a> identifies as one of four sectors expected to contribute roughly 60% of AI's potential value add to India's GDP by FY2026, that shift is both urgent and overdue.</p>
+                    
+
+                    <div class="fullImg">
+                        <img src="images/intelligent-automation-in-bfsi-blog-image2.jpg" alt="intelligent-automation-in-bfsi-blog-image2" />
+                    </div>
+
+                    <p>Banks, insurers, and capital markets firms have piloted document extraction, fraud detection, and loan origination systems; including automated KYC (Know Your Customer) and NACH (National Automated Clearing House) mandate processing, claims triage engines, and bureau-integrated credit decisioning. Many delivered promising results. Intelligent automation also underpins financial inclusion through automated underwriting for first-time borrowers with thin credit files, straight-through processing for small-ticket insurance in Tier 2 and Tier 3 markets, and fraud detection protecting first-time digital customers. Yet the gap between a successful pilot and a production-grade system capable of handling live transaction volumes, meeting regulatory requirements, and operating predictably underload remains substantial.</p>
+                    <p>The question isn’t whether intelligent automation works in BFSI. It is why enterprise-scale adoption keeps stalling, and what closes that gap.</p>
+                    
+                    <div class="h1">Why AI Pilots Fail to Scale in BFSI</div>
+                    <p>Pilots succeed because they use clean data, narrow use cases, and teams manually handling edge cases. Production environments do not. Once deployed, data pipelines built on curated datasets fail under live transaction volumes. According to National Payments Corporation of India (NPCI), India's UPI infrastructure processed over 21 billion transactions in December 2025 alone. </p>
+                    <p>Models drift as market conditions, customer behaviour, and fraud patterns evolve. Many digital lending NBFCs experienced this after COVID-19, when changing repayment patterns exposed the limitations of models trained on pre-pandemic credit bureau data. Meanwhile, evolving regulatory audit requirements and non-scalable testing infrastructure further widen the gap between successful pilots and production-ready AI systems.</p>
+                    
+                    <div class="fullImg">
+                        <img src="images/intelligent-automation-in-bfsi-blog-image3.png" alt="intelligent-automation-in-bfsi-blog-image3"/>
+                    </div>
+
+                    <p>Most pilots are built by AI teams instead of engineering teams. Model quality is prioritized over system design, creating systems that are intelligent at the model level but fragile at the platform level. A loan approval model with 94% test accuracy reveals little about performance inside workflows incorporating core banking systems, document extraction, credit bureau APIs, and compliance audit trails. That is an engineering problem.</p>
+                    <p>A mid-sized Non-Banking Financial Company (NBFC) piloted an ML credit decisioning model on 50,000 curated loan applications with strong accuracy. After connecting live bureau feeds, Account Aggregator consent data, and inconsistent branch documents, decision quality deteriorated because data contracts, validation layers, and fallback logic had never been engineered. The pilot proved the concept, not the system.</p>
+
+                    <div class="h1">What Stalls the Move from Experimentation to Production</div>
+                    <ul class="BlogLinsting">
+                        <li><b style="font-weight: 700;">Data readiness:</b> Production systems ingest data from multiple sources with different schemas, latencies, and quality profiles. Without engineered data contracts, validation pipelines, and lineage tracking, models consume unvalidated inputs until downstream systems or compliance reviews detect failures. Indian lending platforms increasingly combine Account Aggregator artefacts, credit bureau feeds, and internal transaction histories—each requiring engineered contracts.</li>
+                        <li><b style="font-weight: 700;">Governance:</b> BFSI models supporting credit, underwriting, and transaction monitoring must satisfy auditability requirements that pilots rarely address. RBI guidance on AI and ML in credit underwriting and the Digital Personal Data Protection Act (DPDPA) require more than logging, including explainability, model risk documentation, edge-case behaviour, demographic bias testing, human override thresholds, complete data lineage, controlled model access, and explicit ownership of automated decisions. Retrofitting this infrastructure is expensive.</li>
+                        <li><b style="font-weight: 700;">Operational control:</b> Production AI requires rollback-capable deployment pipelines, monitoring for model drift and decision anomalies, and AI-specific incident response. RBI's IT Risk and Cyber Resilience Framework make these baseline requirements.</li>
+                        
+                    </ul>
+
+                     <div class="fullImg"><img src="images/intelligent-automation-in-bfsi-blog-image4.jpg" alt="intelligent-automation-in-bfsi-blog-image4" /></div>
+
+                    <div class="h1">Engineering Discipline as the Bridge to Enterprise Scale</div>
+                    <p>Intelligent automation must be treated as an engineering system, not simply model deployment.</p>
+                    <p>Data pipelines should be owned, versioned, continuously validated, and designed to expose the drift. Architectures should remain modular, so document extraction, decision models, and audit trails evolve independently. Testing must cover realistic latency, BFSI edge cases, demographic and geographic bias, and regression across releases.</p>
+                    <p>Observability must be built in. Production teams need to trace why transactions were flagged, loans declined, or policies escalated so legal, compliance, and risk teams can satisfy regulators under the DPDP Act and RBI's evolving model risk frameworks.</p>
+                    
+                    <div class="fullImg"><img src="images/intelligent-automation-in-bfsi-blog-image5.png" alt="intelligent-automation-in-bfsi-blog-image5" /></div>
+
+                    <div class="h1">Where Agentic AI Enters the Picture</div>
+                    <p>Agentic AI extends intelligent automation beyond workflow orchestration into autonomous decision support. Systems that plan, act, and adapt using context are being evaluated for fraud investigations, relationship manager assistance, and regulatory document review, although production deployment in Indian BFSI remains early.</p>
+                    <p>Unlike rule-based automation, agentic systems investigate flagged transactions by cross-referencing account history, analysing behavioural patterns, escalating exceptions, and drafting resolutions for human review while leaving regulatory decisions to people.</p>
+                    <p>This raises engineering complexity. Agentic systems require state management, persistent memory, orchestration across models and tools, and guardrails limiting approved actions. A <a href="https://www.imf.org/en/publications/imf-notes/issues/2026/04/22/how-agentic-ai-will-reshape-payments-575560" target="_blank">2026 IMF Note</a> on agentic AI in financial services highlights the tension between probabilistic AI and deterministic financial infrastructure, concluding that institutional design and governance matter as much as technology. In India, RBI, IRDAI, and the DPDP Act collectively govern these deployments. Without that governance, autonomous systems become liabilities.</p>
+                    <p>Agentic AI depends on reliable data pipelines, governed deployment, and operational monitoring. Organizations that lack these foundations cannot safely extend into agentic systems.</p>
+
+                    <div class="fullImg"><img src="images/intelligent-automation-in-bfsi-blog-image6.png" alt="intelligent-automation-in-bfsi-blog-image6" /></div>
+
+                    <div class="h1">From Proof of Concept to Operations</div>
+                    <p>Moving from proof of concept (POC) to operational intelligent automation requires engineering depth alongside domain expertise. Teams must understand BFSI architecture, data flows from branch networks and trading desks into decisioning platforms, and how compliance and risk requirements become architectural constraints.</p>
+                    <p>Nasscom's Strategic Review 2026 reflects what leading BFSI institutions are already learning. Experimentation is over. The challenge is whether India's BFSI enterprises will build the engineering infrastructure, governance frameworks, and responsible AI operating models needed to scale, and whether the industry has the discipline to make that investment a strategic priority.</p>
+                    
+                </div>
+                <div class="BlogAuthorDiv">
+                    <div class="AuthorDetails">
+                        <ul>
+                            <li>
+                                <div class="imgWrap">
+                                    <img src="images/Raghu-Pareddy.jpg" alt="Raghu-Pareddy" width="70" height="70">
+                                    <a href="https://www.linkedin.com/in/raghu-pareddy/" target="_blank"
+                                        class="linkedinLink">
+                                        <img src="images/linkedinTeam.svg" alt="linkedin" width="25" height="25">
+                                    </a>
+                                </div>
+                                <div class="des">
+                                    <div class="h3">Raghu Pareddy</div>
+                                    <p>Founder & CEO, Wissen Technology</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="imgWrap">
+                                    <img src="images/Karthik-Rao.jpg" alt="Karthik-Rao" width="70" height="70">
+                                    <a href="https://www.linkedin.com/in/karthiksrao/" target="_blank"
+                                        class="linkedinLink">
+                                        <img src="images/linkedinTeam.svg" alt="linkedin" width="25" height="25">
+                                    </a>
+                                </div>
+                                <div class="des">
+                                    <div class="h3">Karthik Rao</div>
+                                    <p>Head - AI & ML Business, Wissen Technology </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="AuthorMessage">
+                        <ul>
+                            <!-- <li>*This article is our own individual perspective based on experience and not a reflection
+                                of organization's capabilities/perspectives.</li> -->
+                            <li>
+                                <span>Keywords:</span> Intelligent Automation, Banking and Financial Services, BFSI, Digital Transformation, Enterprise AI, AI Adoption, AI Engineering, MLOps, AI Governance, Agentic AI
+                            </li>
+                            <!-- <li>
+                                <strong>Disclaimer:</strong> This article is an opinion from the partners of nasscom.
+                            </li> -->
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-div">
+        <div class="container">
+            <div class="footer-row">
+                <div class="col-50">
+                    <div class="h1">Contact Us</div>
+                    <div class="social-info">
+                        <ul>
+                            <li><a href="https://www.linkedin.com/company/nasscom-ai" target="_blank"><img
+                                        src="images/linkedin.svg" alt="linkedin" width="50" height="50"></a></li>
+                            <li><a href="https://www.youtube.com/@nasscomAI" target="_blank"><img src="images/youtube.svg"
+                                        alt="youtube" width="50" height="50"></a></li>
+                            <li><a href="https://x.com/nasscomai" target="_blank"><img
+                                        src="images/twitter.svg" alt="twitter" width="50" height="50"></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-50">
+                    <div class="footer-logo">
+                        <img src="images/nasscom-ai-footer.svg" alt="foter logo" width="414" height="66">
+                    </div>
+                    <div class="h3">Write to Us </div>
+                    <a href="mailto:nasscomai@nasscom.in" class="Contact-info">nasscomai@nasscom.in</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <footer class="bottom-footer">
+        <div class="container">
+            <p>Copyrights © 2025. nasscom. All Rights Reserved <a href="https://nasscom.in/terms-use-and-disclaimer"
+                    target="_blank">Terms of Use & Disclaimer</a> | <a href="https://nasscom.in/privacy-policy"
+                    target="_blank">Privacy Policy</a></p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

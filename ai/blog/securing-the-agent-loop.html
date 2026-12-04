@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nasscom AI | Securing the Agent Loop</title>
+    <meta name="description" content="nasscom AI | Navigating the AI Adoption Roadmap: A Guide for Business Personas to Adopt, Uplift and Thrive in the Age of Innovation"/><link rel="shortcut icon" href="images/fav.png" type="image/vnd.microsoft.icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css" />
+    <link rel="stylesheet" href="css/blogStyle.css">
+    <link rel="stylesheet" href="css/blogResponsive.css">
+      <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SSQV1EGQM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+    gtag("config", "G-4SSQV1EGQM");
+  </script>
+</head>
+
+<body>
+    <header class="BlogHeader">
+        <div class="container">
+            <div class="BlogNavBar">
+                <div class="Bloglogo">
+                    <a href="../index.html"><img src="images/nasscom.svg" alt="nasscom" width="" height=""></a>
+                </div>
+                <div class="BlogNavigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                    </ul>
+                    <div class="resp-toggle">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="BlogInnerBanner">
+        <div class="BlogInnerBannerImg">
+            <!-- <img src="images/banner.jpg" alt="Inner Banner" width="1600" height="439"> -->
+        </div>
+        <div class="container">
+            <div class="BlogInnerBannerContent">
+                <div class="h1">Securing the Agent Loop</div>
+                <ul>
+                    <li><img src="images/user-icon.png" alt="user icon" width="" height="">By Kriti Lachhiramka & M.
+                        Chockalingam</li>
+                </ul>
+            </div>
+        </div>
+        <div class="bottom-banner">
+            <div class="img">
+                <img src="images/securing-the-agent-loop-image1.png" alt="securing-the-agent-loop-image1" width="977" height="487">
+            </div>
+        </div>
+    </section>
+    <section class="BlogMainContent">
+        <div class="container">
+            <div class="BlogContent">
+                <div class="data-items">
+                    <!-- <div class="h1">Abstract</div> -->
+                    <p>
+                        There’s a particular kind of energy in a room full of founders who have all, independently, broken something in production. It’s not bravado — it’s the quiet relief of realizing you’re not the only one who has watched an autonomous agent do exactly what it was told and exactly the wrong thing.</p>
+                </div>
+                <div class="data-items">
+                    <!-- <div class="h1">Introduction</div> -->
+                    <p>
+                        That was the texture of this roundtable. Twenty-odd builders — across cybersecurity, fintech, healthcare, manufacturing, consumer AI, and platform infrastructure — spent two hours doing something rarer than it sounds: comparing notes on where agentic AI actually breaks, and what they’ve each built to stop it from breaking the business.</p>
+                    <p>A quick poll set the tone before the real conversation started. Most founders in the room confirmed their agents are already taking real actions — not just generating responses. And nearly everyone agreed that within the next six months, security and governance will stop being a compliance checkbox and start being a genuine product differentiator. That single point of consensus shaped everything that followed.</p>
+                    <div class="h1">The core tension: Agents reason, but should they decide?</div>
+                    <p>The conversation kept circling back to one idea, phrased a dozen different ways by a dozen different founders: an LLM’s job is to reason and propose. It should not be the thing that executes.</p>
+                    <p>One founder put it plainly — there’s a difference between an agent that thinks and an agent that acts, and the moment you blur that line, you’ve handed a probabilistic system the keys to something irreversible. If an agent needs to query a database, the query itself shouldn’t be trusted blindly; a separate, deterministic layer needs to check whether this agent, with this identity, is even allowed to ask that question in the first place — and whether the answer it wants to act on makes sense before it’s allowed to act on it.</p>
+                    <p>This wasn’t an abstract architecture debate. It came from scar tissue. Several founders described building what amounts to a control layer that sits between the model’s reasoning and the real world: the LLM can recommend a refund, flag a vulnerability, or suggest blocking traffic — but a rules-based, auditable system decides whether that action actually fires. One founder building in customer support was candid about the stakes: an agent that mishandles a refund “one out of a hundred times” might be statistically fine and still be an unacceptable business risk. Reliability, in their world, isn’t measured in accuracy percentages — it’s measured in whether the system fails safely every single time.</p>
+
+                    <div class="fullImg">
+                        <img src="images/securing-the-agent-loop-image2.png" alt="securing-the-agent-loop-image2" />
+                    </div>
+
+
+                    <div class="h1">The one rule almost everyone agreed on</div>
+
+                    <p>Pressed on what permissions should never be handed to an agent, the room converged fast on a simple line: irreversible actions don’t get full autonomy. Whatever else varies by industry, by use case, by risk appetite — that one held.</p>
+                    <p>Underneath it sat a few more specific, practical patterns founders are already shipping:</p>
+
+                    <ul class="BlogLinsting">
+                        <li><b>Scope access tightly, not broadly.</b> Several founders described restricting agents to execute permissions on specific scripts or folders rather than entire systems — the agentic equivalent of least-privilege access control.</li>
+                        <li><b>Give sub-agents narrow personas.</b> A sub-agent handling detection shouldn’t inherit the permissions of one handling response. Job descriptions matter as much for agents as they do for people.</li>
+                        <li><b>Architecture beats prompting.</b> More than one founder noted that a well-constrained system with a cheaper model often outperformed a more expensive model with looser guardrails — because the safety was built into the execution layer, not hoped for in the prompt.</li>
+                    </ul>
+
+                    <div class="fullImg">
+                        <img src="images/securing-the-agent-loop-image3.png" alt="securing-the-agent-loop-image3" />
+                    </div>
+
+                    <div class="h1">A cautionary tale, told without flinching</div>
+                    <p>The most memorable moment of the session was a war story, not a slide. One founder described an incident where their agent autonomously blocked what it flagged as a malicious IP address — and that address turned out to belong to a legitimate banking partner mid-transaction. The fallout was immediate and loud.</p>
+                    <p>The lesson the team drew from it wasn’t “add more guardrails” in the abstract — it was specific: high-impact actions need either a human checkpoint or an agent-to-agent escalation path that pulls in historical context before anything irreversible happens. Some decisions simply require institutional memory that a single agent, acting in isolation, doesn’t have access to. The fix wasn’t more intelligence. It was more humility about when to act alone.</p>
+
+
+                    <div class="h1">Testing agents like you’d test anything else that touches production</div>
+                    <p>On the question of what “tested” even means for an autonomous system, the group landed on a reassuringly unglamorous answer: mostly the same discipline you’d apply to any production software, with a few agent-specific additions layered on top.</p>
+                    <p>Functional and non-functional testing both apply. Use-case-specific evaluation matters, but so does testing against dimensions that cut across every use case — security, latency, cost, and performance among them, with one founder referencing an ISO framework built around two dozen distinct testing criteria as a useful checklist. A few practices came up repeatedly as genuinely effective rather than theoretical:</p>
+                    
+                    <div class="fullImg">
+                        <img src="images/securing-the-agent-loop-image4.png" alt="securing-the-agent-loop-image4" />
+                    </div>
+
+                    <ul class="BlogLinsting">
+                        <li><b>Red-team your own product.</b> Don’t wait for someone else to find the failure mode.</li>
+                        <li><b>Run hackathons.</b> Multiple founders pointed to hackathons as a real source of fresh attack vectors and fresh hires — not just a marketing exercise.</li>
+                        <li><b>Run it enough times to know its failure rate, not just its success rate.</b> One founder’s framing stuck: a probabilistic system can behave deterministically in practice if you test it at scale — but only if you’ve actually run the thousand cases, not assumed them.</li>
+                    </ul>
+                    <p>A sobering data point entered the conversation here: industry research across roughly 60,000 companies puts the average gap at around 180 days to detect a vulnerability and another 90 days to patch it. That gap is the opportunity — and the argument — for real-time, AI-assisted detection and response that several founders in the room are already building toward.</p>
+
+                    <div class="h1">From periodic audits to continuous assurance</div>
+                    <p>Perhaps the most quietly significant shift discussed was around compliance itself. The traditional model — a risk register, a twice-a-year regulator review, a scramble before the audit — is being replaced, in the products several founders described, by continuous compliance scoring. Instead of finding out you’re non-compliant when the regulator shows up, a compliance officer can see, in real time, exactly where the organization stands against RBI, GDPR, or sector-specific requirements, at any moment.</p>
+                    <p>That shift — from periodic and reactive to continuous and proactive — came up again and again as the place where agentic AI is creating the most defensible value: not in doing something humans couldn’t do at all, but in doing something humans should be doing constantly and simply can’t, at scale, without help.</p>
+
+                    <div class="fullImg">
+                        <img src="images/securing-the-agent-loop-image5.png" alt="securing-the-agent-loop-image5" />
+                    </div>
+
+                    <div class="h1">Where this leaves the room</div>
+                    <p>Nobody in the room claimed to have solved this. If anything, the most credible voices were the ones most willing to say “we got this wrong before we got it right.” What emerged instead was something more useful than a solution: a shared, practical vocabulary for the problem. Deterministic layers over probabilistic reasoning. Narrow scopes over broad trust. Tested failure rates over assumed reliability. Continuous assurance over periodic audits.</p>
+                    <p>The conversation closed the way these things should — with founders trading numbers, talking about staying in touch as a community, and a half-formed but genuine idea about whether this group should reconvene around a dedicated security and governance track. Given how rare it is to get this many people building in the same hard space into one room willing to be honest about what’s broken, that would be worth doing again.</p>
+                </div>
+
+                <div class="BlogAuthorDiv">
+                    <div class="AuthorDetails">
+                        <ul>
+                            <li>
+                                <div class="imgWrap">
+                                    <img src="images/kirti.jpg" alt="kirti" width="70" height="70">
+                                    <a href="https://www.linkedin.com/in/kriti-lachhiramka-b273b8165" target="_blank"
+                                        class="linkedinLink">
+                                        <img src="images/linkedinTeam.svg" alt="linkedin" width="25" height="25">
+                                    </a>
+                                </div>
+                                <div class="des">
+                                    <div class="h3">Kriti Lachhiramka</div>
+                                    <p>Program Manager</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="imgWrap">
+                                    <img src="images/m-chockalingam-new.jpg" alt="M. Chockalingam" width="70" height="70">
+                                    <a href="https://www.linkedin.com/in/mchockalingam/" target="_blank"
+                                        class="linkedinLink">
+                                        <img src="images/linkedinTeam.svg" alt="linkedin" width="25" height="25">
+                                    </a>
+                                </div>
+                                <div class="des">
+                                    <div class="h3">M. Chockalingam</div>
+                                    <p>Director- Technology,
+                                        Nasscom AI</p>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <!-- <div class="AuthorMessage">
+                        <ul>
+                            <li>
+                                <span>Keywords:</span> <br>AI, Artificial Intelligence, Generative AI, GenAI, Digital
+                                Twins, Physical Grounding, Physics Simulation, JEPA
+                            </li>
+                            <li><span>Disclaimer:</span> <br> This article is an opinion piece in interview format.</li>
+                        </ul>
+                    </div> -->
+                </div>
+            </div>
+    </section>
+
+    <footer class="footer-div">
+        <div class="container">
+            <div class="footer-row">
+                <div class="col-50">
+                    <div class="h1">Contact Us</div>
+                    <div class="social-info">
+                        <ul>
+                            <li><a href="https://www.linkedin.com/company/nasscom-ai" target="_blank"><img
+                                        src="images/linkedin.svg" alt="linkedin" width="50" height="50"></a></li>
+                            <li><a href="https://www.youtube.com/@nasscomAI" target="_blank"><img src="images/youtube.svg"
+                                        alt="youtube" width="50" height="50"></a></li>
+                            <li><a href="https://x.com/nasscomai" target="_blank"><img
+                                        src="images/twitter.svg" alt="twitter" width="50" height="50"></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-50">
+                    <div class="footer-logo">
+                        <img src="images/nasscom-ai-footer.svg" alt="foter logo" width="414" height="66">
+                    </div>
+                    <div class="h3">Write to Us </div>
+                    <a href="mailto:nasscomai@nasscom.in" class="Contact-info">nasscomai@nasscom.in</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <footer class="bottom-footer">
+        <div class="container">
+            <p>Copyrights © 2025. nasscom. All Rights Reserved <a href="https://nasscom.in/terms-use-and-disclaimer"
+                    target="_blank">Terms of Use & Disclaimer</a> | <a href="https://nasscom.in/privacy-policy"
+                    target="_blank">Privacy Policy</a></p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
