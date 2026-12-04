@@ -1,0 +1,31 @@
+@media (min-width: 1500px){
+    .talent_council_members .content-block h5 {
+    font-size: 48px;
+    line-height: 60px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #C33531;
+    margin-bottom: 30px;
+    margin-top: 50px;
+}
+.hs_video_frame_content span{
+  font-size: 20px;
+    line-height: 32px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+   
+}
+.council_focus_area .col-md-10 .parha_bold {
+    font-family: var(--bold-font);
+    font-size: 20px;
+    line-height: 32px;
+    color: var(--black-primary);
+    font-weight: 600;
+}
+.council_focus_area .col-md-10 .parha_regular {
+    font-family: var(--regular-font);
+    font-size: 20px;
+    line-height: 32px;
+    color: var(--black-primary);
+}
+}
