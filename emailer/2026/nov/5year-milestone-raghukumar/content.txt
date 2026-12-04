@@ -1,0 +1,80 @@
+# Content for the anniversary emailer. Format: see emailer/templates/anniversary/README.md
+name: Raghu Kumar P A V
+years: 5
+photo: images/raghu-kumar.jpg
+header: auto
+folder: 5year-milestone-raghukumar
+date: 2026-11-23
+tagline: A heartfelt thank you for all you do
+
+---
+Hearty congratulations Raghu on the Five-year milestone @nasscom. Your seamless role transition from the CoE into Membership and the ability to build deep relationships with the members and government alike is truly noteworthy. Your detailed, methodical, and dedicated approach has been a great combination to deliver successfully. Your ability to integrate and provide leadership to the East region too has been transformative enabling it to shape up very well. Thank you for all the great work and meaningful contributions over the years which is indeed very well acknowledged by the industry too. Wishing you the very best for the future.
+
+- Srikanth Srinivasan
+
+---
+Congratulations, Raghu, on completing 5 wonderful years at Nasscom!
+
+It has been a pleasure working with you and being part of your journey at Nasscom. I particularly enjoyed the opportunity to interview you and hear you share your experiences, perspectives, and journey. It was a lovely interaction and gave me an even greater appreciation of your contributions.
+
+Your efforts in strengthening Nasscom's presence across Andhra Pradesh and the Eastern region are truly commendable.
+
+Wishing you many more milestones and successes in the years ahead. Keep going strong!
+
+- Dr. Chetan Samant
+
+---
+Congratulations, Raghu, on successfully completing five wonderful years of service!
+
+Your journey is a testament to your efficiency, commitment, and dedication. You bring together the qualities of a friendly, approachable colleague and a focused, conscientious leader who leads by example. Your professionalism, positive attitude, and ability to work seamlessly with people make you a valued colleague and an inspiring leader.
+
+Wishing you continued success and many more milestones to celebrate. Keep inspiring, leading and making a difference!
+
+- Dr. Sandhya Chintala
+
+---
+Dear Raghu, Congratulations on five remarkable years , Over the past half-decade, your dedication, thoughtful approach, and willingness to collaborate across teams have left an unmistakable mark on our work and culture.
+
+As a peer, I’ve seen firsthand how your reliability and generosity with your time and expertise make everyone around you sharper and more effective. Thank you for being such an inspiring colleague and partner—wishing you continued success in the years ahead, cheers.
+
+- Bhaskar Verma
+
+---
+Congratulations on five remarkable years! Your collaborative spirit and genuinely welcoming nature are an asset to the regional team, turning challenges into shared successes and making everyone feel valued. Thank you for your dedication and positive impact.
+
+- Praveen Mokkapati
+
+---
+Five years, countless contributions, and an incredible journey! Congratulations , Raghu on your 5-year work anniversary. Your energy, commitment, and ability to bring people together have helped strengthen our presence across the region and inspired everyone who has worked with you. Thank you for being such a valued colleague and friend. Here's to many more years of success, growth, and impact.
+
+- Anish Sahay
+
+---
+Raghu, congratulations on this milestone and with your ever calm smile keep going on. You are managing wonderfully well and growing new geographies for nasscom and its members.
+
+- Amit Verma
+
+---
+Raghu is a wonderful colleague and a dependable peer who brings genuine warmth and positivity to the workplace. Over the past five years (approx. 4 yrs with membership), his collaborative spirit, supportive nature and willingness to always lend a hand have made him someone everyone can count on. Trustworthy, thoughtful, and grounded, he is someone who leads with a good heart and makes working together that much easier and more enjoyable.
+
+Equally, his warmth and generosity extend beyond work, making him a fantastic host who knows how to make everyone feel welcome.
+
+A truly valued colleague and a wonderful person to have on the team.
+
+Wishing Raghu many more successful and fulfilling years ahead!
+
+- Vijaya Agarkar
+
+---
+Over the past five years, Raghu has built a meaningful journey with Nasscom, growing as a leader while making a strong impact on the team and the Telangana, Andhra Pradesh, and East Membership function.
+
+He has been a wonderful leader and a great support to the team. His approachable nature, fairness and trust in his team make him someone we can always count on. He gives us the freedom to take ownership, learn and grow, while always being there to guide us when needed.
+
+His calm and positive approach has created a supportive team environment where everyone feels valued and encouraged to do their best.
+
+- Membership Team
+
+---
+Congratulations Raghu Kumar P A V for achieving this milestone. It has been wonderful working with you! Your contribution and commitment to work is commendable. Here is wishing you the best in your continued journey of new challenges, striving for excellence and success.
+
+- Nasscom Team
