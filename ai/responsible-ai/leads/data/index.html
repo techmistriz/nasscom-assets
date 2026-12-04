@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Maturity Profile</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+    <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SSQV1EGQM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag("js", new Date());
+    gtag("config", "G-4SSQV1EGQM");
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <div>
+      <h2>AI Maturity Assessment Profile</h2>
+    </div>
+
+    <!-- Accessor Info -->
+    <div class="section">
+      <div class="section-title">Accessor Information</div>
+      <div class="info-row">
+        <div class="info-label">Name:</div>
+        <div id="accessor_name">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Email:</div>
+        <div id="email">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Designation:</div>
+        <div id="designation">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Industry:</div>
+        <div id="industry">Loading...</div>
+      </div>
+    </div>
+
+    <!-- Organization Info -->
+    <div class="section">
+      <div class="section-title">Organization Details</div>
+      <div class="info-row">
+        <div class="info-label">Organization:</div>
+        <div id="org_name">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Revenue:</div>
+        <div id="company_revenue">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Employees:</div>
+        <div id="employee_headcount">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Consent:</div>
+        <div id="consent">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Submitted On:</div>
+        <div id="timestamp">Loading...</div>
+      </div>
+    </div>
+
+    <!-- Score Summary -->
+    <div class="section">
+      <div class="section-title">Maturity Score</div>
+      <div class="info-row">
+        <div class="info-label">Org Score:</div>
+        <div id="orgScore">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Practitioner Score:</div>
+        <div id="pracScore">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Total Score:</div>
+        <div id="totalScore">Loading...</div>
+      </div>
+      <div class="info-row">
+        <div class="info-label">Level:</div>
+        <div><span id="maturityLevel" class="badge">Loading...</span></div>
+      </div>
+    </div>
+
+    <!-- Org Answers -->
+    <div class="section">
+      <div class="section-title">Organizational Maturity Answers</div>
+      <div id="orgAnswersContainer">Loading...</div>
+    </div>
+
+    <!-- Practitioner Answers -->
+    <div class="section">
+      <div class="section-title">Practitioner Maturity Answers</div>
+      <div id="pracAnswersContainer">Loading...</div>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+   <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+
+  <!-- Your Firebase config file -->
+  <script src="../../js/firebase-config.js"></script>
+
+  <script>
+    // Initialize Firebase app from your config file
+    // (Assuming firebase-config.js does firebase.initializeApp(...) and exports firebase)
+
+    // Helper to get URL query parameter
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+    // Format timestamp to readable date
+    function formatDate(timestampStr) {
+      const date = new Date(timestampStr);
+      return date.toLocaleString(undefined, {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: true,
+      });
+    }
+
+    // Render answers array to HTML inside a container
+    function renderAnswers(containerId, answers) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = ''; // Clear loading
+
+      if (!answers || answers.length === 0) {
+        container.textContent = 'No answers available.';
+        return;
+      }
+
+      answers.forEach(ans => {
+        const block = document.createElement('div');
+        block.className = 'question-block';
+        block.innerHTML = `
+          <p><strong>Q:</strong> ${ans.question}</p>
+          <p><strong>Answer:</strong> ${ans.option}</p>
+          <p><strong>Score:</strong> ${ans.score}</p>
+        `;
+        container.appendChild(block);
+      });
+    }
+
+    async function loadData() {
+      const docId = getQueryParam('document');
+      if (!docId) {
+        alert('No document ID specified in URL.');
+        return;
+      }
+
+      try {
+        const docRef = db.collection('nasscom-form').doc(docId);
+        const docSnap = await docRef.get();
+
+        if (!docSnap.exists) {
+          alert('No data found for document ID: ' + docId);
+          return;
+        }
+
+        const data = docSnap.data();
+        // Populate fields
+        document.getElementById('accessor_name').textContent = data.accessor_name || '-';
+        document.getElementById('email').textContent = data.email || '-';
+        document.getElementById('designation').textContent = data.designation || '-';
+        document.getElementById('industry').textContent = data.industry || '-';
+
+        document.getElementById('org_name').textContent = data.org_name || '-';
+        document.getElementById('company_revenue').textContent = data.company_revenue || '-';
+        document.getElementById('employee_headcount').textContent = data.employee_headcount || '-';
+        document.getElementById('consent').textContent = data.consent ? 'Yes' : 'No';
+        document.getElementById('timestamp').textContent = data.timestamp ? formatDate(data.timestamp) : '-';
+
+        document.getElementById('orgScore').textContent = data.orgScore ?? '-';
+        document.getElementById('pracScore').textContent = data.pracScore ?? '-';
+
+        const totalScore = (Number(data.orgScore) || 0) + (Number(data.pracScore) || 0);
+        document.getElementById('totalScore').textContent = totalScore;
+
+        document.getElementById('maturityLevel').textContent = data.maturityLevel || '-';
+
+        renderAnswers('orgAnswersContainer', data.orgAnswers);
+        renderAnswers('pracAnswersContainer', data.pracAnswers);
+
+      } catch (error) {
+        console.error('Error loading document:', error);
+        alert('Failed to load data. See console for details.');
+      }
+    }
+
+    window.onload = loadData;
+  </script>
+</body>
+
+</html>
