@@ -1,0 +1,474 @@
+@media(min-width:768px) and (max-width:1499px) {
+    .banner_content h2 {
+        font-size: 46px;
+        line-height: 56px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+    }
+
+    .banner_content h5 {
+        font-size: 26px;
+        line-height: 36px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+    }
+
+    .card_content h4 {
+        font-size: 32px;
+        line-height: 42px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #fff;
+    }
+
+    .card_content p {
+        font-size: 18px;
+        line-height: 27px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #fff;
+        margin-top: 15px;
+    }
+
+    .aboutsummit_section h4 {
+        font-size: 32px;
+        line-height: 42px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #fff;
+        margin-bottom: 35px;
+    }
+
+    .aboutsummit_section h5 {
+                font-size: 32px;
+        line-height: 42px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #EFEBE2;
+        margin-bottom: 35px;
+        padding-right: 135px;
+    }
+
+    .about_content p {
+        font-size: 18px;
+        line-height: 28px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 35px;
+    }
+
+    .people-heading {
+        font-size: 44px;
+        line-height: 54px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+        text-align: center;
+        margin-bottom: 70px;
+    }
+
+    .key_card_heading h5 {
+        font-size: 24px;
+        line-height: 34px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #C33531;
+        margin-bottom: 15px;
+    }
+
+    .matter_now_content h5 {
+        font-size: 20px;
+        line-height: 30px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #fff;
+        margin: 20px 0px 20px 0px;
+        text-align: center;
+    }
+
+    .you_meet_heading h2 {
+        font-size: 44px;
+        line-height: 54px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #C33531;
+        text-align: center;
+    }
+
+    .you_meet_grid h5 {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--bold-font);
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 0px;
+        text-align: center;
+    }
+
+    .you_meet_grid img {
+        width: 110px;
+    }
+
+    .registration_section h4 {
+        font-size: 38px;
+        line-height: 48px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+    }
+
+    .registration_section a {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #581212;
+        background-color: #fff;
+        padding: 15px 30px;
+        text-decoration: none;
+        border-radius: 60px;
+        border: 2px solid #fff;
+    }
+
+    .offer_card p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #581212;
+        margin: 0px;
+        text-align: center;
+    }
+
+    .amount_card p {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+        margin: 0px;
+        text-align: center;
+    }
+
+    .detail_card_heading h3 {
+        font-size: 24px;
+        line-height: 34px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .speaker_section h2 {
+        font-size: 44px;
+        line-height: 54px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+        text-align: center;
+    }
+
+    .speaker_section h5 {
+        font-size: 26px;
+        line-height: 36px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #fff;
+        text-align: center;
+        margin-bottom: 40px;
+        margin-top: 10px;
+    }
+
+    .key-custom-prev {
+        left: 22px;
+    }
+
+    .key-custom-next {
+        right: 22px;
+    }
+
+    .venue_colum h2 {
+        font-size: 52px;
+        line-height: 62px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+        text-align: center;
+    }
+
+    .venue_colum p {
+        font-size: 24px;
+        line-height: 34px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        color: #fff;
+        text-align: center;
+    }
+
+    .aboutsummit_section {
+        position: relative;
+        /* overflow: hidden; */
+        height: 880px;
+    }
+
+    .terms_condition_colum b {
+        font-size: 14px;
+        line-height: 24px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #fff;
+        text-align: left;
+    }
+
+    .terms_condition_colum ul li {
+        font-size: 16px;
+        line-height: 26px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #fff;
+        text-align: left;
+    }
+
+    .mail_colum p {
+        font-size: 13px;
+        line-height: 23px;
+        font-family: var(--bold-font);
+        font-weight: 700;
+        color: #fff;
+    }
+
+    .mail_colum span {
+        font-size: 13px;
+        line-height: 23px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #fff;
+    }
+
+    .delegates_parha {
+        font-size: 22px !important;
+        line-height: 32px !important;
+    }
+
+    .group_discount h3 {
+        text-align: center;
+        margin-bottom: 20px;
+        line-height: 36px;
+        font-size: 26px;
+        font-family: var(--medium-font);
+        color: #fff;
+    }
+
+    .banner-nasscom .rowslider {
+        padding-top: 160px;
+    }
+
+    .banner-nasscom .carousel-item img {
+        width: 400px;
+    }
+
+    .landingpage .main-banner-text h2 {
+        font-size: 26px;
+        line-height: 36px;
+        color: var(--white-primary);
+        font-family: var(--bold-font);
+        font-weight: 700;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 0px;
+        margin-top: 50px;
+    }
+
+    .landingpage .main-banner-text .sep-ele {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 28px;
+        color: var(--white-primary);
+        border-bottom: 1px solid var(--white-primary);
+        padding-bottom: 30px;
+        padding-left: 0px;
+        padding-right: 0px;
+        width: 70%;
+        margin: 25px auto;
+        font-family: var(--medium-font);
+        text-align: center;
+    }
+
+    .landingpage .main-banner-text .date {
+        font-size: 18px;
+        line-height: 28px;
+        color: var(--white-primary);
+        font-family: var(--medium-font-font);
+        width: 100%;
+        text-align: center;
+        font-weight: 500;
+        padding-top: 0px;
+    }
+
+    #myVideo {
+        position: absolute;
+        z-index: 0;
+        object-fit: cover;
+        width: 100%;
+        height: 720px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .banner-nasscom {
+        background-image: url(../images/imageuse/banner-bg-image.jpg);
+        height: 720px;
+        width: 100%;
+        position: relative;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .aboutsummit_section .city-schedule-container {
+        background-color: rgba(15, 14, 70, 0.97);
+        padding: 50px 0px;
+        position: absolute!important;
+        top: 10%!important;
+        left: 50%!important;
+        transform: translate(-50%, -50%);
+        z-index: 99;
+        border-radius: 20px;
+    }
+
+    .city-schedule-content p {
+        font-size: 18px;
+        line-height: 28px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+        color: #fff;
+        padding: 0px 5px;
+    }
+
+    .city-schedule-content span {
+        font-size: 18px;
+        line-height: 28px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+        color: rgba(255, 204, 0, 1);
+    }
+
+    .aboutsummit_section .container {
+        position: relative;
+        z-index: 3;
+        top: 35%;
+    }
+        .about_content p {
+        font-size: 16px;
+        line-height: 28px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 35px;
+        padding: 0px 19px;
+    }
+    .agenda-bank-heading p {
+    font-size: 16px;
+    line-height: 26px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+}
+.agenda-bank-heading h2 {
+    font-size: 38px;
+    line-height: 48px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    margin: 10px 0px;
+}
+.agenda-bank-heading h5 {
+    font-size: 26px;
+    line-height: 36px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #fff;
+    text-align: center;
+}
+.agenda-bank-content h5 {
+    margin-bottom: 10px;
+    font-size: 19px;
+    line-height: 29px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+}
+.agenda-bank-content p {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+}
+.conversation-section .about_heading h5 {
+    font-size: 18px;
+    line-height: 28px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+}
+.conversation-section .about_heading h3 {
+    font-size: 38px;
+    line-height: 48px;
+    font-family: var(--bold-font);
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+}
+.conversation-section .about_heading h4 {
+    font-size: 26px;
+    line-height: 36px;
+    font-family: var(--medium-font);
+    font-weight: 500;
+    color: #fff;
+    margin-bottom: 50px;
+}
+}
+
+@media(min-width:768px) and (max-width:1366px){
+    .city-schedule-content p {
+        font-size: 17px;
+        line-height: 27px;
+        font-family: var(--medium-font);
+        font-weight: 500;
+        text-align: center;
+        color: #fff;
+        padding: 0px 5px;
+    }
+    .aboutsummit_section h5 {
+        padding-right: 70px;
+    }
+        .about_content p {
+        font-size: 14px;
+        line-height: 28px;
+        font-family: var(--regular-font);
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 35px;
+        padding: 0px 14px;
+    }
+    .conversation-card-content p {
+    font-size: 12px;
+    line-height: 22px;
+    font-family: var(--regular-font);
+    font-weight: 400;
+    color: #fff;
+    text-align: center;
+    padding: 0px 10px;
+}
+.chapter-four p {
+    padding: 0px 64px;
+}
+}
