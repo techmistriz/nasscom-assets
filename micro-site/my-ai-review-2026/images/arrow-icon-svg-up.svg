@@ -1,0 +1,8 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="30" height="30">
+	<title>arrow-icon-svg</title>
+	<style>
+		.s0 { fill: none;stroke: #c33531;stroke-linecap: round;stroke-linejoin: round;stroke-width: 2 } 
+	</style>
+	<path id="Layer" fill-rule="evenodd" class="s0" d="m15 1.7c7.4 0 13.3 5.9 13.3 13.3 0 7.4-5.9 13.3-13.3 13.3-7.4 0-13.3-5.9-13.3-13.3 0-7.4 5.9-13.3 13.3-13.3z"/>
+	<path id="Layer" fill-rule="evenodd" class="s0" d="m15 20.3v-10.6m0 0l5.3 5.3m-5.3-5.3l-5.3 5.3"/>
+</svg>

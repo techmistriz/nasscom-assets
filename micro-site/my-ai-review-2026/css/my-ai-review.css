@@ -1,0 +1,248 @@
+/* My AI Review 2026: landing page additions (review form, lists, terms). */
+
+/* Hero form */
+.review_form {
+    width: 100%;
+    max-width: 600px;
+}
+
+.review_form h4 {
+    margin-bottom: 30px;
+}
+
+.review_fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 26px;
+}
+
+.review_fields input {
+    width: 100%;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-family: var(--regular-font);
+}
+
+.review_fields input:focus {
+    outline: none;
+    border-color: #fff;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.review_consent {
+    text-align: left;
+    margin-bottom: 36px;
+}
+
+.review_check {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 12px;
+    line-height: 20px;
+    font-family: var(--regular-font);
+    color: #fff;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+.review_check input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+    padding: 0;
+    border: 0;
+}
+
+.review_checkbox {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    border: 1px solid #fff;
+    border-radius: 3px;
+    position: relative;
+    margin-top: 1px;
+}
+
+.review_check input:checked + .review_checkbox::after {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 1px;
+    width: 6px;
+    height: 11px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.review_check input:focus-visible + .review_checkbox {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.review_form .quiz_button a {
+    display: inline-block;
+    border-radius: 50px;
+    text-decoration: none;
+    min-width: 280px;
+}
+
+/* Lists: numbered steps and terms, bulleted "What you can do" */
+.upskill_content ol {
+    padding-left: 20px;
+}
+
+.upskill_content ol li {
+    list-style: decimal;
+}
+
+.upskill_content ul li {
+    list-style: disc;
+}
+
+.upskill_content a {
+    color: #C33531;
+    font-weight: bold;
+}
+
+.terms_section {
+    padding-bottom: 40px;
+}
+
+@media (max-width: 767px) {
+    .review_form {
+        width: 90%;
+    }
+
+    .review_form h4 {
+        font-size: 26px;
+        line-height: 34px;
+        margin-bottom: 20px;
+    }
+
+    .review_fields {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    .review_consent {
+        margin-bottom: 24px;
+    }
+
+    .review_check {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .review_form .quiz_button a {
+        min-width: 0;
+    }
+}
+
+/* Desktop layout to match the Figma frame (1440px wide). */
+@media (min-width: 768px) {
+    /* Banner grows with its content; the dark red band stops part-way down
+       the video box, so the box straddles the red and white areas. */
+    .chapter_banner_login {
+        height: auto !important;
+        min-height: 0 !important;
+        margin-bottom: 70px !important;
+        padding-bottom: 0;
+        background: linear-gradient(#581212 0, #581212 calc(100% - 250px), transparent calc(100% - 250px)) !important;
+    }
+
+    .chapter_banner_login .chapter_banner_colum {
+        margin-top: 150px !important;
+    }
+
+    .chapter_banner_login .chapter_banner_content {
+        width: 90%;
+    }
+
+    .chapter_banner_login .chapter_banner_image {
+        height: 520px;
+    }
+
+    .chapter_banner_login .video_content h4 {
+        font-size: 38px;
+        line-height: 48px;
+    }
+
+    .terms_section {
+        padding-top: 70px;
+    }
+
+    .quiz_page_video,
+    #upskill {
+        height: 820px;
+    }
+
+    .upskill_video_content {
+        width: 70%;
+    }
+
+    .upskill_video_content h3 {
+        font-size: 64px;
+        line-height: 74px;
+    }
+
+    .upskill_video_content p {
+        font-size: 24px;
+        line-height: 34px;
+    }
+
+    .upskill_divider {
+        margin: 36px auto;
+    }
+}
+
+/* Tablet: keep the longer nav labels on one line. */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .header_home .top-head .mainmenu ul li a {
+        white-space: nowrap;
+        font-size: 10px;
+    }
+
+    .header_home .top-head .col-md-3 {
+        width: 22%;
+    }
+
+    .header_home .top-head .col-md-9 {
+        width: 78%;
+    }
+}
+
+/* Mobile: the form is taller than the video box, so let the box grow
+   with the form instead of a fixed height. */
+@media (max-width: 767px) {
+    .chapter_banner_login {
+        height: auto !important;
+        margin-bottom: 50px !important;
+        padding-bottom: 0;
+        background: linear-gradient(#581212 0, #581212 calc(100% - 200px), transparent calc(100% - 200px)) !important;
+    }
+
+    .chapter_banner_login .chapter_banner_image {
+        height: auto;
+    }
+
+    .chapter_banner_login #quiz_video {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+    }
+
+    .chapter_banner_login .video_content {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: none;
+        padding: 40px 20px;
+    }
+}
