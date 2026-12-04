@@ -1,0 +1,527 @@
+@media screen and (max-width: 1199px) {
+  .heading {
+    margin-bottom: 50px;
+  }
+
+  .banner-sec {
+    .container {
+      &:before {
+        height: calc(15vh);
+      }
+
+      &:after {
+        height: calc(15vh);
+      }
+    }
+  }
+
+  .main-sec-box {
+    .left {
+      width: 48%;
+    }
+
+    .right {
+      width: 45%;
+    }
+  }
+
+  .container {
+    &.sec-container {
+      &:after {
+        right: -20px;
+      }
+    }
+
+    &.sec-container-alternate {
+      &:after {
+        left: -20px;
+      }
+    }
+  }
+
+  .mile-option {
+    ul {
+      li {
+        .des {
+          padding: 5px !important;
+        }
+      }
+    }
+  }
+
+  .footer {
+    .policy {
+      justify-content: center;
+    }
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .resp-menu {
+    display: block;
+  }
+
+  .header-menu {
+    .nav-menu {
+      position: fixed;
+      top: 0px;
+      right: -300px;
+      width: 100%;
+      max-width: 300px;
+      height: 100%;
+      background-color: var(--mahroon-color);
+      padding: 70px 20px;
+      transition: all linear 0.5s;
+      z-index: -1;
+    }
+
+    .menu-list {
+      .menu-item {
+        width: 100%;
+        text-align: left;
+        padding: 0;
+
+        a {
+          display: block;
+          width: 100%;
+          padding: 10px 0;
+        }
+      }
+    }
+
+    .main-box.show {
+      .nav-menu {
+        right: 0;
+      }
+
+      .resp-menu {
+        span {
+          &:nth-of-type(2) {
+            display: none;
+          }
+
+          &:nth-of-type(1) {
+            transform: rotate(45deg);
+            position: relative;
+            top: 8px;
+          }
+
+          &:nth-of-type(3) {
+            transform: rotate(-45deg);
+            position: relative;
+            top: 6px;
+          }
+        }
+      }
+    }
+  }
+
+  .main-sec-box {
+    gap: 70px;
+
+    .left {
+      width: 100%;
+      min-height: initial;
+    }
+
+    .right {
+      width: 100%;
+
+      img {
+        max-width: 100%;
+        margin: auto;
+      }
+    }
+  }
+
+  .main-sec-box.alternate {
+    .right {
+      order: 2;
+    }
+  }
+
+  .container {
+    &.sec-container {
+      &:after {
+        right: 0px;
+        width: 120vh;
+        top: 200px;
+      }
+    }
+
+    &.sec-container-alternate {
+      &:after {
+        right: 0px;
+        width: 120vh;
+        top: 200px;
+      }
+
+      &::before {
+        right: auto;
+        left: 130px;
+      }
+    }
+  }
+
+  .banner-sec {
+    position: relative;
+    height: 500px;
+
+    .banner-img {
+      height: 100%;
+    }
+
+    img {
+      height: 100%;
+      object-fit: cover;
+      object-position: 80% center;
+    }
+
+    .container {
+      &:before {
+        height: calc(10vh);
+      }
+
+      &:after {
+        height: calc(10vh);
+      }
+    }
+  }
+  .common-spacing {
+    padding: 30px 0;
+  }
+  .opportunity {
+    padding: 30px 0;
+    .second-img {
+      display: none;
+    }
+    .mainbox {
+      align-items: center;
+    }
+    .right {
+      width: 41%;
+    }
+  }
+  .benefits {
+    padding: 30px 0;
+    .item {
+      max-width: 342px;
+      &:nth-child(10n + 2),
+      &:nth-child(10n + 3),
+      &:nth-child(10n + 6),
+      &:nth-child(10n + 7) {
+        position: initial;
+      }
+      &:nth-child(even) {
+        top: 0;
+        position: initial;
+      }
+    }
+    .mainsec {
+      display: flex;
+      flex-direction: column;
+      .innertxt {
+        position: initial;
+        transform: none;
+        text-align: center;
+        order: 2;
+        margin-top: 10px;
+      }
+    }
+    .benefitlist {
+      order: 1;
+      align-items: unset;
+    }
+  }
+  .program-structure {
+    .programlist {
+      background: none;
+      .imgsec {
+        display: none;
+      }
+      .item {
+        width: 47%;
+      }
+    }
+  }
+  .partner {
+    .partner-box {
+      padding: 30px 0;
+      min-height: auto;
+      max-height: none;
+    }
+    .heading {
+      text-align: center;
+    }
+    .innerbox {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0;
+    }
+  }
+  .gallery {
+    .item {
+      width: 45%;
+    }
+  }
+  .milestone {
+    .milestonebox {
+      flex-wrap: wrap;
+    }
+    .item {
+      width: 45%;
+      &:before {
+        display: none;
+      }
+    }
+  }
+}
+@media screen and (max-width: 767px) {
+  .heading {
+    margin-bottom: 20px;
+    font-size: 28px;
+    line-height: 36px;
+  }
+  .heading-wrapper {
+    max-width: none;
+    margin: 0 auto 20px;
+    .heading-desc {
+      font-size: 16px;
+      line-height: 22px;
+      margin-top: 0;
+    }
+  }
+  .overview {
+    .mainbox {
+      gap: 20px;
+    }
+    .desc {
+      font-size: 16px;
+      line-height: 22px;
+    }
+    .left {
+      width: 100%;
+      &:before {
+        bottom: -6%;
+      }
+      &:after {
+        right: -1%;
+      }
+    }
+    .right {
+      width: 100%;
+    }
+  }
+  .objective {
+    .item {
+      width: 100%;
+      max-width: none;
+    }
+  }
+  .opportunity {
+    .heading-wrapper {
+      text-align: center;
+      .heading {
+        text-align: center;
+      }
+    }
+    .left {
+      width: 100%;
+    }
+    .right {
+      width: 100%;
+      display: none;
+    }
+    .item {
+      font-size: 16px;
+      &:before {
+        top: -10px;
+      }
+    }
+  }
+  .benefits {
+    .mainsec {
+      margin-top: 0;
+    }
+    .item {
+      max-width: none;
+      width: 100%;
+      background: linear-gradient(180deg, #c33531 0%, #9d1f1a 100%) !important;
+      &:nth-child(even) {
+        background: linear-gradient(
+          180deg,
+          #cacaca 0%,
+          #cecece 100%
+        ) !important;
+        .title {
+          color: #333333;
+        }
+        .num {
+          color: #000000;
+        }
+        .desc {
+          color: #000000;
+        }
+        .icon {
+          img {
+            filter: none;
+          }
+        }
+      }
+      &:nth-child(odd) {
+        background: linear-gradient(
+          180deg,
+          #c33531 0%,
+          #9d1f1a 100%
+        ) !important;
+        .title {
+          color: #ffffff;
+        }
+        .icon {
+          img {
+            filter: brightness(0) invert(1);
+          }
+        }
+        .num {
+          color: #ffffff;
+        }
+        .desc {
+          color: #ffffff;
+        }
+      }
+    }
+  }
+  .program-structure {
+    padding-top: 30px;
+    .programlist {
+      margin-top: 20px;
+      gap: 20px;
+      .item {
+        width: 100%;
+      }
+      .txt {
+        font-size: 16px;
+      }
+    }
+    .eligiblity-selection {
+      .listing {
+        margin-top: 20px;
+      }
+      .box-sm {
+        width: 100%;
+        padding: 20px;
+      }
+    }
+  }
+  .expectation-sec {
+    .listingitems {
+      margin-top: 20px;
+    }
+    .item {
+      font-size: 16px;
+    }
+  }
+  .partner {
+    &.common-spacing {
+      padding: 0;
+    }
+    .parnteritem {
+      padding: 30px 20px;
+    }
+    .txtsec {
+      font-size: 16px;
+      line-height: 24px;
+      padding: 16px 0;
+    }
+  }
+  .gallery {
+    .videobox {
+      margin-top: 20px;
+      gap: 20px;
+    }
+    .item {
+      width: 100%;
+    }
+  }
+  .footer-div {
+    .footer-row {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      img {
+        width: 100%;
+      }
+      .col-50 {
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        .social-info {
+          ul {
+            justify-content: center;
+            width: 100%;
+          }
+        }
+      }
+
+      .h1 {
+        text-align: center;
+      }
+
+      .h3 {
+        text-align: center;
+      }
+
+      .Contact-info {
+        text-align: center;
+        font-size: 1.25rem;
+        text-align: center;
+      }
+
+      .footer-logo {
+        max-width: 25rem;
+        margin: 0 auto 2.5rem;
+      }
+    }
+  }
+
+  .milestone {
+    .item {
+      width: 100%;
+    }
+  }
+}
+@media screen and (max-width: 599px) {
+  .banner-sec {
+    .container {
+    }
+  }
+
+  .benefits {
+    .benefits-box {
+      .box-sm {
+        width: 100%;
+      }
+    }
+  }
+
+  .container {
+    &.sec-container {
+      &:after {
+        display: none;
+      }
+    }
+
+    &.sec-container-alternate {
+      &:after {
+        display: none;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 480px) {
+}
+
+@media screen and (max-width: 480px) {
+}

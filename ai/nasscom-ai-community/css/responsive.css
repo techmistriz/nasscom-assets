@@ -1,0 +1,335 @@
+@media (max-width: 1200px) {
+  /* 1024px */
+  body {
+    font-size: 1.125rem;
+  }
+}
+@media (max-width: 64rem) {
+  /* 1024px */
+  body {
+    font-size: 1.125rem;
+  }
+  .main-header .container .navbar .navigation .nav {
+    position: fixed;
+    width: 100%;
+    max-width: 20rem;
+    top: 4.5rem;
+    right: -22rem;
+    padding: 0.625rem 1rem;
+    background-color: var(--color-red);
+    transition: all 1s ease;
+  }
+  .main-header .container .navbar .navigation .nav ul {
+    flex-wrap: wrap;
+    gap: 0;
+  }
+  .main-header .container .navbar .navigation .nav ul li {
+    width: 100%;
+    border-bottom: 0.125rem solid var(--color-white);
+  }
+  .main-header .container .navbar .navigation .nav ul li a {
+    padding: 1rem 0;
+    color: var(--color-white);
+  }
+  .main-header .container .navbar .navigation .nav ul li a:hover, .main-header .container .navbar .navigation .nav ul li a:active {
+    background-color: var(--color-white);
+    padding: 1rem;
+  }
+  .main-header .container .navbar .navigation .nav ul li:last-child {
+    border-bottom: none;
+  }
+  .main-header .container .navbar .navigation .menu-bar {
+    position: relative;
+    display: block;
+  }
+  .main-header .container .navbar .navigation .menu-bar span {
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .nav {
+    right: 1.25rem;
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span {
+    transition: all 1s ease;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(1) {
+    transform: rotate(45deg);
+    top: 0.625rem;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(2) {
+    display: none;
+  }
+  .main-header.showNavigation .container .navbar .navigation .menu-bar span:nth-of-type(3) {
+    transform: rotate(-45deg);
+    bottom: 0.625rem;
+  }
+}
+@media (max-width: 61.938rem) {
+  /* 991px */
+  .SecBannerHome .BannerContent {
+    justify-content: center;
+    padding: 8rem 0 2rem;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des {
+    width: 100%;
+    text-align: center;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des img {
+    margin: auto;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des .commonBtn-Div {
+    justify-content: center;
+    padding: 1rem 0;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .ImgWrap {
+    width: 100%;
+  }
+  .SecWhatItIs::before {
+    display: none;
+  }
+  .SecWhatItIs .Content .RowDiv .left {
+    width: 100%;
+    position: relative;
+    padding: 3rem;
+  }
+  .SecWhatItIs .Content .RowDiv .left::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    max-width: 40%;
+    height: 100%;
+    background: url(../images/what-it-is-side.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+  }
+  .SecWhatItIs .Content .RowDiv .left .ImgWrap {
+    border-radius: 0;
+  }
+  .SecWhatItIs .Content .RowDiv .right {
+    width: 100%;
+  }
+  .SecObjectives .Content ul li {
+    max-width: 49%;
+  }
+  .SecWhatThereYou .Content ul li {
+    max-width: 49%;
+  }
+  .SecWhatWilloffer .content .items .item {
+    width: 100% !important;
+  }
+  .SecWhatWilloffer .content .items .item .des {
+    top: 83%;
+  }
+  .SecWhatWilloffer .Content .OfferList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .SecWhatToExpect .Content {
+    position: relative;
+  }
+  .SecWhatToExpect .Content ul {
+    gap: 1rem;
+    border-radius: 0;
+  }
+  .SecWhatToExpect .Content ul li {
+    width: 100%;
+  }
+  .SecWhatToExpect .Content ul li .DivDes {
+    align-items: flex-start;
+  }
+  .SecWhatToExpect .Content ul li .DivDes .des {
+    bottom: 0;
+  }
+  .SecWhatToExpect .Content ul li .DivDes .des .h3 {
+    min-height: -moz-max-content;
+    min-height: max-content;
+  }
+  .SecWhatToExpect .Content ul li .DivDes .des p {
+    opacity: 1;
+    height: auto;
+  }
+  .SecWhatToExpect .Content ul li.deactive .des {
+    opacity: 1;
+  }
+  .SecWhatToExpect .Content .bigImgWrap {
+    display: none;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent .RoundCenter {
+    position: relative;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent ul {
+    -moz-column-gap: 0;
+         column-gap: 0;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent ul li {
+    max-width: 100%;
+    min-height: -moz-max-content;
+    min-height: max-content;
+  }
+}
+@media (max-width: 48rem) {
+  /* 768px */
+  body {
+    font-size: 1.0625rem;
+  }
+  .SecHead {
+    margin-bottom: 2rem !important;
+  }
+  .footer-div .footer-row {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .footer-div .footer-row .col-50 {
+    max-width: 100%;
+  }
+  .footer-div .footer-row .col-50 .social-info ul {
+    justify-content: center;
+    width: 100%;
+  }
+  .footer-div .footer-row .h1 {
+    text-align: center;
+  }
+  .footer-div .footer-row .h3 {
+    text-align: center;
+  }
+  .footer-div .footer-row .Contact-info {
+    text-align: center;
+    font-size: 1.25rem;
+  }
+  .footer-div .footer-row .footer-logo {
+    max-width: 25rem;
+    margin: 0 auto 2.5rem;
+  }
+  .SecWhatItIs .Content .RowDiv .left {
+    padding: 1rem;
+  }
+  .SecWhatItIs .Content .RowDiv .right {
+    width: 100%;
+  }
+  .SecObjectives .Content ul li {
+    max-width: 100%;
+  }
+  .SecWhatThereYou .Content ul li {
+    max-width: 100%;
+  }
+  .SecWhatThereYou .Content ul li::before {
+    bottom: 0;
+  }
+  .SecWhatThereYou .Content ul li .des .h3 {
+    color: var(--color-white);
+  }
+  .SecWhatThereYou .Content ul li .ImgWrap {
+    filter: invert(1) brightness(1000%);
+  }
+}
+@media (max-width: 37.438rem) {
+  /* 599px */
+  .h1 {
+    font-size: 2.2rem;
+  }
+  .section-inside-space {
+    padding: 3rem 0;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des .h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.625rem;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .Des p {
+    font-size: 1.25rem;
+  }
+  .SecBannerHome .BannerContent .container .RowDiv .ImgWrap {
+    border-radius: 0 4rem 0 4rem;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent .RoundCenter {
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent .RoundCenter .RoundDes {
+    max-width: 18rem;
+    max-height: 18rem;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent .RoundCenter .RoundDes .h2 {
+    font-size: 2rem;
+    line-height: 2rem;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent ul {
+    -moz-column-gap: 0;
+         column-gap: 0;
+  }
+  .SecWhatRolesCommunity .content .RoundRolesContent ul li {
+    max-width: 100%;
+    min-height: -moz-max-content;
+    min-height: max-content;
+  }
+  .SecWhatRolesCommunity .content .DivJoinUsBecome {
+    max-width: 100%;
+    margin: 2rem auto 0;
+    border-radius: 2rem;
+    padding: 1rem;
+  }
+  .SecWhatRolesCommunity .content .DivJoinUsBecome p {
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+  }
+  .SecWhatRolesCommunity .content .list-items .item {
+    background: var(--white-color);
+  }
+  .SecWhatRolesCommunity .content .list-items .item .inner-box {
+    padding: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .SecWhatRolesCommunity .content .list-items .item .inner-box .img-sec {
+    display: flex;
+    justify-content: center;
+  }
+  .SecWhatRolesCommunity .content .list-items .item .inner-box .txt {
+    text-align: center;
+    margin: 10px 0 0 0;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .SecWhatRolesCommunity .content .list-items .item .inner-box .txt span {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  .SecWhatRolesCommunity .content .list-items .item .inner-box .txt span:before {
+    display: none;
+  }
+  .SecWhatRolesCommunity .content .list-items .item .inner-box .desc {
+    display: block;
+  }
+  .SecWhatToExpect .Content ul li {
+    min-height: 20rem;
+  }
+  .SecWhatToExpect .Content ul li .DivDes {
+    padding: 1rem;
+  }
+  .SecWhatToExpect .Content ul li .DivDes .des {
+    bottom: 0;
+  }
+  .SecWhatWilloffer .Content .OfferList {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .SecWhatWilloffer .content .items .item .des {
+    top: 74%;
+  }
+  .SecWhatWilloffer .content .items .item .des .samll-heading {
+    margin-bottom: 30px;
+  }
+}
+@media (max-width: 30rem) {
+  /* 480px */
+  body {
+    font-size: 1rem;
+  }
+}/*# sourceMappingURL=responsive.css.map */

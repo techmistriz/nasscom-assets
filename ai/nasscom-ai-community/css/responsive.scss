@@ -1,0 +1,463 @@
+@media (max-width: 1200px) {
+  /* 1024px */
+
+  body {
+    font-size: 1.125rem;
+  }
+}
+@media (max-width: 64rem) {
+  /* 1024px */
+
+  body {
+    font-size: 1.125rem;
+  }
+  .main-header {
+    .container {
+      .navbar {
+        .navigation {
+          .nav {
+            position: fixed;
+            width: 100%;
+            max-width: 20rem;
+            top: 4.5rem;
+            right: -22rem;
+            padding: 0.625rem 1rem;
+            background-color: var(--color-red);
+            transition: all 1s ease;
+
+            ul {
+              flex-wrap: wrap;
+              gap: 0;
+              li {
+                width: 100%;
+                border-bottom: 0.125rem solid var(--color-white);
+                a {
+                  padding: 1rem 0;
+                  color: var(--color-white);
+                  &:hover,
+                  &:active {
+                    background-color: var(--color-white);
+                    padding: 1rem;
+                  }
+                }
+                &:last-child {
+                  border-bottom: none;
+                }
+              }
+            }
+          }
+          .menu-bar {
+            position: relative;
+            display: block;
+            span {
+              transition: all 1s ease;
+            }
+          }
+        }
+      }
+    }
+    &.showNavigation {
+      .container {
+        .navbar {
+          .navigation {
+            .nav {
+              right: 1.25rem;
+              transition: all 1s ease;
+            }
+            .menu-bar {
+              span {
+                transition: all 1s ease;
+                &:nth-of-type(1) {
+                  transform: rotate(45deg);
+                  top: 0.625rem;
+                }
+                &:nth-of-type(2) {
+                  display: none;
+                }
+                &:nth-of-type(3) {
+                  transform: rotate(-45deg);
+                  bottom: 0.625rem;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 61.938rem) {
+  /* 991px */
+  .SecBannerHome {
+    .BannerContent {
+      justify-content: center;
+      padding: 8rem 0 2rem;
+      .container {
+        .RowDiv {
+          flex-wrap: wrap;
+          gap: 2rem;
+          .Des {
+            width: 100%;
+            text-align: center;
+            img {
+              margin: auto;
+            }
+            .commonBtn-Div {
+              justify-content: center;
+              padding: 1rem 0;
+            }
+          }
+          .ImgWrap {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+  .SecWhatItIs {
+    &::before {
+      display: none;
+    }
+    .Content {
+      .RowDiv {
+        .left {
+          width: 100%;
+          position: relative;
+          padding: 3rem;
+          &::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            max-width: 40%;
+            height: 100%;
+            background: url(../images/what-it-is-side.jpg) no-repeat;
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+          }
+          .ImgWrap {
+            border-radius: 0;
+          }
+        }
+        .right {
+          width: 100%;
+        }
+      }
+    }
+  }
+  .SecObjectives {
+    .Content {
+      ul {
+        li {
+          max-width: 49%;
+        }
+      }
+    }
+  }
+  .SecWhatThereYou {
+    .Content {
+      ul {
+        li {
+          max-width: 49%;
+        }
+      }
+    }
+  }
+  .SecWhatWilloffer {
+    .content {
+      .items {
+        .item {
+          width: 100% !important;
+          .des {
+            top: 83%;
+          }
+        }
+      }
+    }
+    .Content {
+      .OfferList {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+  .SecWhatToExpect {
+    .Content {
+      position: relative;
+      ul {
+        gap: 1rem;
+        border-radius: 0;
+        li {
+          width: 100%;
+          .DivDes {
+            align-items: flex-start;
+            .des {
+              bottom: 0;
+              .h3 {
+                min-height: max-content;
+              }
+              p {
+                opacity: 1;
+                height: auto;
+              }
+            }
+          }
+          &.deactive {
+            .des {
+              opacity: 1;
+            }
+          }
+        }
+      }
+      .bigImgWrap {
+        display: none;
+      }
+    }
+  }
+  .SecWhatRolesCommunity {
+    .content {
+      .RoundRolesContent {
+        .RoundCenter {
+          position: relative;
+        }
+        ul {
+          column-gap: 0;
+
+          li {
+            max-width: 100%;
+            min-height: max-content;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 48rem) {
+  /* 768px */
+  body {
+    font-size: 1.0625rem;
+  }
+  .SecHead {
+    margin-bottom: 2rem !important;
+  }
+  .footer-div {
+    .footer-row {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+
+      .col-50 {
+        max-width: 100%;
+
+        .social-info {
+          ul {
+            justify-content: center;
+            width: 100%;
+          }
+        }
+      }
+
+      .h1 {
+        text-align: center;
+      }
+
+      .h3 {
+        text-align: center;
+      }
+
+      .Contact-info {
+        text-align: center;
+        font-size: 1.25rem;
+      }
+
+      .footer-logo {
+        max-width: 25rem;
+        margin: 0 auto 2.5rem;
+      }
+    }
+  }
+
+  .SecWhatItIs {
+    .Content {
+      .RowDiv {
+        .left {
+          padding: 1rem;
+        }
+        .right {
+          width: 100%;
+        }
+      }
+    }
+  }
+  .SecObjectives {
+    .Content {
+      ul {
+        li {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+  .SecWhatThereYou {
+    .Content {
+      ul {
+        li {
+          max-width: 100%;
+          &::before {
+            bottom: 0;
+          }
+          .des {
+            .h3 {
+              color: var(--color-white);
+            }
+          }
+          .ImgWrap {
+            filter: invert(1) brightness(1000%);
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 37.438rem) {
+  /* 599px */
+  .h1 {
+    font-size: 2.2rem;
+  }
+  .section-inside-space {
+    padding: 3rem 0;
+  }
+  .SecBannerHome {
+    .BannerContent {
+      .container {
+        .RowDiv {
+          .Des {
+            .h1 {
+              font-size: 2.5rem;
+              margin-bottom: 0.625rem;
+            }
+            p {
+              font-size: 1.25rem;
+            }
+          }
+          .ImgWrap {
+            border-radius: 0 4rem 0 4rem;
+          }
+        }
+      }
+    }
+  }
+  .SecWhatRolesCommunity {
+    .content {
+      .RoundRolesContent {
+        .RoundCenter {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          .RoundDes {
+            max-width: 18rem;
+            max-height: 18rem;
+            .h2 {
+              font-size: 2rem;
+              line-height: 2rem;
+            }
+          }
+        }
+        ul {
+          column-gap: 0;
+
+          li {
+            max-width: 100%;
+            min-height: max-content;
+          }
+        }
+      }
+      .DivJoinUsBecome {
+        max-width: 100%;
+        margin: 2rem auto 0;
+        border-radius: 2rem;
+        padding: 1rem;
+        p {
+          font-size: 1.125rem;
+          line-height: 1.5rem;
+        }
+      }
+    }
+    .content {
+      .list-items {
+        .item {
+          background: var(--white-color);
+          .inner-box {
+            padding: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            .img-sec {
+              display: flex;
+              justify-content: center;
+            }
+            .txt {
+              text-align: center;
+              margin: 10px 0 0 0;
+              justify-content: center;
+              font-size: 16px;
+              line-height: 20px;
+              span {
+                font-size: 20px;
+                line-height: 24px;
+                &:before {
+                  display: none;
+                }
+              }
+            }
+            .desc {
+              display: block;
+            }
+          }
+        }
+      }
+    }
+  }
+  .SecWhatToExpect {
+    .Content {
+      ul {
+        li {
+          min-height: 20rem;
+          .DivDes {
+            padding: 1rem;
+            .des {
+              bottom: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+  .SecWhatWilloffer {
+    .Content {
+      .OfferList {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+    .content {
+      .items {
+        .item {
+          .des {
+            top: 74%;
+            .samll-heading {
+              margin-bottom: 30px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 30rem) {
+  /* 480px */
+  body {
+    font-size: 1rem;
+  }
+}
