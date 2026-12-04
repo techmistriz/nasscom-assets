@@ -1,0 +1,1769 @@
+ 
+
+@media screen and (max-width: 1200px) {
+    .h1 {
+        font-size: 3rem;
+        line-height: 3.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .main-header {
+        .container {
+            .navbar {
+                .navigation {
+                    .nav {
+                        ul {
+                            gap: 1rem;
+
+                            li {
+                                a {
+                                    font-size: 0.875rem;
+                                    line-height: 1.25rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .homeBanner {
+        .bannerItem {
+            .container {
+                .bannerContainer {
+                    .bannerH1 {
+                        font-size: 2.5rem;
+                        line-height: 3.5rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .innerBanner {
+        .container {
+            .innerBannerContent {
+                .h1 {
+                    font-size: 3.5rem;
+                }
+                p {
+                    font-size: 1.125rem;
+                }
+            }
+        }
+
+        &.ResponsibleInnerBanner {
+            .container {
+                .innerBannerContent {
+                    .h1 {
+                        font-size: 3.5rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .aboutsSec {
+        .rowDiv {
+            .col-50 {
+                max-width: 27.5rem;
+            }
+
+            p {
+                font-size: 1.25rem;
+                line-height: 2.25rem;
+            }
+        }
+    }
+
+    .SecvissionMission {
+        .rowDiv {
+            .col-50 {
+                .des {
+                    p {
+                        font-size: 1.25rem;
+                        line-height: 1.75rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecStakeholders {
+        .contentArea {
+            ul.stakUl {
+                li {
+                    padding: 2.25rem 1rem;
+                    height: 25rem;
+
+                    .stakDes {
+                        .Title-icon {
+                            gap: 1rem;
+                            margin: 1rem 0;
+
+                            img {
+                                width: 3rem;
+                                height: 4rem;
+                            }
+
+                            .h1 {
+                                font-size: 2rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecAIInitiativeHub {
+        .contentArea {
+            .rowDiv {
+                gap: 1rem;
+
+                .col-50 {
+                    .HubDes {
+                        .des {
+                            .HubHead {
+                                .h1 {
+                                    font-size: 2.5rem;
+                                }
+                            }
+                        }
+
+                        .mapImg {
+                            width: 18.75rem;
+                            height: 18.75rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecAIInitiativePage {
+        .contentArea {
+            .rowDiv {
+                gap: 1rem;
+
+                .col-50 {
+                    .HubDes {
+                        .des {
+                            .HubHead {
+                                .h1 {
+                                    font-size: 2.5rem;
+                                }
+                            }
+                        }
+
+                        .mapImg {
+                            width: 18.75rem;
+                            height: 18.75rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .PerspectiveListing {
+        .contentArea {
+            .rowDiv {
+                .col-3 {
+                    .CardDes {
+                        .Des {
+                            padding: 1rem 0.625rem;
+
+                            .h3 {
+                                font-size: 1.25rem;
+                                line-height: 1.875rem;
+                            }
+                        }
+
+                        &:hover {
+                            .Des {
+                                .h3 {
+                                    width: calc(100% - 3rem);
+                                    font-size: 1.125rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .OurTeamListing {
+        .contentArea {
+            ul {
+                gap: 1rem;
+
+                li {
+                    width: 31.5%;
+
+                    .teamDes {
+                        .h3 {
+                            font-size: 1.5rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecArticle {
+        .contentArea {
+            .CardIteam {
+                .rowDiv {
+                    flex-wrap: nowrap;
+                    .des {
+                        width: 55%;
+                        max-width: none;
+
+                        .h2 {
+                            font-size: 1.875rem;
+                            line-height: 2.5rem;
+                            margin-bottom: 1rem;
+                        }
+
+                        p {
+                            font-size: 1.25rem;
+                            line-height: 1.875rem;
+                        }
+
+                        .common-btn-div {
+                            padding-top: 1rem;
+                        }
+                    }
+
+                    .imgWrap {
+                        max-width: none;
+                        width: 35%;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecLeadershipPage {
+        .contentArea {
+            ul {
+                li {
+                    width: 48.5%;
+
+                    .des {
+                        .h2 {
+                            font-size: 1.25rem;
+                            line-height: 1.5rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .Blogslisting {
+        .contentArea {
+            ul {
+                li {
+                    width: 31.5%;
+
+                    .des {
+                        .h2 {
+                            font-size: 1.125rem;
+                            line-height: 1.5rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecBlogDetails {
+        .contentArea {
+            .rowDiv {
+                .mainContent {
+                    width: calc(100% - 18rem);
+                    flex-wrap: wrap;
+
+                    .TabContainer {
+                        max-width: 100%;
+
+                        p {
+                            font-size: 1.125rem;
+                            line-height: 1.75rem;
+                        }
+                    }
+
+                    .contactInfo {
+                        max-width: 100%;
+                        order: -1;
+                        margin-bottom: 2rem;
+                    }
+
+                    .BlogAuthorDiv {
+                        margin-top: 2rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecresponsibleResources {
+        .contentArea {
+            ul {
+                li {
+                    width: 48%;
+
+                    .des {
+                        .h2 {
+                            font-size: 1.4rem;
+                            line-height: 2rem;
+                            margin-bottom: 1rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecResponsibleFeatured {
+        .contentArea {
+            .ResponsibleFeatured {
+                .item {
+                    .sliderDes {
+                        .des {
+                            padding: 1rem;
+                            min-height: 8rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecResponsiblePublications {
+        .contentArea {
+            .ResponsiblePublications {
+                .item {
+                    .sliderDes {
+                        min-height: 28rem;
+
+                        .des {
+                            padding: 1rem 1rem 0;
+
+                            .h3 {
+                                font-size: 1.125rem;
+                                line-height: 1.375rem;
+                            }
+
+                            p {
+                                font-size: 1rem;
+                                line-height: 1.5rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecArchitectGuide {
+        .rowDiv {
+            .col-50 {
+                max-width: 35rem;
+
+                &:nth-of-type(2) {
+                    max-width: 21rem;
+                }
+            }
+        }
+    }
+
+    .SecGovernanceFramework {
+        .rowDiv {
+            .col-50 {
+                max-width: 21rem;
+
+                &:nth-of-type(2) {
+                    max-width: 35rem;
+
+                    p {
+                        font-size: 1.125rem;
+                        margin-bottom: 0.5rem;
+                        line-height: 1.75rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecFrameworkComprises {
+        .contentArea {
+            .tabingContent {
+                .tabingContainer {
+                    .tabContent {
+                        .TabCardDiv {
+                            ul {
+                                li {
+                                    max-width: 17rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecAssessmentForm {
+        .rowDiv {
+            .left {
+                .custom-form {
+                    .form-group {
+                        width: 48%;
+                    }
+                }
+            }
+
+            .right {
+                .h1 {
+                    font-size: 2.2rem;
+                    line-height: 2.5rem;
+                }
+            }
+        }
+    }
+
+    .SecAssessmentquestion {
+        .TestComtainerSec {
+            .completeContent {
+                .Messdes {
+                    .counterPointer {
+                        flex-wrap: wrap;
+
+                        li {
+                            .h2 {
+                                font-size: 1.5rem;
+                                line-height: 2rem;
+                            }
+
+                            .number {
+                                font-size: 1.875rem;
+                                line-height: 2rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1023px) {
+    .SecArticleDetals {
+        .contentArea {
+            
+            .h1 {
+                font-size: 2rem;
+            }
+
+            .h2 {
+                font-size: 2rem;
+            }
+        }
+
+        &.ArticleParticipants {
+            .articleLinsting {
+                li {
+                    width: 100%;
+                    font-size: 1.125rem;
+                }
+            }
+        }
+    }
+
+    .SecResponsiblePublications {
+        .contentArea {
+            .ResponsiblePublications {
+                .item {
+                    .sliderDes {
+                        min-height: 20rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecArchitectGuideFaq {
+        .accordionFaq {
+            .faqItem {
+                .faqContent {
+                    .rowDiv {
+                        flex-wrap: wrap;
+
+                        .left {
+                            max-width: 100%;
+                        }
+
+                        .right {
+                            max-width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .main-header {
+        .container {
+            .navbar {
+                padding: 2rem 0;
+                position: relative;
+                border-radius: 3.25rem;
+
+                .logo {
+                    position: absolute;
+                    left: 1.5rem;
+                }
+
+                .navigation {
+                    width: 100%;
+                    justify-content: flex-end;
+
+                    .nav {
+                        position: absolute;
+                        right: 0;
+                        width: 100%;
+                        height: 0;
+                        top: 0;
+                        padding: 0 1.25rem 1.25rem;
+                        background-color: var(--color-red);
+                        border-radius: 0 0 3.25rem 3.25rem;
+                        opacity: 0;
+                        visibility: hidden;
+
+                        ul {
+                            flex-wrap: wrap;
+                            gap: 0;
+                            border-top: 1px solid #ccc;
+
+                            li {
+                                width: 100%;
+                                border-bottom: 0.063rem solid #ccc;
+
+                                &::before {
+                                    display: none;
+                                }
+
+                                a {
+                                    padding: 1rem 0;
+                                }
+
+                                &:last-child {
+                                    border-bottom: none;
+                                }
+                            }
+                        }
+                    }
+
+                    .menu-bar {
+                        position: relative;
+                        display: block;
+                        right: 1.5rem;
+
+                        span {
+                            transition: all 1s ease;
+                        }
+                    }
+                }
+            }
+        }
+
+        &.showNavigation {
+            .container {
+                .navbar {
+                    border-radius: 3.25rem 3.25rem 0 0;
+                    transition: all 0.5s ease;
+
+                    .navigation {
+                        .nav {
+                            height: auto;
+                            top: 4rem;
+                            opacity: 1;
+                            visibility: visible;
+                            transition: all 1.5s ease;
+                        }
+
+                        .menu-bar {
+                            span {
+                                transition: all 1s ease;
+
+                                &:nth-of-type(1) {
+                                    transform: rotate(45deg);
+                                    top: 0.625rem;
+                                }
+
+                                &:nth-of-type(2) {
+                                    display: none;
+                                }
+
+                                &:nth-of-type(3) {
+                                    transform: rotate(-45deg);
+                                    bottom: 0.625rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .homeBanner {
+        .bannerItem {
+            .BannerImg {
+                img {
+                    &.mobile-banner {
+                        display: block;
+                    }
+
+                    &.desktop-banner {
+                        display: none;
+                    }
+                }
+            }
+
+            .container {
+                align-items: flex-start;
+                justify-content: center;
+
+                .bannerContainer {
+                    width: 100%;
+                    max-width: 31rem;
+                    padding-top: 10rem;
+                    text-align: center;
+
+                    .img {
+                        margin: 1.5rem auto;
+                    }
+                }
+            }
+        }
+    }
+
+    .innerBanner {
+        .container {
+            .innerBannerContent {
+                max-width: initial;
+                padding: 0 1.25rem;
+
+                .h1 {
+                    font-size: 2.5rem;
+                    font-weight: 500;
+                    line-height: 3.5rem;
+                }
+
+                p {
+                    font-size: 1.25rem;
+                    line-height: 2rem;
+                    font-weight: 400;
+                }
+            }
+        }
+
+        &.ResponsibleInnerBanner {
+            .container {
+                .innerBannerContent {
+                    max-width: initial;
+                    padding: 0 1.25rem;
+
+                    .h1 {
+                        font-size: 2.5rem;
+                        font-weight: 500;
+                        line-height: 3.5rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .section-inside-space {
+        padding: 3rem 0;
+    }
+
+    .aboutsSec {
+        .rowDiv {
+            .col-50 {
+                width: 100%;
+                max-width: 48%;
+            }
+
+            p {
+                font-size: 1.375rem;
+                line-height: 2rem;
+            }
+        }
+    }
+
+    .SecvissionMission {
+        .rowDiv {
+            flex-wrap: wrap;
+            gap: 1rem;
+
+            .col-50 {
+                width: 100%;
+                align-items: center;
+                justify-content: space-between;
+
+                .imgWrap {
+                    width: 100%;
+                    max-width: 50%;
+                }
+
+                .des {
+                    margin-right: 0;
+                    width: 100%;
+                    max-width: initial;
+
+                    p {
+                        font-size: 1.375rem;
+                    }
+                }
+
+                &:nth-of-type(2) {
+                    align-items: center;
+
+                    .des {
+                        margin-left: 0;
+
+                        .h1 {
+                            text-align: left;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecStakeholders {
+        .secHead {
+            .headText {
+                width: calc(100%);
+
+                p {
+                    font-size: 1rem;
+                }
+            }
+        }
+
+        .contentArea {
+            ul.stakUl {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 1rem;
+
+                li {
+                    width: 49%;
+                    background-color: #990000;
+                    height: auto;
+                    min-height: 20rem;
+
+                    .stakDes {
+                        .h4 {
+                            color: var(--color-white);
+                        }
+
+                        .des {
+                            opacity: 1;
+                            visibility: visible;
+                            right: 0;
+
+                            ul {
+                                li {
+                                    min-height: auto;
+                                }
+                            }
+                        }
+
+                        .Title-icon {
+                            img {
+                                filter: brightness(0) invert(1);
+                            }
+                        }
+                    }
+
+                    &.active {
+                        width: 49%;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecAIInitiativeHub {
+        .contentArea {
+            .rowDiv {
+                flex-wrap: wrap;
+
+                .col-50 {
+                    width: 100%;
+
+                    .HubDes {
+                        background-color: var(--color-black);
+
+                        &::after {
+                            display: none;
+                        }
+
+                        .mapImg {
+                            width: 23.75rem;
+                            height: 23.75rem;
+                        }
+
+                        .des {
+                            .HubHead {
+                                .roundedBTN {
+                                    opacity: 1;
+                                    visibility: visible;
+                                }
+                            }
+
+                            .movingArrow {
+                                top: auto;
+                                bottom: 1.25rem;
+                            }
+
+                            .hideText {
+                                max-width: 30rem;
+                                left: 0;
+
+                                p {
+                                    font-size: 1.25rem;
+                                    line-height: 2rem;
+                                }
+                            }
+                        }
+                    }
+
+                    &:nth-of-type(2) {
+                        .HubDes {
+                            background-color: var(--color-dark-red);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecAIInitiativePage {
+        .contentArea {
+            .rowDiv {
+                flex-wrap: wrap;
+
+                .col-50 {
+                    width: 100%;
+
+                    .HubDes {
+                        background-color: var(--color-black);
+
+                        &::after {
+                            display: none;
+                        }
+
+                        .mapImg {
+                            width: 23.75rem;
+                            height: 23.75rem;
+                        }
+
+                        .des {
+                            .HubHead {
+                                .roundedBTN {
+                                    opacity: 1;
+                                    visibility: visible;
+                                }
+                            }
+
+                            .movingArrow {
+                                top: auto;
+                                bottom: 1.25rem;
+                            }
+
+                            .hideText {
+                                max-width: 30rem;
+                                left: 0;
+
+                                p {
+                                    font-size: 1.25rem;
+                                    line-height: 2rem;
+                                }
+                            }
+                        }
+                    }
+
+                    &:nth-of-type(2) {
+                        .HubDes {
+                            background-color: var(--color-dark-red);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecResources {
+        .contentArea {
+            .SecResourcesSlider {
+                .item {
+                    margin: 0.09rem;
+
+                    .blogdes {
+                        .h3 {
+                            width: calc(100% - 3.25rem);
+                            font-weight: 600;
+                            min-height: 3rem;
+                        }
+
+                        .pdf-link {
+                            right: 0.625rem;
+                            width: 3rem;
+                            height: rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .PerspectiveListing {
+        .contentArea {
+            .rowDiv {
+                .col-3 {
+                    width: 48%;
+
+                    .CardDes {
+                        .Des {
+                            .h3 {
+                                width: calc(100% - 3rem);
+                                font-size: 1.25rem !important;
+                                line-height: 1.875rem !important;
+                            }
+
+                            .pdf-link {
+                                right: 0.625rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .OurTeamListing {
+        .contentArea {
+            ul {
+                gap: 1rem;
+
+                li {
+                    width: 48%;
+
+                    .teamImg {
+                        img {
+                            max-height: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecArticle {
+        .contentArea {
+            .CardIteam {
+                .rowDiv {
+                    flex-wrap: wrap;
+                .imgWrap {
+                    width: 100%;
+                }
+                }
+            }
+            .CardIteam {
+                padding-bottom: 2rem;
+                margin-bottom: 2rem;
+                border-bottom: 0.063rem solid #ccc;
+
+                .rowDiv {
+                    .des {
+                        width: 100%;
+                        max-width: 100%;
+                    }
+
+                    .imgWrap {
+                        // max-width: 100%;
+                        order: -1;
+                        margin: 0 auto;
+                    }
+                }
+            }
+        }
+    }
+
+    .Blogslisting {
+        .contentArea {
+            ul {
+                li {
+                    width: 48%;
+
+                    .movingArrow {
+                        opacity: 1;
+                        visibility: visible;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecresponsibleResources {
+        .contentArea {
+            ul {
+                li {
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    .SecResponsibleFeatured {
+        .contentArea {
+            .ResponsibleFeatured {
+                .item {
+                    .sliderDes {
+                        .des {
+                            min-height: 6.25rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecResponsibleStakeholders {
+        .contentArea {
+            .ResponsibleStakeholders {
+                .item {
+                    .sliderDes {
+                        min-height: 22rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecArchitectGuide {
+        .rowDiv {
+            .col-50 {
+                max-width: 50%;
+
+                &:nth-of-type(2) {
+                    max-width: 48%;
+                }
+            }
+        }
+    }
+
+    .SecFrameworkComprises {
+        .contentArea {
+            .tabingContent {
+                .tabingContainer {
+                    .tabContent {
+                        .TabCardDiv {
+                            ul {
+                                li {
+                                    max-width: 100%;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecOurCollaborators,
+    .SecFeaturedLogo {
+        &.SecOurCollaborators {
+            .rowDiv {
+                justify-content: center;
+
+                .imgWrap {
+                    max-width: 12rem;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 767px) {
+ 
+    .aboutsSec {
+        .rowDiv {
+            gap: 1rem;
+
+            .col-50 {
+                width: 100%;
+                max-width: 100%;
+
+                .img {
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+
+    .SecStakeholders {
+        &::after {
+            display: none;
+        }
+
+        .contentArea {
+            ul.stakUl {
+                li {
+                    width: 100%;
+
+                    &.active {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    .footer-div {
+        .footer-row {
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+
+            .col-50 {
+                max-width: 100%;
+
+                .social-info {
+                    ul {
+                        justify-content: center;
+                        width: 100%;
+                    }
+                }
+            }
+
+            .h1 {
+                text-align: center;
+            }
+
+            .h3 {
+                text-align: center;
+            }
+
+            .Contact-info {
+                text-align: center;
+            }
+
+            .footer-logo {
+                max-width: 25rem;
+                margin: 0 auto 2.5rem;
+            }
+        }
+    }
+
+    .InitiativesListing {
+        .contentArea {
+            .rowDiv {
+                .col-3 {
+                    width: 48%;
+                }
+            }
+        }
+    }
+
+    .PerspectiveListing {
+        .contentArea {
+            .rowDiv {
+                .col-3 {
+                    width: 100%;
+
+                    .CardDes {
+                        .imgWrap {
+                            img {
+                                height: auto;
+                                max-height: 100%;
+                            }
+                        }
+
+                        .Des {
+                            .pdf-link {
+                                top: 0;
+                                bottom: 0;
+                                margin: auto;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecLeadershipPage {
+        .contentArea {
+            ul {
+                li {
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    .Blogslisting {
+        .contentArea {
+            ul {
+                li {
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    .SecBlogDetails {
+        .contentArea {
+            .rowDiv {
+                flex-wrap: wrap;
+
+                .listingTab {
+                    max-width: 100%;
+                    position: static;
+                    margin-bottom: 0;
+                }
+
+                .mainContent {
+                    width: 100%;
+                    flex-wrap: wrap;
+
+                    .TabContainer {
+                        max-width: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecResponsibleStakeholders {
+        .secHead {
+            padding-bottom: 1rem;
+
+            .textArea {
+                width: 100%;
+            }
+        }
+
+        .contentArea {
+            .ResponsibleStakeholders {
+                .item {
+                    .sliderDes {
+                        min-height: 17rem;
+                    }
+                }
+
+                .owl-nav {
+                    top: -5rem;
+                }
+            }
+        }
+    }
+
+    .SecResponsiblePublications {
+        .contentArea {
+            .ResponsiblePublications {
+                .item {
+                    .sliderDes {
+                        min-height: 16rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecArchitectGuide {
+        .rowDiv {
+            .col-50 {
+                max-width: 100%;
+
+                &:nth-of-type(2) {
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+
+    .SecGovernanceFramework {
+        .rowDiv {
+            flex-wrap: wrap;
+
+            .col-50 {
+                max-width: 100%;
+
+                &:nth-of-type(2) {
+                    max-width: 100%;
+
+                    p {
+                        font-size: 1.25rem;
+                        line-height: 1.875rem;
+                        margin-bottom: 1rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .SecFrameworkComprises {
+        .contentArea {
+            .tabingContent {
+                .ApplyTabList {
+                    ul {
+                        overflow: auto;
+
+                        li {
+                            max-width: initial;
+                            min-width: 23rem;
+                            margin-bottom: 2.188rem;
+
+                            &.active {
+                                margin-bottom: 2.188rem;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecAssessmentForm {
+        .rowDiv {
+            .left {
+                width: 100%;
+            }
+
+            .right {
+                width: 100%;
+            }
+        }
+    }
+
+    .SecAssessmentquestion {
+        .progressBarDiv {
+            #StepProgressTabs {
+                overflow: auto;
+                padding: 1.2rem;
+
+                li {
+                    min-width: 15rem;
+                }
+            }
+        }
+
+        .TestComtainerSec {
+            padding: 2rem;
+
+            .completeContent {
+                .secHead {
+                    gap: 0;
+                }
+
+                .Messdes {
+                    .counterPointer {
+                        li {
+                            max-width: 100%;
+                        }
+                    }
+
+                    .rowDiv {
+                        flex-wrap: wrap;
+
+                        .left {
+                            width: 100%;
+                        }
+
+                        .rightDes {
+                            width: 100%;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecOurContributors {
+        .secHead {
+            flex-wrap: wrap;
+            gap: 2rem;
+
+            .textArea {
+                width: 100%;
+            }
+        }
+
+        .contentArea {
+            .OurContributorsSlide {
+                .owl-nav {
+                    position: static;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 599px) {
+ 
+
+    .secHead {
+        flex-wrap: wrap;
+        gap: 2rem;
+
+        .textArea {
+            width: calc(100%);
+        }
+    }
+
+    .SecInitiatives {
+        .secHead {
+            flex-wrap: wrap;
+            gap: 2rem;
+
+            .textArea {
+                width: calc(100%);
+            }
+        }
+
+        .contentArea {
+            .InitiativesSlider {
+                .item {
+                    .h3 {
+                        font-size: 1.25rem;
+                    }
+
+                    .sliderDes {
+                        .BlogImg {
+                            img {
+                                height: 31rem;
+                            }
+                        }
+                    }
+                }
+
+                .owl-nav {
+                    top: -7rem;
+                }
+            }
+        }
+    }
+
+    .SecResources {
+        .secHead {
+            flex-wrap: wrap;
+            gap: 1.25rem;
+
+            .textArea {
+                width: calc(100%);
+            }
+        }
+
+        .contentArea {
+            .SecResourcesSlider {
+                .item {
+                    margin: 0.099rem;
+
+                    .blogdes {
+                        padding: 1.25rem 0.625rem;
+
+                        .h3 {
+                            font-size: 1.25rem;
+                            line-height: 2rem;
+                            min-height: 4.5rem;
+                        }
+                    }
+                }
+
+                .owl-nav {
+                    top: -7rem;
+                }
+            }
+        }
+    }
+
+    .SecBlogs {
+        .secHead {
+            flex-wrap: wrap;
+            gap: 1.25rem;
+
+            .textArea {
+                width: calc(100%);
+            }
+        }
+
+        .contentArea {
+            .SecBlogsSlider {
+                .item {
+                    .blogdes {
+                        .h3 {
+                            font-size: 1.25rem;
+                            line-height: 1.5rem;
+                        }
+                    }
+                }
+
+                .owl-nav {
+                    top: -7rem;
+                }
+            }
+        }
+    }
+
+    .InitiativesListing {
+        .contentArea {
+            .rowDiv {
+                .col-3 {
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    .OurTeamListing {
+        .contentArea {
+            ul {
+                gap: 1rem;
+
+                li {
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    .SecArticleDetals {
+        .contentArea {
+            .articleInfo {
+                ul {
+                    flex-wrap: wrap;
+
+                    li {
+                        width: 100%;
+                        max-width: 100%;
+                        justify-content: center;
+
+                        img {
+                            width: 2.188rem;
+                            height: 2.188rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .SecOurCollaborators,
+    .SecFeaturedLogo {
+        .rowDiv {
+            justify-content: center;
+
+            .imgWrap {
+                max-width: 100% !important;
+                width: 47%;
+            }
+        }
+    }
+
+    .SecFeaturedLogo {
+        .rowDiv {
+            .imgWrap {
+                width: 90% !important;
+            }
+        }
+    }
+
+    .SecresponsibleResources {
+        .secHead {
+            .textArea {
+                width: calc(100% - 12rem);
+            }
+        }
+
+        .contentArea {
+            ul {
+                li {
+                    gap: 1rem;
+
+                    .imgWrap {
+                        width: 5rem;
+                        height: 5rem;
+                    }
+
+                    .des {
+                        width: calc(100% - 6rem);
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 479px) {
+ 
+
+    .SecBlogDetails {
+        .contentArea {
+            .rowDiv {
+                .mainContent {
+                    .BlogAuthorDiv {
+                        .AuthorDetails {
+                            ul {
+                                flex-wrap: wrap;
+
+                                li {
+                                    width: 100%;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 991px) {
+    .main_header {
+        .container {
+            .navbar {
+                .navigation {
+                    .nav {
+                        position: fixed;
+                        width: 100%;
+                        max-width: 20rem;
+                        top: 4.5rem;
+                        right: -22rem;
+                        padding: 0.625rem 1rem;
+                        background-color: var(--color-red);
+                        transition: all 1s ease;
+                        z-index: 11;
+
+                        ul {
+                            flex-wrap: wrap;
+                            gap: 0;
+
+                            li {
+                                width: 100%;
+                                border-bottom: 0.125rem solid var(--color-white);
+
+                                a {
+                                    padding: 1rem 0;
+                                    color: var(--color-white);
+                                    transition: all 1s ease;
+
+                                    &::before {
+                                        display: none;
+                                    }
+
+                                    &:hover,
+                                    &:active {
+                                        background-color: var(--color-red);
+                                        color: var(--color-white);
+                                        opacity: 1;
+                                        padding: 1rem;
+                                        transition: all 1s ease;
+                                    }
+                                }
+
+                                &:last-child {
+                                    border-bottom: none;
+                                }
+                            }
+                        }
+                    }
+
+                    .menu_bar {
+                        position: relative;
+                        display: block;
+
+                        span {
+                            transition: all 1s ease;
+                        }
+                    }
+                }
+            }
+        }
+
+        &.showNavigation {
+            .container {
+                .navbar {
+                    .navigation {
+                        .nav {
+                            right: 1rem;
+                            transition: all 1s ease;
+                        }
+
+                        .menu_bar {
+                            span {
+                                transition: all 1s ease;
+
+                                &:nth-of-type(1) {
+                                    transform: rotate(45deg);
+                                    top: 0.625rem;
+                                }
+
+                                &:nth-of-type(2) {
+                                    display: none;
+                                }
+
+                                &:nth-of-type(3) {
+                                    transform: rotate(-45deg);
+                                    bottom: 0.625rem;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 599px) {
+    .spotlight_sec {
+        .spotlight_slider {
+            padding: 1rem;
+
+            .owl-stage-outer {
+                overflow: hidden;
+            }
+
+        }
+    }
+}
+
+@media (max-width: 479px) {
+    .SecBannerHome {
+        .BannerContent {
+            .container {
+                .banner_des {
+                    .heading_h1 {
+                        font-size: 2rem;
+                        line-height: 3rem;
+                    }
+                }
+            }
+        }
+    }
+
+}
