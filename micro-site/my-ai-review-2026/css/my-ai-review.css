@@ -638,3 +638,37 @@
         margin-left: 2.083vw;
     }
 }
+
+/* Readability floors: the vw sizes above shrink with the screen, so keep
+   small text legible on 1200-1600px laptops and landscape tablets. */
+@media (min-width: 1200px) {
+    .header_home .top-head .mainmenu ul li a { font-size: max(12px, 0.729vw); }
+    .header_home .bottom-head .leftmenu ul li a,
+    .header_home .bottom-head .rightmenu ul li a { font-size: max(14px, 0.990vw); }
+    .review_fields input { font-size: max(14px, 0.833vw); }
+    .review_check { font-size: max(12.5px, 0.729vw); line-height: 1.5; }
+    .review_form .quiz_button a,
+    .upskill_video_content a { font-size: max(14px, 0.938vw); }
+    .landingpage .key-insights.chapter_parha .desc p,
+    .landingpage .key-insights.chapter_parha .desc li { font-size: max(15px, 1.042vw); line-height: 1.6; }
+    .contact_us .col-md-9 ul li,
+    .contact_us .col-md-9 ul span,
+    .contact_us .col-md-9 ul a { font-size: max(14px, 1.042vw); }
+    .footer_links a { font-size: max(13px, 0.938vw); }
+}
+
+/* Tablets and phones in landscape (768-1199px) */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .header_home .top-head .mainmenu ul li a { font-size: 11px; }
+    .review_check { font-size: 13px; line-height: 19px; }
+}
+
+/* Phones in portrait */
+@media (max-width: 767px) {
+    .header_home .bottom-head .rightmenu a {
+        font-size: max(12px, 3vw) !important;
+        line-height: 1.5 !important;
+        text-transform: none;
+    }
+    .review_check { font-size: 13px; line-height: 19px; }
+}
