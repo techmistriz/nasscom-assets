@@ -16,14 +16,15 @@
     return t ? t.split(/\s+/).length : 0;
   }
   function showError(el, msg) {
-    var box = el.parentNode.querySelector('.review_error');
+    var box = el.parentNode.querySelector('.field_error');
     if (!box) {
       box = document.createElement('p');
-      box.className = 'review_error';
+      box.className = 'field_error';
       box.setAttribute('role', 'alert');
       el.parentNode.appendChild(box);
     }
     box.textContent = msg || '';
+    el.classList.toggle('is_invalid', !!msg);
     el.setAttribute('aria-invalid', msg ? 'true' : 'false');
   }
 
@@ -45,10 +46,9 @@
         var el = form.querySelector('[name="' + n + '"]');
         var v = el.value.trim();
         var msg = '';
-        if (!v) msg = 'Required';
-        else if (n === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) msg = 'Enter a valid email';
-        el.classList.toggle('is_invalid', !!msg);
-        el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+        if (!v) msg = 'This field is required';
+        else if (n === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) msg = 'Please enter a valid email';
+        showError(el, msg);
         if (msg) ok = false;
         next[n] = v;
       });
@@ -63,7 +63,7 @@
       save(next);
     });
     form.addEventListener('input', function (e) {
-      if (e.target.classList.contains('is_invalid') && e.target.value.trim()) e.target.classList.remove('is_invalid');
+      if (e.target.classList.contains('is_invalid') && e.target.value.trim()) showError(e.target, '');
     });
   }
 

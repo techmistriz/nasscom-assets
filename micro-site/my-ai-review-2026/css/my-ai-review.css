@@ -1,5 +1,44 @@
 /* My AI Review 2026: landing page additions (review form, lists, terms). */
 
+/* ---------- Validation state (all fields) ----------
+   Add .is_invalid to an input or textarea to show the error border.
+   Put the message in a .field_error element right after the field
+   (inside the same wrapper). Remove the class and empty the message
+   once the value is valid. */
+.is_invalid,
+.review_fields input.is_invalid,
+.review_steps .review_step_answer textarea.is_invalid {
+    border-color: #e6847b !important;
+    box-shadow: none;
+}
+
+.review_fields input.is_invalid:focus,
+.review_steps .review_step_answer textarea.is_invalid:focus {
+    box-shadow: 0 0 0 1px #e6847b;
+}
+
+.field_error,
+.review_steps .field_error,
+.review_form .review_fields .field_error {
+    display: block;
+    color: #e6847b !important;
+    font-family: var(--regular-font);
+    font-size: 15px;
+    line-height: 22px;
+    margin: 8px 0 0;
+    text-align: left !important;
+}
+
+.review_fields .field_error {
+    font-size: 13px;
+    line-height: 18px;
+    margin-top: 6px;
+}
+
+.field_error:empty {
+    display: none;
+}
+
 /* Hero form */
 .review_form {
     width: 100%;

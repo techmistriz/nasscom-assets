@@ -57,7 +57,13 @@
     color: #000;
 }
 
+.review_steps .review_step_answer {
+    padding-bottom: 30px;
+}
+
 .review_steps .review_step_answer textarea {
+    display: block;
+    margin: 0;
     width: 100%;
     min-height: 220px;
     resize: vertical;
@@ -79,22 +85,6 @@
     outline: none;
     border-color: #c33531;
     box-shadow: 0 0 0 1px #c33531;
-}
-
-.review_steps .review_step_answer textarea[aria-invalid="true"] {
-    border-color: #c33531;
-}
-
-.review_steps .review_error {
-    color: #c33531;
-    font-family: var(--medium-font);
-    font-size: 14px;
-    line-height: 20px;
-    margin: 8px 0 0;
-}
-
-.review_steps .review_error:empty {
-    display: none;
 }
 
 .review_steps .review_nav {
@@ -145,12 +135,6 @@
 .review_steps .review_prev:focus-visible {
     outline: 2px solid #c33531;
     outline-offset: 3px;
-}
-
-/* index details form: invalid fields */
-.review_fields input.is_invalid {
-    border-color: #ff8a80;
-    box-shadow: 0 0 0 1px #ff8a80;
 }
 
 /* The step box sits where index has its video box */
