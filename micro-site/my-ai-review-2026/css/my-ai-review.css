@@ -623,13 +623,13 @@
     }
 
     .nsm_footer-homepage .nsm_footer-social a img {
-        width: 3.125vw;
-        height: 3.021vw;
+        width: auto;
+        height: 3.542vw;
         object-fit: contain;
     }
 
     .nsm_footer-homepage .nsm_footer-social a {
-        margin: 0 0 0 1.510vw;
+        margin: 0 0 0 1.146vw;
     }
 
     .footer_links a {
