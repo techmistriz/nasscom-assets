@@ -23,17 +23,6 @@
         width: 80%;
     }
 
-    /* "India's innovation story awaits" box: wider text block, smaller type. */
-    .chapter_banner_login .video_content {
-        width: 80%;
-    }
-
-    .chapter_banner_login .video_content h4 {
-        font-size: 36px;
-        line-height: 48px;
-        margin-bottom: 30px;
-    }
-
     /* Result card: lay it out in the normal flow so the image grows with it. */
     .result_chapter_banner {
         height: auto !important;
