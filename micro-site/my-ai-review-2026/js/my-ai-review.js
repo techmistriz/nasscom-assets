@@ -138,7 +138,7 @@
     var wrap = card.parentNode;
     var fit = function () {
       var w = wrap.getBoundingClientRect().width;
-      if (w) wrap.style.setProperty('--card-scale', (w / 739).toFixed(4));
+      if (w) wrap.style.setProperty('--card-scale', (w / 741.63).toFixed(4));
     };
     fit();
     window.addEventListener('resize', fit);
