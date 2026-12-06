@@ -492,7 +492,6 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.5.9/slick.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
   <script async src="//www.instagram.com/embed.js"></script>
-  <script src="js/my-script.js"></script>
   <script src="js/my-ai-review.js"></script>
 
   <script>
@@ -613,28 +612,6 @@
           nav: true,
         },
       },
-    });
-  </script>
-  <script>
-    const track = document.querySelector(".carousel-track");
-    const items = Array.from(track.children);
-    const nextButton = document.querySelector(".next");
-    const prevButton = document.querySelector(".prev");
-    let currentIndex = 0;
-
-    function updateCarousel() {
-      const offset = -currentIndex * 100;
-      track.style.transform = `translateX(${offset}%)`;
-    }
-
-    nextButton.addEventListener("click", () => {
-      currentIndex = (currentIndex + 1) % items.length;
-      updateCarousel();
-    });
-
-    prevButton.addEventListener("click", () => {
-      currentIndex = (currentIndex - 1 + items.length) % items.length;
-      updateCarousel();
     });
   </script>
   <script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
@@ -881,14 +858,6 @@
       }
     });
 
-    // Add event listeners for custom arrows
-    document.querySelector('.custom-prev').addEventListener('click', function () {
-      swiper.slidePrev();
-    });
-
-    document.querySelector('.custom-next').addEventListener('click', function () {
-      swiper.slideNext();
-    });
 
   </script>
 
