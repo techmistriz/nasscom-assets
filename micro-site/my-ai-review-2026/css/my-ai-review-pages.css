@@ -142,8 +142,9 @@
     .chapter_banner_share {
         margin-bottom: 50px !important;
         background:
-            radial-gradient(ellipse 45% 30% at 46% 20%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
-            linear-gradient(#691f1e 0, #691f1e calc(100% - 260px), #ffffff calc(100% - 260px)) !important;
+            linear-gradient(transparent 0, transparent calc(100% - 260px), #ffffff calc(100% - 260px)),
+            url("../images/my-ai-review-hero-bg.jpg") center top / 100% calc(100% - 260px) no-repeat,
+            #721818 !important;
     }
 
     .chapter_banner_share .chapter_banner_colum {
@@ -168,8 +169,9 @@
     .chapter_banner_share {
         margin-bottom: 60px !important;
         background:
-            radial-gradient(ellipse 45% 30% at 46% 20%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
-            linear-gradient(#691f1e 0, #691f1e calc(100% - 280px), #ffffff calc(100% - 280px)) !important;
+            linear-gradient(transparent 0, transparent calc(100% - 280px), #ffffff calc(100% - 280px)),
+            url("../images/my-ai-review-hero-bg.jpg") center top / 100% calc(100% - 280px) no-repeat,
+            #721818 !important;
     }
 }
 
@@ -177,8 +179,9 @@
     .chapter_banner_share {
         margin-bottom: 0 !important;
         background:
-            radial-gradient(ellipse 34% 30% at 46% 22%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
-            linear-gradient(#691f1e 0, #691f1e calc(100% - 16.875vw), #ffffff calc(100% - 16.875vw)) !important;
+            linear-gradient(transparent 0, transparent calc(100% - 16.875vw), #ffffff calc(100% - 16.875vw)),
+            url("../images/my-ai-review-hero-bg.jpg") center top / 100% calc(100% - 16.875vw) no-repeat,
+            #721818 !important;
     }
 
     .review_steps {
@@ -252,8 +255,9 @@
     margin-bottom: 0 !important;
     padding-bottom: 0;
     background:
-        radial-gradient(ellipse 45% 30% at 46% 15%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
-        linear-gradient(#691f1e 0, #691f1e calc(100% - 300px), #ffffff calc(100% - 300px)) !important;
+        linear-gradient(transparent 0, transparent calc(100% - 300px), #ffffff calc(100% - 300px)),
+        url("../images/my-ai-review-hero-bg.jpg") center top / 100% calc(100% - 300px) no-repeat,
+        #721818 !important;
 }
 
 .result_page .chapter_banner_result .chapter_banner_colum {
@@ -540,8 +544,9 @@
 @media (min-width: 768px) {
     .result_page .chapter_banner_result {
         background:
-            radial-gradient(ellipse 45% 30% at 46% 15%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
-            linear-gradient(#691f1e 0, #691f1e calc(100% - 340px), #ffffff calc(100% - 340px)) !important;
+            linear-gradient(transparent 0, transparent calc(100% - 340px), #ffffff calc(100% - 340px)),
+            url("../images/my-ai-review-hero-bg.jpg") center top / 100% calc(100% - 340px) no-repeat,
+            #721818 !important;
     }
 
     .result_page .chapter_banner_result .chapter_banner_colum {
@@ -566,8 +571,9 @@
 @media (min-width: 1200px) {
     .result_page .chapter_banner_result {
         background:
-            radial-gradient(ellipse 34% 30% at 46% 15%, rgba(146, 42, 36, 0.95) 0%, rgba(146, 42, 36, 0) 100%),
-            linear-gradient(#691f1e 0, #691f1e calc(100% - 17.604vw), #ffffff calc(100% - 17.604vw)) !important;
+            linear-gradient(transparent 0, transparent calc(100% - 17.604vw), #ffffff calc(100% - 17.604vw)),
+            url("../images/my-ai-review-hero-bg.jpg") center top / 100% calc(100% - 17.604vw) no-repeat,
+            #721818 !important;
     }
 
     .result_page .chapter_banner_result .chapter_banner_colum {
