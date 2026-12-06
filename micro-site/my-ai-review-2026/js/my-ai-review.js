@@ -191,3 +191,32 @@
     initCard();
   });
 })();
+
+/* Mobile menu: put the close (X) icon exactly where the hamburger icon is,
+   so the icon swaps in place when the menu opens. */
+(function () {
+  function placeClose() {
+    var toggle = document.querySelector('.top-head .hamburger_icon .toggle_icon');
+    var wrap = document.querySelector('.hamburger_close_icon');
+    var close = wrap && wrap.querySelector('.close_icon');
+    if (!toggle || !close) return;
+    var t = toggle.getBoundingClientRect();
+    if (!t.width) return;
+    /* The menu panel is fixed to the viewport, so viewport coordinates work
+       even while it is still sliding open. */
+    wrap.style.top = t.top + 'px';
+    wrap.style.right = (document.documentElement.clientWidth - t.right) + 'px';
+    wrap.style.left = 'auto';
+    wrap.style.transform = 'none';
+    wrap.style.lineHeight = '0';
+    close.style.width = t.width + 'px';
+    close.style.height = t.height + 'px';
+    close.style.margin = '0';
+  }
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('.top-head .hamburger_icon')) {
+      setTimeout(placeClose, 0);
+    }
+  });
+  window.addEventListener('resize', placeClose);
+})();
