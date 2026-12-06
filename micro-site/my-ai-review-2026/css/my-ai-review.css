@@ -344,11 +344,13 @@
 
 /* Figma colours, all widths */
 .header_home .row .top-head {
-    background: linear-gradient(90deg, #b84339 0%, #a2322a 50%, #841c11 100%);
+    background: linear-gradient(84.77deg, #c93733 26.89%, #900804 89.05%);
 }
 
 .header_home .row .bottom-head {
-    background: #f1e9e6;
+    background: rgba(255, 255, 255, 0.9);
+    border-bottom: 1px solid #dfdfdf;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
 .nsm_footer-homepage {
@@ -385,7 +387,7 @@
     .header_home .row .top-head {
         height: 5.104vw;
         padding: 0 1.979vw;
-        background: linear-gradient(90deg, #b84339 0%, #a2322a 50%, #841c11 100%);
+        background: linear-gradient(84.77deg, #c93733 26.89%, #900804 89.05%);
         border-radius: 0.625vw 0.625vw 0 0;
     }
 
@@ -407,7 +409,7 @@
     .header_home .row .bottom-head {
         height: 3.125vw;
         padding: 0 1.979vw;
-        background: #f1e9e6;
+        background: rgba(255, 255, 255, 0.9);
         border-radius: 0 0 0.625vw 0.625vw;
         display: flex;
         align-items: center;
