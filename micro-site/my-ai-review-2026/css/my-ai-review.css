@@ -885,3 +885,157 @@
         margin-top: calc((1.25vw - 1.5em) / 2);
     }
 }
+
+/* ------------------------------------------------------------------
+   Phones: spacing from the Figma mobile frame (Homepage_Mobile, 360px):
+   20px side gutters on every section and 40px between sections, top to
+   bottom. Footer: a 1px white line, 35px, the social icons (56px row),
+   35px, a second full-width line, then the links 24px apart.
+   ------------------------------------------------------------------ */
+@media (max-width: 767px) {
+    /* Gutters */
+    .header_home .top-head,
+    .header_home .bottom-head,
+    .header_home .row .bottom-head {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    .header_home .bottom-head .row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .header_home .bottom-head .row > [class*="col"] {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .header_home .top-head .hamburger_icon:not(.hamburger_close_icon) {
+        right: 20px !important;
+    }
+
+    .chapter_banner_nasscom > .container,
+    .key-insights > .container,
+    .contact_us > .container,
+    .nsm_footer-homepage > .container {
+        max-width: none;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    .chapter_banner_nasscom .row,
+    .key-insights .row,
+    .contact_us .row,
+    .nsm_footer-homepage .row {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .chapter_banner_nasscom .row > [class*="col"],
+    .key-insights .row > [class*="col"],
+    .contact_us .row > [class*="col"],
+    .nsm_footer-homepage .row > [class*="col"],
+    .nsm_footer-homepage .container .container {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    /* Hero form: 20px inside the video box */
+    .review_form {
+        width: calc(100% - 40px);
+    }
+
+    /* Join the Conversation text */
+    .upskill_video_content {
+        width: calc(100% - 40px) !important;
+    }
+
+    /* 40px between sections */
+    .chapter_banner_login {
+        margin-bottom: 40px !important;
+    }
+
+    .landingpage .key-insights.chapter_parha:not(.terms_section) {
+        padding: 0 0 40px !important;
+    }
+
+    .quiz_page_video {
+        margin-top: 0 !important;
+    }
+
+    .landingpage .key-insights.terms_section {
+        padding: 40px 0 !important;
+    }
+
+    .contact_us {
+        padding: 40px 0 !important;
+    }
+
+    .contact_us .col-md-3 h2 {
+        margin: 0 0 15px !important;
+    }
+
+    .contact_us .col-md-9 ul {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Footer */
+    .nsm_footer-homepage {
+        height: auto !important;
+        padding: 40px 0 !important;
+    }
+
+    .nsm_footer-homepage .row.pb-4 {
+        padding-bottom: 0 !important;
+        margin-bottom: 0 !important;
+    }
+
+    .footer_logo {
+        margin: 0 !important;
+    }
+
+    .nsm_footer-homepage .nsm_footer-social {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 35px 0 0 !important;
+        padding: 35px 0 !important;
+        border-top: 1px solid #fff;
+        border-bottom: 1px solid #fff;
+    }
+
+    .nsm_footer-homepage .nsm_footer-social a {
+        display: block;
+        margin: 0 !important;
+        line-height: 0;
+    }
+
+    .nsm_footer-homepage .nsm_footer-social a img {
+        margin: 0 !important;
+        object-fit: contain;
+    }
+
+    /* Desktop sizes x 56.47/77.2, so the tallest (LinkedIn) is 56px */
+    .nsm_footer-homepage .nsm_footer-social a:nth-child(1) img { width: 55px !important; height: 55px !important; }
+    .nsm_footer-homepage .nsm_footer-social a:nth-child(2) img { width: 40px !important; height: 40px !important; }
+    .nsm_footer-homepage .nsm_footer-social a:nth-child(3) img { width: 52px !important; height: 52px !important; }
+    .nsm_footer-homepage .nsm_footer-social a:nth-child(4) img { width: 56px !important; height: 56px !important; }
+    .nsm_footer-homepage .nsm_footer-social a:nth-child(5) img { width: 51px !important; height: 51px !important; }
+
+    .footer_links {
+        margin: 0 !important;
+        padding: 34px 0 0 !important;
+        border-top: 0 !important;
+    }
+
+    .footer_links a {
+        display: block;
+        margin: 0 0 24px !important;
+    }
+
+    .footer_links a:last-child {
+        margin-bottom: 0 !important;
+    }
+}
