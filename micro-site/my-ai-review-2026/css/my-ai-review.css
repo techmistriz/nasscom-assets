@@ -39,6 +39,39 @@
     display: none;
 }
 
+/* ---------- Button hover, same as the Nasscom site (common.css) ----------
+   Red/gradient pills fill with dark red #581212; white pills turn red
+   #c33531 with white text. 0.3s ease on all of them. */
+.review_form .quiz_button a,
+.upskill_video_content > a,
+.review_steps .review_next,
+.result_stage .download_review {
+    transition: background 0.3s, color 0.3s, border-color 0.3s, box-shadow 0.3s !important;
+}
+
+.upskill_video_content > a:hover,
+.upskill_video_content > a:focus-visible,
+.review_steps .review_next:hover,
+.review_steps .review_next:focus-visible {
+    background: linear-gradient(84.77deg, #c93733 26.89%, #900804 89.05%) !important;
+    box-shadow: inset 0 0 0 100vmax #581212 !important;
+    color: #fff !important;
+    transform: none !important;
+}
+
+.review_form .quiz_button a:hover,
+.review_form .quiz_button a:focus-visible,
+.result_stage .download_review:hover,
+.result_stage .download_review:focus-visible {
+    background: #c33531 !important;
+    color: #fff !important;
+    transform: none !important;
+}
+
+.review_steps .review_prev {
+    transition: color 0.3s;
+}
+
 /* Hero form */
 .review_form {
     width: 100%;
