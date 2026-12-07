@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasscom AI | Ontology: The Missing Architectural Layer in Enterprise Agentic AI</title>
+    <meta name="description"
+        content="Nasscom AI | Ontology: The Missing Architectural Layer in Enterprise Agentic AI">
+    <link rel="shortcut icon" href="images/fav.png" type="image/vnd.microsoft.icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css" />
+    <link rel="stylesheet" href="css/blogStyle.css">
+    <link rel="stylesheet" href="css/blogResponsive.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4SSQV1EGQM"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag("js", new Date());
+        gtag("config", "G-4SSQV1EGQM");
+    </script>
+</head>
+
+<body>
+    <header class="BlogHeader">
+        <div class="container">
+            <div class="BlogNavBar">
+                <div class="Bloglogo">
+                    <a href="../index.html"><img src="images/nasscom.svg" alt="nasscom" width="" height=""></a>
+                </div>
+                <div class="BlogNavigation">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                    </ul>
+                    <div class="resp-toggle">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="BlogInnerBanner">
+        <div class="BlogInnerBannerImg">
+            <!-- <img src="images/banner.jpg" alt="Inner Banner" width="1600" height="439"> -->
+        </div>
+        <div class="container">
+            <div class="BlogInnerBannerContent">
+                <div class="h1">Ontology: The Missing Architectural Layer in Enterprise Agentic AI</div>
+                <ul>
+                    <li><img src="images/user-icon.png" alt="user icon" width="" height="">M Chockalingam & Ankit Bose</li>
+                </ul>
+            </div>
+        </div>
+        <div class="bottom-banner ">
+            <div class="img banner_image_fixed">
+                <img src="images/ontology-the-missing-architectural-layer-in-enterprise-agentic-ai-hero-image.png"
+                    alt="Ontology: The Missing Architectural Layer in Enterprise Agentic AI" width="977" height="487">
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="BlogMainContent">
+        <div class="container">
+            <div class="BlogContent">
+                <div class="data-items">
+                    <p><i>An industry point of view from Nasscom</i></p>
+                    <p>As enterprises transition from generative AI to agentic AI, much of the technology discourse has centred on large language models, reasoning capabilities, agentic orchestration, memory, context engineering and tool integration. While these are essential components of an agentic architecture, there is a more fundamental challenge that deserves greater attention: how do AI agents understand the enterprise in which they operate? An enterprise is not simply a collection of documents, databases and applications. It is a complex network of business entities, relationships, processes, operational states, policies and constraints. Unless these are represented in a manner that machines can consistently interpret, enterprises will continue to face challenges in moving AI agents from controlled experimentation to reliable production deployment. At Nasscom, we see operational ontology as an important architectural foundation for addressing this challenge.</p>
+
+                </div>
+                <div class="data-items">
+                    <div class="h1">Why enterprise AI needs an ontology</div>
+                    <p>Ontology is not a new concept in computer science. Its foundations lie in knowledge representation, semantic computing and symbolic artificial intelligence. An ontology formally defines the entities within a domain, their properties, relationships and associated constraints. It establishes a shared understanding of what information means, rather than merely describing how information is stored.</p>
+                    <p>Consider the concept of a customer within an enterprise. A customer may be represented as an account in a CRM platform, a billing entity in an ERP system, a policyholder in an insurance application or a borrower in a lending platform. Each system maintains its own representation, identifiers and business logic. A human employee develops the ability to navigate these differences through domain knowledge and organisational experience. An AI agent, however, may interpret these representations inconsistently, leading to incorrect entity identification, invalid relationships or inappropriate actions.</p>
+                    <p>An enterprise ontology can address this fragmentation by establishing a common semantic representation across disparate systems. It enables AI agents to understand that different records may refer to the same business entity, how that entity relates to other entities and which operational rules apply to it. This becomes increasingly important when agents operate across enterprise functions, applications and organisational boundaries.</p>
+
+                    <div class="fullImg">
+                        <img src="images/ontology-the-missing-architectural-layer-in-enterprise-agentic-ai-common-representation-image.png"
+                            alt="Why enterprise AI needs an ontology" />
+                    </div>
+
+                    <div class="h1">Beyond RAG, knowledge graphs and semantic layers</div>
+                    <p>Retrieval-Augmented Generation (RAG) has emerged as a widely adopted architectural pattern for providing large language models with enterprise-specific information. However, retrieving relevant information is fundamentally different from understanding its operational meaning. A vector database can identify documents that are semantically similar to a query, but semantic similarity alone cannot guarantee that the information is current, that two records represent the same entity or that a proposed business action is valid.</p>
+                    <p>Knowledge graphs address some of these limitations by representing entities and their interconnected relationships. Similarly, enterprise semantic layers provide consistent definitions of business metrics and data relationships. Data catalogues facilitate metadata discovery and information lineage. These technologies remain valuable, but agentic systems introduce additional requirements around operational state, executable actions, permissions and business constraints.</p>
+                    <p>An operational ontology extends semantic representation into the domain of enterprise execution. It establishes not only what an entity represents and how it relates to other entities, but also what actions can be performed on it, under what conditions and with what authority. The distinction is important. Conventional generative AI systems primarily consume enterprise information, whereas agentic AI systems increasingly interact with and modify enterprise systems. This transition from information consumption to operational execution creates the need for a more comprehensive semantic foundation.</p>
+
+                    <div class="fullImg">
+                        <img src="images/ontology-the-missing-architectural-layer-in-enterprise-agentic-ai-operational-execution-image.png"
+                            alt="Beyond RAG, knowledge graphs and semantic layers" />
+                    </div>
+
+                    <div class="h1">The four primitives of an operational ontology</div>
+                    <p>We propose that an operational ontology for agentic AI should be designed around four fundamental primitives: entities, relationships, states and actions.</p>
+                    <p>Entities establish the canonical representation of business objects such as customers, employees, suppliers, invoices, products and contracts. Effective entity modelling enables agents to identify business objects consistently across heterogeneous enterprise systems without depending entirely on natural-language descriptions or application-specific schemas.</p>
+                    <p>Relationships define how these entities are interconnected. A customer owns an account, an invoice references a purchase order, a supplier fulfils a contract, and an employee belongs to a department. Explicitly modelling these relationships allows agents to navigate enterprise information through defined semantic pathways, reducing their dependence on inferred or potentially incorrect relationships.</p>
+                    <p>States represent the operational lifecycle of business entities. An invoice may transition from submission to verification, approval, payment and reconciliation. Defining permissible state transitions helps an agent understand the current operational condition of an entity and determine which subsequent actions are valid.</p>
+                    <p>Actions represent the operations that can be performed on business entities, together with their preconditions, parameters, permissions and expected outcomes. For instance, an agent may initiate a supplier payment only after the invoice has been verified, the purchase order has been approved and the necessary financial authorisation has been obtained. These conditions should be independently enforced by the execution environment rather than left to the language model’s interpretation.</p>
+                    <p>Together, these four primitives provide a structured foundation through which agents can interpret enterprise knowledge and interact with operational systems.</p>
+
+                    <div class="h1">Ontology as the semantic control plane for agentic AI</div>
+                    <p>One of the most significant opportunities is to position operational ontology as the semantic foundation of an enterprise agentic control plane. Large language models are inherently probabilistic, while enterprise transactions require predictable behaviour and adherence to business rules. The ability of an AI agent to propose an action must therefore be distinguished from its authority to execute that action.</p>
+                    <p>An ontology driven runtime could act as an intermediary between the agentic reasoning layer and enterprise systems. When an agent receives a business objective, the runtime could dynamically identify the relevant entities, relationships, operational states and permissible actions. This structured context could then be provided to the agent, enabling it to reason within a more clearly defined operational environment.</p>
+                    <p>Before executing an action, an independent validation mechanism would verify whether the proposed operation satisfies the relevant ontology constraints, business policies and authorisation requirements. Invalid actions could be rejected with structured feedback, allowing the agent to reconsider its approach. Validated actions could proceed through enterprise APIs, workflow engines or integration protocols such as MCP.</p>
+                    <p>MCP and ontology address complementary architectural requirements. MCP provides a standardised mechanism for connecting AI applications to tools and external resources, while ontology provides the business semantics that determine when and how those tools should be used. Together with runtime policy enforcement, they can help establish a more reliable foundation for enterprise agentic systems.</p>
+
+                    <div class="fullImg">
+                        <img src="images/ontology-the-missing-architectural-layer-in-enterprise-agentic-ai-control-plane-image.png"
+                            alt="Ontology as the semantic control plane for agentic AI" />
+                    </div>
+
+                    <div class="h1">Six differentiated ideas to build around the ontology</div>
+                    <div class="h3">1. Action Graphs — Beyond Knowledge Graphs</div>
+                    <p>Traditional knowledge graphs primarily represent facts and relationships. An Action Graph additionally represents permissible actions, preconditions, postconditions, dependencies and expected consequences. It can support planning across enterprise workflows.</p>
+                    <div class="h3">2. Ontology-as-Code</div>
+                    <p>Treat enterprise ontologies as version-controlled engineering artefacts, similar to Infrastructure-as-Code and Policy-as-Code. Introduce ontology CI/CD, schema versioning, compatibility testing, change approvals and automated constraint validation.</p>
+                    <div class="h3">3. Ontology-Driven Context Engineering</div>
+                    <p>Instead of exposing hundreds of tools and large volumes of enterprise data to an agent, dynamically construct the relevant subgraph and expose only the context and actions required for a particular task. This could reduce token consumption, tool-selection errors and unnecessary data exposure.</p>
+                    <div class="h3">4. Shared Ontology for Multi-Agent Systems</div>
+                    <p>Establish a common semantic foundation through which heterogeneous agents can exchange business entities, state information and task outcomes without relying entirely on natural-language interpretation.</p>
+                    <div class="h3">5. Ontology-Driven Governance and Least Agency</div>
+                    <p>Dynamically restrict an agent’s action space based on its identity, delegated authority, business context, transaction limits and risk profile. Enforce these restrictions outside the LLM through runtime authorisation.</p>
+                    <div class="h3">6. Self-Evolving Enterprise Ontologies</div>
+                    <p>Enable agents to identify missing relationships, outdated business rules and emerging process patterns through operational feedback. Agents can propose ontology changes, which are independently validated and approved before deployment.</p>
+                    <div class="fullImg">
+                        <img src="images/ontology-the-missing-architectural-layer-in-enterprise-agentic-ai-six-layer-architecture-image.png"
+                            alt="Six differentiated ideas to build around the ontology" />
+                    </div>
+
+                    <div class="h1">Enabling responsible and interoperable multi-agent systems</div>
+                    <p>As enterprises deploy multiple specialised agents across business functions, semantic interoperability will become increasingly important. A procurement agent, finance agent and compliance agent may use different language models, orchestration frameworks and applications. Without a shared understanding of business entities, operational states and permissible actions, collaboration between these agents can become inconsistent and difficult to govern.</p>
+                    <p>A common or federated enterprise ontology could establish a shared semantic contract across heterogeneous agents. It could also support context engineering by exposing only the entities, relationships and actions relevant to a particular task. This may reduce unnecessary token consumption, tool selection complexity and exposure of sensitive enterprise information.</p>
+                    <p>From a Responsible AI perspective, operational ontology provides an opportunity to embed governance directly into the execution architecture. Business constraints, delegated authority, human approval requirements and operational boundaries can be represented explicitly and enforced independently. However, ontology should complement rather than replace identity management, cybersecurity, policy engines, transaction controls and regulatory compliance mechanisms.</p>
+
+                    <div class="h1">Towards ontology driven enterprise AI engineering</div>
+                    <p>Enterprises should approach ontology development as an engineering discipline rather than a one-time knowledge modelling exercise. Instead of attempting to model the entire organisation, they should begin with specific high-value business workflows and progressively develop reusable domain ontologies. Existing standards and technologies, including RDF, OWL, SHACL, property graphs, JSON Schema and OpenAPI, provide useful foundations for different implementation requirements.</p>
+                    <p>The concept of Ontology-as-Code also merits greater attention. Enterprise ontologies should be version controlled, tested, validated and maintained through established software engineering practices. Their effectiveness should be measured through task completion rates, entity resolution accuracy, invalid tool calls, business rule violations, execution costs and operational reliability.</p>
+                    <p>For India’s technology ecosystem, this presents an opportunity to develop reusable domain ontologies, vendor neutral reference architectures, open specifications and ontology driven engineering frameworks. The country’s considerable expertise in enterprise technology, domain consulting and business process transformation provides a strong foundation for contributing to this emerging discipline.</p>
+                    <p>At Nasscom, we believe that the industry must look beyond improving the intelligence of individual AI agents and pay greater attention to the semantic infrastructure within which they operate. As enterprises move towards increasingly autonomous systems, ontology could emerge as a critical architectural layer connecting enterprise knowledge, agentic reasoning and governed execution.</p>
+                    <p>Large language models provide agents with the ability to reason. Ontology provides the structured understanding necessary to reason within an enterprise context. Bringing these capabilities together, supported by independent operational controls, could define the next phase of reliable, responsible and scalable enterprise AI.</p>
+
+                </div>
+                <div class="BlogAuthorDiv">
+                    <div class="AuthorDetails">
+                        <ul>
+                            <li>
+                                <div class="imgWrap">
+                                    <img src="images/m-chockalingam-new.jpg" alt="M Chockalingam" width="70" height="70">
+                                    <a href="https://www.linkedin.com/in/mchockalingam/" target="_blank"
+                                        class="linkedinLink">
+                                        <img src="images/linkedinTeam.svg" alt="linkedin" width="25" height="25">
+                                    </a>
+                                </div>
+                                <div class="des">
+                                    <div class="h3">M Chockalingam</div>
+                                    <p>Technology Director</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="imgWrap">
+                                    <img src="images/ankitbose.jpg" alt="Ankit Bose" width="70" height="70">
+                                    <a href="https://www.linkedin.com/in/ankit-bose-78b46912/" target="_blank"
+                                        class="linkedinLink">
+                                        <img src="images/linkedinTeam.svg" alt="linkedin" width="25" height="25">
+                                    </a>
+                                </div>
+                                <div class="des">
+                                    <div class="h3">Ankit Bose</div>
+                                    <p>Head of AI</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-div">
+        <div class="container">
+            <div class="footer-row">
+                <div class="col-50">
+                    <div class="h1">Contact Us</div>
+                    <div class="social-info">
+                        <ul>
+                            <li><a href="https://www.linkedin.com/company/nasscom-ai" target="_blank"><img
+                                        src="images/linkedin.svg" alt="linkedin" width="50" height="50"></a></li>
+                            <li><a href="https://www.youtube.com/@nasscomAI" target="_blank"><img
+                                        src="images/youtube.svg" alt="youtube" width="50" height="50"></a></li>
+                            <li><a href="https://x.com/nasscomai" target="_blank"><img src="images/twitter.svg"
+                                        alt="twitter" width="50" height="50"></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-50">
+                    <div class="footer-logo">
+                        <img src="images/nasscom-ai-footer.svg" alt="foter logo" width="414" height="66">
+                    </div>
+                    <div class="h3">Write to Us </div>
+                    <a href="mailto:nasscomai@nasscom.in" class="Contact-info">nasscomai@nasscom.in</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <footer class="bottom-footer">
+        <div class="container">
+            <p>Copyrights © 2025. nasscom. All Rights Reserved <a href="https://nasscom.in/terms-use-and-disclaimer"
+                    target="_blank">Terms of Use & Disclaimer</a> | <a href="https://nasscom.in/privacy-policy"
+                    target="_blank">Privacy Policy</a></p>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
