@@ -49,8 +49,8 @@ Each build also writes a `live/` folder next to `index.html`. It holds the same 
 
 | | Staging (`index.html`) | Live (`live/index.html`) |
 |---|---|---|
-| Shared images | `https://nasscom.demoserver.co.in/emailer/assets/anniversary/` | `https://nasscom.in/sites/default/files/uploads/mailers/assets/anniversary/` |
-| This emailer's images | `https://nasscom.demoserver.co.in/emailer/<year>/<mon>/<folder>/images/` | `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<folder>/images/` |
+| Shared images | `https://nasscom-staging.demoserver.co.in/emailer/assets/anniversary/` | `https://nasscom.in/sites/default/files/uploads/mailers/assets/anniversary/` |
+| This emailer's images | `https://nasscom-staging.demoserver.co.in/emailer/<year>/<mon>/<folder>/images/` | `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<folder>/images/` |
 
 To go live:
 
@@ -98,7 +98,7 @@ The script also fixes common spacing slips from the Word doc, such as `years , O
 
 ## Why it's built this way (email-client safety)
 
-- **Absolute image URLs** (`https://nasscom.demoserver.co.in/...`) so the images still load when the HTML is pasted into a mail tool. The `live/` copy uses the client's nasscom.in URLs (see above).
+- **Absolute image URLs** (`https://nasscom-staging.demoserver.co.in/...`) so the images still load when the HTML is pasted into a mail tool. The `live/` copy uses the client's nasscom.in URLs (see above).
 - **Header is one image.** Outlook (classic, new and Mac) and composers that copy and paste HTML drop CSS and VML background images, so the background, title, photo, name and years are drawn into one JPG. It looks the same everywhere. The alt text carries the same words, for clients that block images.
 - **Fixed 600px layout** with an Outlook wrapper, plus one mobile media query (smaller heading and photo below 620px).
 - **Images** have `width`/`height` attributes so Outlook doesn't show them at their full size.

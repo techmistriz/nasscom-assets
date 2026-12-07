@@ -25,7 +25,7 @@ except ImportError:
 
 HERE = Path(__file__).resolve().parent
 EMAILER_ROOT = HERE.parent.parent            # .../emailer
-STAGING = "https://nasscom.demoserver.co.in"  # where the repo is served
+STAGING = "https://nasscom-staging.demoserver.co.in"  # where the repo is served
 ASSETS_URL = STAGING + "/emailer/assets/anniversary"
 # Client's server (files are uploaded there by FTP after approval)
 LIVE_BASE = "https://nasscom.in/sites/default/files/uploads/mailers"
