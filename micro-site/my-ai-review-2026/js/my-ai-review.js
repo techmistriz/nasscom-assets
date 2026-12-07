@@ -138,7 +138,9 @@
     var wrap = card.parentNode;
     var fit = function () {
       var w = wrap.getBoundingClientRect().width;
-      if (w) wrap.style.setProperty('--card-scale', (w / 741.63).toFixed(4));
+      /* 1px of bleed on every side (see the CSS translate), so subpixel
+         rounding never shows the box behind the card's edges. */
+      if (w) wrap.style.setProperty('--card-scale', ((w + 2) / 741.63).toFixed(5));
     };
     fit();
     window.addEventListener('resize', fit);
