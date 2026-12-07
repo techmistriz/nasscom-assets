@@ -316,7 +316,8 @@
 .result_stage .review_card {
     width: 741.63px;
     height: 800px;
-    transform: scale(var(--card-scale));
+    /* -1px plus the JS scale's extra 2px bleed past the clipped wrap */
+    transform: translate(-1px, -1px) scale(var(--card-scale));
     transform-origin: 0 0;
     position: relative;
     overflow: hidden;
