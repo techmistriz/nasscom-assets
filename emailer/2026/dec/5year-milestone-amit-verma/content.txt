@@ -1,0 +1,60 @@
+# Content for the anniversary emailer. Format: see emailer/templates/anniversary/README.md
+name: Amit Verma
+years: 5
+photo: images/amit-verma.jpg
+header: auto
+folder: 5year-milestone-amit-verma
+date: 2026-12-07
+tagline: A heartfelt thank you for all you do
+
+---
+Hearty Congratulations! Amit on the Five-year milestone @nasscom. You have been a great asset and made a huge difference to the North region in enhancing member engagement. Your ability to reach the far corners of North apart from NCR and ensuring the members there are aligned and participate in nasscom initiatives has been a huge win. Your ability to work with and across teams is also appreciable. Am sure you will continue to do well and contribute to the growth of nasscom in the years to come. Wishing you the very best.
+
+- Srikanth Srinivasan
+
+---
+Over the past five years, working alongside has been a true privilege. Amit consistently brings clarity, dependability, and a collaborative mindset to every initiative especially during key moments like NTC.
+
+Congratulations on reaching this five-year milestone and thank you for being such a great colleague and wish you all the success in future.
+
+- Bhaskar Kumar Verma
+
+---
+Congratulations, Amit, on your wonderful 5 years journey with Nasscom!
+
+It has been a pleasure working with you and seeing the energy and commitment you bring to strengthening Nasscom’s membership engagement across the Northern region.
+
+Your efforts in building relationships, engaging with members, Government and strengthening Nasscom’s presence across the region are truly commendable.
+
+Wishing you continued success, many more milestones and exciting opportunities in the years ahead. All the Best for the next 5 😊.
+
+- Dr Chetan Samant
+
+---
+Congratulations to Amit on five successful years with Nasscom. Your commitment, ownership and leadership is appreciated. Wishing you continued success ahead!!
+
+- Vijaya Agarkar
+
+---
+Congratulations on completing five years with nasscom! Your dedication, expertise, and steady commitment to excellence have made a real difference to our team and our work. Thank you for being a valued part of the nasscom community. Wishing you continued growth, fulfilment, and many more memorable milestones ahead!
+
+- Anish Sahay
+
+---
+Amit, congratulations on completing 5 wonderful years with nasscom!
+
+It has been a privilege to work with you and learn from you. Your ability to guide, offer quick solutions and bring clarity to even the most challenging situations is something I truly appreciate. Beyond being a leader, you have been a great mentor, always approachable and supportive.
+
+Wishing you many more successful and fulfilling years with nasscom. Here's to continued growth, new milestones and many more years of making a difference!
+
+- Priyanka Barua
+
+---
+Amit, it feels like just yesterday that we first connected when I interviewed you for the GCC role in North India! And here we are, 5 years later! It’s been a wonderful journey together, and I’ve really enjoyed seeing you grow and evolve into the role of RH – North India. Your ability to navigate the ecosystem, build strong relationships, manage stakeholders and, most importantly, bring together and groom teams has been a real strength. It’s been a pleasure working alongside you and being part of this journey. Wishing you all the very best for the next chapter, Amit. Keep growing and shining!
+
+- Leenika Khattar
+
+---
+Congratulations Amit for achieving this milestone. It has been wonderful working with you! Your contribution and commitment to work is commendable. Here is wishing you the best in your continued journey of new challenges, striving for excellence and success.
+
+- Nasscom Team
