@@ -3,17 +3,13 @@
    browser only; nothing is sent anywhere from these pages. */
 (function () {
   var KEY = 'myAiReview2026';
-  var MAX_WORDS = 200;
+  var MAX_CHARS = 200;
 
   function load() {
     try { return JSON.parse(sessionStorage.getItem(KEY)) || {}; } catch (e) { return {}; }
   }
   function save(data) {
     try { sessionStorage.setItem(KEY, JSON.stringify(data)); } catch (e) { /* private mode */ }
-  }
-  function words(text) {
-    var t = (text || '').trim();
-    return t ? t.split(/\s+/).length : 0;
   }
   function showError(el, msg) {
     var box = el.parentNode.querySelector('.field_error');
@@ -88,10 +84,10 @@
 
     function validate(i) {
       var ta = steps[i].querySelector('textarea');
-      var n = words(ta.value);
+      var n = ta.value.trim().length;
       var msg = '';
       if (!n) msg = 'Please answer this question to continue.';
-      else if (n > MAX_WORDS) msg = 'Please keep your answer to ' + MAX_WORDS + ' words (you have ' + n + ').';
+      else if (n > MAX_CHARS) msg = 'Please keep your answer to ' + MAX_CHARS + ' characters (you have ' + n + ').';
       showError(ta, msg);
       return !msg;
     }
