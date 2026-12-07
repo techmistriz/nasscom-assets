@@ -78,7 +78,10 @@
 }
 
 .review_steps .review_step_answer textarea::placeholder {
-    color: #939393;
+    /* Figma "Dark Grey" #939393. stylesheet.css forces
+       var(--black-primary) !important on form placeholders. */
+    color: #939393 !important;
+    opacity: 1;
 }
 
 .review_steps .review_step_answer textarea:focus {
@@ -672,8 +675,10 @@
         padding: 40px 20px;
     }
 
+    /* The card fills the box edge to edge; only the actions below it
+       keep the 20px inset. */
     .result_stage {
-        padding: 40px 20px;
+        padding: 0 0 40px;
     }
 
     .result_stage .review_card_wrap {
@@ -682,6 +687,8 @@
 
     .result_stage .result_actions {
         max-width: none;
+        width: 100%;
+        padding: 0 20px;
     }
 
     .result_stage .download_review {
