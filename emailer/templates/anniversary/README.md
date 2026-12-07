@@ -24,19 +24,19 @@ You don't copy an old folder and edit the HTML any more. You write a small text 
 emailer/
   assets/anniversary/        shared images, uploaded once (header-1..4.jpg, logos, social icons)
   templates/anniversary/     template.html, build.py, this README
-  2026/12/<emailer-name>/    one folder per emailer: content.txt, images/<photo>, index.html (generated)
+  2026/nov/<emailer-name>/   one folder per emailer: content.txt, images/<photo>, index.html (generated)
 ```
 
-New emailers always go in `emailer/<year>/<month>/<emailer-name>/`, with a two-digit month number (`01` to `12`) and no spaces in the name. Older emailers such as `2026/nov/` stay where they are, because their sent emails load images from those paths.
+New emailers always go in `emailer/<year>/<mon>/<emailer-name>/`, with a lowercase month and no spaces in the name.
 
 ## Making a new anniversary emailer
 
-1. Create the folder, for example `emailer/2026/12/10year-milestone-firstname-lastname/`.
+1. Create the folder, for example `emailer/2026/dec/10year-milestone-firstname-lastname/`.
 2. Put the person's photo in `images/` inside it. Use a square photo of at least 500×500 px, cropped around the face and shoulders, saved as a JPG. The script draws the whole header (background, "Congratulations!", the round photo with its red ring, name and years) into one image, `images/header.jpg`, using the Lexend font files in `fonts/`.
 3. Create `content.txt` next to it. Copy the text from the client's Word doc into it (format below).
 4. From the repo root, run:
    ```
-   python emailer/templates/anniversary/build.py emailer/2026/12/10year-milestone-firstname-lastname/content.txt
+   python emailer/templates/anniversary/build.py emailer/2026/dec/10year-milestone-firstname-lastname/content.txt
    ```
    This writes `index.html` in that folder and prints the staging URL.
 5. Commit and push. Check the staging URL, then send a test email to a Gmail and an Outlook address before the real send.
@@ -50,7 +50,7 @@ Each build also writes a `live/` folder next to `index.html`. It holds the same 
 | | Staging (`index.html`) | Live (`live/index.html`) |
 |---|---|---|
 | Shared images | `https://nasscom.demoserver.co.in/emailer/assets/anniversary/` | `https://nasscom.in/sites/default/files/uploads/mailers/assets/anniversary/` |
-| This emailer's images | `https://nasscom.demoserver.co.in/emailer/<year>/<month>/<folder>/images/` | `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<folder>/images/` |
+| This emailer's images | `https://nasscom.demoserver.co.in/emailer/<year>/<mon>/<folder>/images/` | `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<folder>/images/` |
 
 To go live:
 
@@ -90,7 +90,7 @@ Optional settings:
 |---|---|---|
 | `header` | `auto` | `auto` uses the next background in the 1 → 2 → 3 → 4 rotation, based on the last anniversary emailer built under `emailer/<year>/`. Rebuilding an emailer keeps its own header. Set `1`–`4` to force one. |
 | `folder` | `<years>year-milestone-<name>` | Folder name used in the URL. |
-| `date` | today | Picks the `<year>/<month>` folder (format `2026-11-23`). |
+| `date` | today | Picks the `<year>/<mon>` folder (format `2026-11-23`). |
 | `tagline` | A heartfelt thank you for all you do | Line under the logo. |
 | `preheader` | Celebrating <name>'s <years> years at nasscom | Grey preview text shown next to the subject in the inbox. |
 

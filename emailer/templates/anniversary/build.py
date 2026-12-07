@@ -4,7 +4,7 @@ Build a nasscom anniversary emailer from a plain-text content file.
 
     python build.py content.txt
 
-Writes  emailer/<year>/<month>/<folder>/index.html  (staging URLs), a live/
+Writes  emailer/<year>/<mon>/<folder>/index.html  (staging URLs), a live/
 copy of it with the client's nasscom.in URLs for FTP upload, and the header image
 (images/header.jpg: background, title, round photo, name and years drawn in one
 picture, so it looks identical in every client, including classic Outlook).
@@ -201,7 +201,8 @@ def main():
     slug = meta.get("folder") or f'{meta["years"]}year-milestone-' + re.sub(r"[^a-z0-9]+", "-", meta["name"].lower()).strip("-")
     if not re.fullmatch(r"[a-z0-9][a-z0-9\-]*", slug):
         fail(f'folder "{slug}" must be lowercase letters, numbers and dashes only (no spaces)')
-    rel = f"{date.year}/{date.month:02d}/{slug}"
+    months = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+    rel = f"{date.year}/{months[date.month - 1]}/{slug}"
     out_dir = EMAILER_ROOT / rel
 
     photo_src = (content.parent / meta["photo"]).resolve()
