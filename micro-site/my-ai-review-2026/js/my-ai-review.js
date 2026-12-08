@@ -160,14 +160,15 @@
 
     var url = 'https://nasscom.in/MyAIReview2026';
     var text = 'My AI Review 2026. Share yours with #MyAIReview2026';
-    var li = document.querySelector('.share_linkedin');
-    if (li) li.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url);
-    var more = document.querySelector('.share_more');
-    if (more) more.addEventListener('click', function (e) {
-      if (navigator.share) {
-        e.preventDefault();
-        navigator.share({ title: 'My AI Review 2026', text: text, url: url }).catch(function () {});
-      }
+    var enc = encodeURIComponent;
+    var links = {
+      '.share_facebook': 'https://www.facebook.com/sharer/sharer.php?u=' + enc(url),
+      '.share_linkedin': 'https://www.linkedin.com/sharing/share-offsite/?url=' + enc(url),
+      '.share_whatsapp': 'https://wa.me/?text=' + enc(text + ' ' + url)
+    };
+    Object.keys(links).forEach(function (sel) {
+      var a = document.querySelector(sel);
+      if (a) a.href = links[sel];
     });
 
     var dl = document.querySelector('.download_review');
