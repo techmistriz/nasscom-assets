@@ -525,8 +525,9 @@
 }
 
 .result_stage .result_share_icon svg {
-    width: 45%;
-    height: 45%;
+    /* Figma: akar-icons 32.55px frame in a 95.07px circle */
+    width: 34.2%;
+    height: 34.2%;
     fill: #c33531;
 }
 
