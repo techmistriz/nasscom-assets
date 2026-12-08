@@ -1,0 +1,65 @@
+# Content for the anniversary emailer. Format: see emailer/templates/anniversary/README.md
+name: Devanshu
+years: 5
+photo: images/devanshu.jpg
+header: auto
+folder: 5year-milestone-devanshu
+date: 2026-12-08
+tagline: A heartfelt thank you for all you do
+preheader: Celebrating Devanshu’s 5 years at Nasscom
+
+---
+Hearty congratulations Devanshu on the Five-year milestone. You have been a significant member of the Regional Team both in the North and Karnataka and have seamlessly deepened the relationships with the members. Your methodical and dedicated approach with a collaborative spirit has been a unique combination to deliver successfully. Thank you for all the good work and meaningful contributions over the years. Wishing you the very best for the future.
+
+- Srikanth Srinivasan
+
+---
+Over the past five years, Devanshu has been a valued member of the Membership team, contributing with professionalism, dependability, and a strong commitment to member engagement. His approachable nature, collaborative spirit, and steady contributions have left a lasting impact on those he works with. We sincerely thank him for his contributions and wish him many more years of growth and success ahead!
+
+- Anish Sahay
+
+---
+Devanshu is a true team player, always looking to support and guide team members. Member interactions are focused on value for members. Is dependable and takes ownership of tasks, leading and completing them within time. He is also the go to food guide for all!! Wishing you the best and much more success.
+
+- Amit Verma
+
+---
+It's a great pleasure to congratulate Devanshu on completing five years with Nasscom. He brings a positive, collaborative spirit to the team and is consistently supportive of colleagues across all regions. Known for integrity and reliability, Devanshu has earned the trust and respect of everyone he works with. I thank him for his valuable contribution in past 5 years and extend my best wishes for the next successful 5!
+
+- Vijaya Agarkar
+
+---
+I still remember you working in with Bangalore membership team and since then watching your growth over the past five years has been tremendous. You have always shown the interest from taking on responsibility to owning major initiatives, you have consistently raised the bar with your initiative, resilience, and dedication.
+
+Thank you for your trust, your hard work, and the positive impact you bring to our team every single day. Congratulations on this well-earned five-year milestone – I’m excited to see everything you accomplish next. Wish you all the best for the future and many more to come.
+
+- Bhaskar Kumar Verma
+
+---
+Celebrating 5 Years!
+
+The go-to person for quick fixes, logical solutions and getting things unstuck! Whether it's a tricky work challenge or a question that needs a fresh perspective, you always seem to have a solution up your sleeve.
+
+A wonderful source of knowledge who never hesitates to share, you make learning from colleagues both easy and enjoyable.
+
+And when it comes to food discussions, let's just say your expertise extends well beyond the workplace!
+
+Thank you for being such a dependable colleague, a knowledge-sharing enthusiast and someone with a good knack for recommending places to eat. Here's to five fantastic years and many more solutions, learnings and food discussions ahead!
+
+- Priyanka Barua
+
+---
+Congratulations, Devanshu, on completing 5 years at Nasscom!
+
+It has been lovely to see you being part of the Nasscom journey over these five years. Having spent two years with the Karnataka team and subsequently being part of the Northern region team, your journey reflects the adaptability, commitment, and enthusiasm with which you have embraced different roles and opportunities.
+
+Wishing you continued success, happiness and many more wonderful years ahead.
+
+- Dr Chetan Samant
+
+---
+Congratulations Devanshu for achieving this milestone.
+
+It has been wonderful working with you! Your contribution and commitment to work is commendable. Here is wishing you the best in your continued journey of new challenges, striving for excellence and success.
+
+- Nasscom Team
