@@ -1049,3 +1049,13 @@
 .key-insights.chapter_parha .desc ul.share_steps li {
     list-style: disc;
 }
+
+/* "What you can do with your card": no bullets on the top-level items;
+   only the share steps keep theirs. */
+.key-insights.chapter_parha .desc ul.card_uses {
+    padding-left: 0 !important;
+}
+
+.key-insights.chapter_parha .desc ul.card_uses > li {
+    list-style: none;
+}
