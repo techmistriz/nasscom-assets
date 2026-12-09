@@ -543,7 +543,7 @@
 
 .result_thanks {
     padding: 40px 20px;
-    text-align: center;
+    text-align: left;
 }
 
 .result_thanks p {
@@ -556,6 +556,35 @@
 
 .result_thanks p:last-child {
     margin: 0;
+}
+
+.result_thanks .result_share_lead {
+    font-family: var(--bold-font);
+    font-weight: 700;
+}
+
+/* Same red and weight as the Stay Connected hashtag */
+.result_thanks .result_hashtag {
+    font-family: var(--bold-font);
+    color: #c33531;
+}
+
+.result_thanks .result_share_steps {
+    margin: 0 0 14px;
+}
+
+.result_thanks .result_share_steps ol {
+    margin: 0 0 14px;
+    padding-left: 1.4em;
+    font-size: inherit;
+}
+
+.result_thanks .result_share_steps li {
+    font-size: 15px;
+    line-height: 24px;
+    font-family: var(--regular-font);
+    color: #000;
+    list-style: decimal;
 }
 
 .result_thanks b {
@@ -662,10 +691,21 @@
         padding: 1.875vw 0 3.646vw;
     }
 
-    .result_thanks p {
+    .result_thanks p,
+    .result_thanks .result_share_steps li {
         font-size: max(14px, 1.042vw);
         line-height: 1.667vw;
+    }
+
+    .result_thanks p,
+    .result_thanks .result_share_steps,
+    .result_thanks .result_share_steps ol {
         margin: 0 0 1.146vw;
+    }
+
+    .result_thanks .result_share_steps p:last-child,
+    .result_thanks p:last-child {
+        margin: 0;
     }
 }
 
