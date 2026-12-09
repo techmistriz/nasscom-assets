@@ -1039,3 +1039,13 @@
         margin-bottom: 0 !important;
     }
 }
+
+/* "Start a conversation" share steps: a disc list nested in the bullet */
+.key-insights.chapter_parha .desc ul.share_steps {
+    margin: 0.25em 0;
+    padding-left: 1.4em;
+}
+
+.key-insights.chapter_parha .desc ul.share_steps li {
+    list-style: disc;
+}
