@@ -29,8 +29,10 @@ CREAM = "#EFEBE2"       # footer text and logo
 BLACK = "#000000"
 WHITE = "#FFFFFF"
 # No quotes in font stacks or url(): some Outlook versions drop a whole declaration that has them.
-FONT = "Objektiv Mk1, Lexend, Arial, Helvetica, sans-serif"
-LABEL_FONT = "Lexend, Arial, Helvetica, sans-serif"   # sponsor labels are Lexend in Figma
+FONT = "Arial, Helvetica, sans-serif"        # inline: what classic Windows Outlook uses
+WEB_FONT = "Objektiv Mk1, Lexend, Arial, Helvetica, sans-serif"   # applied from <style> for clients that support it
+LABEL_FONT = "Arial, Helvetica, sans-serif"   # inline; Lexend comes from <style> (.lbl)
+WEB_LABEL_FONT = "Lexend, Arial, Helvetica, sans-serif"   # sponsor labels are Lexend in Figma
 
 TOPICS = [
     ("topic-1.jpg", "The World, the Economy and the Enterprise",
@@ -258,9 +260,9 @@ def build(base):
         for j, (name, org) in enumerate(row):
             if j:
                 a("""
-                        <td width="3%" style="width:3%; font-size:0; line-height:0;">&nbsp;</td>""")
+                        <td width="3.27%" style="width:3.27%; font-size:0; line-height:0;">&nbsp;</td>""")
             a(f"""
-                        <td width="31%" valign="top" style="width:31%; padding:0 0 30px 0;">
+                        <td width="31.15%" valign="top" style="width:31.15%; padding:0 0 30px 0;">
                           <img border="0" src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:100%; max-width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
                           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                             <tr>{text_td(name, 12, 18, 700, WHITE, "16px 0 3px 0")}</tr>
@@ -329,10 +331,10 @@ def build(base):
     def row_table(make, items):
         """1-3 cells laid out on the 3-column grid, centred; fluid so it fits phones without media queries."""
         n = len(items)
-        c, g = "29.5%", "5.75%"   # 180px cells, 35px gaps of the 610px row
+        c, g = "29.51%", "5.74%"   # 180px cells, 35px gaps of the 610px row
         gap = f'<td width="{g}" style="width:{g}; font-size:0; line-height:0;">&nbsp;</td>'
         inner = gap.join(make(x, c) for x in items)
-        side = (100 - n * 29.5 - (n - 1) * 5.75) / 2
+        side = (100 - n * 29.51 - (n - 1) * 5.74) / 2
         pad = f'<td width="{side:.2f}%" style="width:{side:.2f}%; font-size:0; line-height:0;">&nbsp;</td>' if n < 3 else ""
         return (f'<table role="presentation" align="center" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;">'
                 f'<tr>{pad}{inner}{pad}</tr></table>')
@@ -428,6 +430,8 @@ def build(base):
 <style>
   @font-face {{ font-family: Objektiv Mk1; font-weight: 400; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Regular.ttf?v={VERSION}') format('truetype'); }}
   @font-face {{ font-family: Objektiv Mk1; font-weight: 500; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Medium.ttf?v={VERSION}') format('truetype'); }}
+  td, a, span, strong {{ font-family: {WEB_FONT} !important; }}
+  .lbl {{ font-family: {WEB_LABEL_FONT} !important; }}
   @font-face {{ font-family: Objektiv Mk1; font-weight: 700; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Bold.ttf?v={VERSION}') format('truetype'); }}
 </style>
 <!--<![endif]-->
