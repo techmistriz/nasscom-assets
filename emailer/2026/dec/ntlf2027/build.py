@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FOLDER = "ntlf2027"
 STAGING_URL = "https://nasscom-assets.demoserver.co.in/emailer/2026/dec/ntlf2027"
 LIVE_URL = "https://nasscom.in/sites/default/files/uploads/mailers/2026/ntlf2027"
-VERSION = "2026121002"  # bump when an image changes, so mail clients don't show a cached copy
+VERSION = "2026121003"  # bump when an image changes, so mail clients don't show a cached copy
 
 REGISTER_URL = "https://www.explara.com/e/ntlf2027"
 SITE_URL = "https://nasscom.in/ntlf/"
@@ -138,13 +138,34 @@ def button(label, url, width, filled):
 <![endif]--><!--[if !mso]><!-- --><a href="{url}" target="_blank" style="display:inline-block; {bg} border:{border}; border-radius:58px; width:{width - 2 * 46 - (0 if filled else 4)}px; padding:{pad_v}px 46px; font-family:{FONT}; font-size:18px; line-height:27px; font-weight:700; color:{RED}; text-align:center; text-decoration:none; -webkit-text-size-adjust:none; mso-hide:all;">{label}</a><!--<![endif]-->"""
 
 
-def build(base):
+def button_img(src, label, url, width, h=75):
+    return (f'<a href="{url}" target="_blank" style="text-decoration:none;"><img border="0" src="{img(src, base_holder[0])}" width="{width}" height="{h}" alt="{label}" '
+            f'style="display:block; width:{width}px; max-width:100%; height:auto; border:0; color:{RED}; font-family:Arial, Helvetica, sans-serif; font-size:18px; font-weight:bold;"></a>')
+
+
+base_holder = [""]
+
+
+def build(base, baked=True):
+    """baked=True (the email): hero and VISIT button are images, so they survive classic Outlook,
+    forwarding and copy-paste. baked=False renders them as live HTML; render_assets.py screenshots
+    that version to make images/hero-full.jpg and images/btn-visit.png."""
+    base_holder[0] = base
     o = []
     a = o.append
 
     # ===== HERO 650 x 838: background image with 30% #0A0A0A overlay (baked into hero.jpg) =====
     hero_bg = img("hero.jpg", base)
-    a(f"""
+    if baked:
+        a(f"""
+          <!-- ===== HERO 650x838 (one linked image; source markup in build(baked=False)) ===== -->
+          <tr>
+            <td bgcolor="{PURPLE}" align="center" style="background-color:{PURPLE}; font-size:0; line-height:0;">
+              <a href="{REGISTER_URL}" target="_blank" style="text-decoration:none;"><img border="0" src="{img('hero-full.jpg', base)}" width="650" height="838" alt="Nasscom Technology &amp; Leadership Forum 2027. 24&#8211;25 February, Fairmont, Mumbai. The AI Edge: Intelligence. Trust. Agency. Register now" style="display:block; width:100%; max-width:650px; height:auto; border:0; color:{WHITE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; line-height:36px; font-weight:bold;"></a>
+            </td>
+          </tr>""")
+    else:
+        a(f"""
           <!-- ===== HERO 650x838 ===== -->
           <tr>
             <td background="{hero_bg}" bgcolor="{PURPLE}" valign="top" class="hero" style="background-color:{PURPLE}; background-image:url({hero_bg}); background-size:cover; background-position:center top; background-repeat:no-repeat;">
@@ -190,7 +211,7 @@ def build(base):
             <td bgcolor="{PURPLE}" style="background-color:{PURPLE}; padding:44px 34px 40px 33px;" class="pad">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  {text_td("Every edition of the Nasscom Technology and Leadership Forum (NTLF) is built around the questions that matter most to the technology industry. For the 35th edition, those questions are shaped by one theme: <strong>The AI Edge: Intelligence. Trust. Agency.</strong><br><br>The flagship forum will bring 1600+ CEOs, CXOs, business leaders, policymakers, investors, entrepreneurs, and technology leaders from across industries.", 20, 30, 500, WHITE, "0", align="left", cls="body20")}
+                  {text_td("Every edition of the Nasscom Technology and Leadership Forum (NTLF) is built around the questions that matter most to the technology industry. For the 35th edition, those questions are shaped by one theme: <strong style='font-family:"+FONT+"; font-weight:700;'>The AI Edge: Intelligence. Trust. Agency.</strong><br><br>The flagship forum will bring 1600+ CEOs, CXOs, business leaders, policymakers, investors, entrepreneurs, and technology leaders from across industries.", 20, 30, 500, WHITE, "0", align="left", cls="body20")}
                 </tr>
               </table>
             </td>
@@ -260,7 +281,7 @@ def build(base):
         for j, (name, org) in enumerate(row):
             if j:
                 a("""
-                        <td width="3.27%" style="width:3.27%; font-size:0; line-height:0;">&nbsp;</td>""")
+                        <td width="3.27%" bgcolor="{PURPLE}" style="width:3.27%; background-color:{PURPLE}; font-size:0; line-height:0;">&nbsp;</td>""")
             a(f"""
                         <td width="31.15%" valign="top" style="width:31.15%; padding:0 0 30px 0;">
                           <img border="0" src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:100%; max-width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
@@ -300,7 +321,7 @@ def build(base):
                   {text_td("Early Bird Offer ends on 15 December", 24, 36, 700, RED, "0 10px 20px 10px", cls="h3")}
                 </tr>
                 <tr>
-                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; text-decoration:none;"><span style="color:{RED}; text-decoration:underline;">events@nasscom.in</span></a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
+                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED}; font-family:{FONT};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; font-family:{FONT}; text-decoration:none;"><span style="color:{RED}; font-family:{FONT}; text-decoration:underline;">events@nasscom.in</span></a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
                 </tr>
               </table>
             </td>
@@ -357,7 +378,7 @@ def build(base):
     a(f"""
                 <tr>
                   <td align="center" style="padding:35px 0 50px 0;">
-                    {button("VISIT NTLF 2027", SITE_URL, 307, False)}
+                    {button_img("btn-visit.png", "VISIT NTLF 2027", SITE_URL, 307) if baked else button("VISIT NTLF 2027", SITE_URL, 307, False)}
                   </td>
                 </tr>
               </table>
@@ -366,7 +387,7 @@ def build(base):
 
     # ===== SPOCs on #FADDE3 =====
     # Underline sits on an inner span in the text colour: Outlook draws its own blue underline on <a>.
-    mail = lambda m: f'<a href="mailto:{m}" style="color:{BLACK}; text-decoration:none;"><span style="color:{BLACK}; text-decoration:underline;">{m}</span></a>'
+    mail = lambda m: f'<a href="mailto:{m}" style="color:{BLACK}; font-family:{FONT}; text-decoration:none;"><span style="color:{BLACK}; font-family:{FONT}; text-decoration:underline;">{m}</span></a>'
     a(f"""
           <!-- ===== SPOCs, #FADDE3 ===== -->
           <tr>
