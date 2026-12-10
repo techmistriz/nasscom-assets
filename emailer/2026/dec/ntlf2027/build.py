@@ -28,8 +28,9 @@ RED = "#C33531"         # Nasscom Red: buttons, footer
 CREAM = "#EFEBE2"       # footer text and logo
 BLACK = "#000000"
 WHITE = "#FFFFFF"
-FONT = "'Objektiv Mk1', 'Lexend', Arial, Helvetica, sans-serif"
-LABEL_FONT = "'Lexend', Arial, Helvetica, sans-serif"   # sponsor labels are Lexend in Figma
+# No quotes in font stacks or url(): some Outlook versions drop a whole declaration that has them.
+FONT = "Objektiv Mk1, Lexend, Arial, Helvetica, sans-serif"
+LABEL_FONT = "Lexend, Arial, Helvetica, sans-serif"   # sponsor labels are Lexend in Figma
 
 TOPICS = [
     ("topic-1.jpg", "The World, the Economy and the Enterprise",
@@ -144,7 +145,7 @@ def build(base):
     a(f"""
           <!-- ===== HERO 650x838 ===== -->
           <tr>
-            <td background="{hero_bg}" bgcolor="{PURPLE}" valign="top" class="hero" style="background-color:{PURPLE}; background-image:url('{hero_bg}'); background-size:cover; background-position:center top; background-repeat:no-repeat;">
+            <td background="{hero_bg}" bgcolor="{PURPLE}" valign="top" class="hero" style="background-color:{PURPLE}; background-image:url({hero_bg}); background-size:cover; background-position:center top; background-repeat:no-repeat;">
               <!--[if gte mso 9]>
               <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:650px;height:838px;">
                 <v:fill type="frame" src="{hero_bg}" color="{PURPLE}" />
@@ -202,32 +203,32 @@ def build(base):
                 <tr>
                   {text_td("A First Look at<br>the Conversations", 36, 45, 700, PURPLE, "0 10px 20px 10px", cls="h2")}
                 </tr>""")
+    # Plain 2-column table (works in every Outlook); phones that read media queries stack the cells.
     for i in range(0, len(TOPICS), 2):
-        pad_top = "0" if i == 0 else "20px"
-        a(f"""
-                <tr>
-                  <td align="center" style="padding:{pad_top} 0 0 0; font-size:0; line-height:0; text-align:center;" class="row">
-                    <!--[if mso]><table role="presentation" width="630" cellpadding="0" cellspacing="0" border="0"><tr><td width="315" valign="top"><![endif]-->""")
-        for j, (src, title, desc) in enumerate(TOPICS[i:i + 2]):
-            if j == 1:
-                a("""
-                    <!--[if mso]></td><td width="315" valign="top"><![endif]-->""")
-            a(f"""
-                    <div class="col2" style="display:inline-block; width:100%; max-width:315px; vertical-align:top;">
-                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                        <tr>
-                          <td style="padding:0 10px 16px 10px; font-size:0; line-height:0;"><img class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:100%; max-width:295px; height:auto; border:0;"></td>
-                        </tr>
-                        <tr>
-                          {text_td(title, 16, 24, 700, MAGENTA, "0 10px 8px 10px", align="left", extra=" text-align:left;")}
-                        </tr>
-                        <tr>
-                          {text_td(desc, 16, 24, 400, BLACK, "0 10px 20px 10px", align="left", extra=" text-align:left;")}
-                        </tr>
-                      </table>
-                    </div>""")
         a("""
-                    <!--[if mso]></td></tr></table><![endif]-->
+                <tr>
+                  <td style="padding:0;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>""")
+        pb = "20px" if i + 2 >= len(TOPICS) else "40px"   # 40px between rows, 20px above the closing line
+        for src, title, desc in TOPICS[i:i + 2]:
+            a(f"""
+                        <td width="50%" valign="top" class="col2" style="width:50%; padding:0 10px {pb} 10px;">
+                          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                              <td style="padding:0 0 16px 0; font-size:0; line-height:0;"><img class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:100%; max-width:295px; height:auto; border:0;"></td>
+                            </tr>
+                            <tr>
+                              {text_td(title, 16, 24, 700, MAGENTA, "0 0 8px 0", align="left")}
+                            </tr>
+                            <tr>
+                              {text_td(desc, 16, 24, 400, BLACK, "0", align="left")}
+                            </tr>
+                          </table>
+                        </td>""")
+        a("""
+                      </tr>
+                    </table>
                   </td>
                 </tr>""")
     a(f"""
@@ -318,10 +319,11 @@ def build(base):
                 f'font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{text}</td>')
 
     def logo_td(logo, width):
+        # The 1px #BDB8B8 frame is drawn into each logo image, since some Outlook versions drop CSS borders on images.
         src, name, url = logo
         return (f'<td width="{width}" align="center" valign="top" style="width:{width}; padding:0 0 15px 0;">'
                 f'<a href="{url}" target="_blank"><img src="{img("sponsors/" + src, base)}" width="178" height="119" alt="{name}" '
-                f'style="display:block; width:100%; max-width:178px; height:auto; border:1px solid #BDB8B8; box-sizing:border-box;"></a></td>')
+                f'style="display:block; width:100%; max-width:178px; height:auto; border:0;"></a></td>')
 
 
     def row_table(make, items):
@@ -423,9 +425,9 @@ def build(base):
 <!--[if !mso]><!-->
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 400; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Regular.ttf?v={VERSION}') format('truetype'); }}
-  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 500; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Medium.ttf?v={VERSION}') format('truetype'); }}
-  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 700; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Bold.ttf?v={VERSION}') format('truetype'); }}
+  @font-face {{ font-family: Objektiv Mk1; font-weight: 400; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Regular.ttf?v={VERSION}') format('truetype'); }}
+  @font-face {{ font-family: Objektiv Mk1; font-weight: 500; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Medium.ttf?v={VERSION}') format('truetype'); }}
+  @font-face {{ font-family: Objektiv Mk1; font-weight: 700; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Bold.ttf?v={VERSION}') format('truetype'); }}
 </style>
 <!--<![endif]-->
 <style>
@@ -446,8 +448,7 @@ def build(base):
     .body20 {{ font-size: 17px !important; line-height: 26px !important; }}
     .spoc {{ font-size: 15px !important; line-height: 30px !important; }}
     .padh {{ padding-left: 10px !important; padding-right: 10px !important; }}
-    .col2 {{ display: block !important; max-width: 100% !important; }}
-    .row {{ padding-top: 0 !important; }}
+    .col2 {{ display: block !important; width: 100% !important; box-sizing: border-box; padding-bottom: 32px !important; }}
     .lbl {{ font-size: 16px !important; line-height: 22px !important; }}
   }}
 </style>
