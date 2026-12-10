@@ -314,7 +314,7 @@ def build(base):
                 </tr>""")
 
     def label_td(text, width):
-        return (f'<td width="{width}" align="center" valign="bottom" style="width:{width}; padding:30px 0 10px 0; '
+        return (f'<td width="{width}" align="center" valign="bottom" class="lbl" style="width:{width}; padding:30px 0 10px 0; '
                 f'font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{text}</td>')
 
     def logo_td(logo, width):
@@ -340,7 +340,7 @@ def build(base):
             _, title, logos = group
             a(f"""
                 <tr>
-                  <td align="center" style="padding:30px 0 10px 0; font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{title}</td>
+                  <td align="center" class="lbl" style="padding:30px 0 10px 0; font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{title}</td>
                 </tr>""")
             for k in range(0, len(logos), 3):
                 a(f"""
@@ -448,6 +448,7 @@ def build(base):
     .padh {{ padding-left: 10px !important; padding-right: 10px !important; }}
     .col2 {{ display: block !important; max-width: 100% !important; }}
     .row {{ padding-top: 0 !important; }}
+    .lbl {{ font-size: 16px !important; line-height: 22px !important; }}
   }}
 </style>
 </head>
