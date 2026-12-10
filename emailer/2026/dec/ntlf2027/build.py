@@ -28,8 +28,11 @@ RED = "#C33531"         # Nasscom Red: buttons, footer
 CREAM = "#EFEBE2"       # footer text and logo
 BLACK = "#000000"
 WHITE = "#FFFFFF"
-FONT = "'Objektiv Mk1', 'Lexend', Arial, Helvetica, sans-serif"
-LABEL_FONT = "'Lexend', Arial, Helvetica, sans-serif"   # sponsor labels are Lexend in Figma
+# No quotes in font stacks or url(): some Outlook versions drop a whole declaration that has them.
+FONT = "Arial, Helvetica, sans-serif"        # inline: what classic Windows Outlook uses
+WEB_FONT = "Objektiv Mk1, Lexend, Arial, Helvetica, sans-serif"   # applied from <style> for clients that support it
+LABEL_FONT = "Arial, Helvetica, sans-serif"   # inline; Lexend comes from <style> (.lbl)
+WEB_LABEL_FONT = "Lexend, Arial, Helvetica, sans-serif"   # sponsor labels are Lexend in Figma
 
 TOPICS = [
     ("topic-1.jpg", "The World, the Economy and the Enterprise",
@@ -144,7 +147,7 @@ def build(base):
     a(f"""
           <!-- ===== HERO 650x838 ===== -->
           <tr>
-            <td background="{hero_bg}" bgcolor="{PURPLE}" valign="top" class="hero" style="background-color:{PURPLE}; background-image:url('{hero_bg}'); background-size:cover; background-position:center top; background-repeat:no-repeat;">
+            <td background="{hero_bg}" bgcolor="{PURPLE}" valign="top" class="hero" style="background-color:{PURPLE}; background-image:url({hero_bg}); background-size:cover; background-position:center top; background-repeat:no-repeat;">
               <!--[if gte mso 9]>
               <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:650px;height:838px;">
                 <v:fill type="frame" src="{hero_bg}" color="{PURPLE}" />
@@ -154,7 +157,7 @@ def build(base):
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td align="center" style="padding:95px 20px 0 20px; font-size:0; line-height:0;">
-                    <a href="https://nasscom.in/" target="_blank"><img src="{img('nasscom-logo-white.png', base)}" width="285" height="42" alt="Nasscom" style="display:block; width:285px; height:auto; border:0; color:{WHITE}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
+                    <a href="https://nasscom.in/" target="_blank" style="text-decoration:none;"><img border="0" src="{img('nasscom-logo-white.png', base)}" width="285" height="42" alt="Nasscom" style="display:block; width:285px; height:auto; border:0; color:{WHITE}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
                   </td>
                 </tr>
                 <tr>
@@ -197,42 +200,42 @@ def build(base):
     a(f"""
           <!-- ===== A FIRST LOOK AT THE CONVERSATIONS, #FADDE3 ===== -->
           <tr>
-            <td bgcolor="{PINK}" style="background-color:{PINK}; padding:20px 20px 34px 20px;" class="pad">
+            <td bgcolor="{PINK}" style="background-color:{PINK}; padding:20px 10px 34px 10px;" class="padh">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  {text_td("A First Look at<br>the Conversations", 36, 45, 700, PURPLE, "0 0 20px 0", cls="h2")}
+                  {text_td("A First Look at<br>the Conversations", 36, 45, 700, PURPLE, "0 10px 20px 10px", cls="h2")}
                 </tr>""")
+    # Plain 2-column table (works in every Outlook); phones that read media queries stack the cells.
     for i in range(0, len(TOPICS), 2):
-        pad_top = "0" if i == 0 else "40px"
-        a(f"""
-                <tr>
-                  <td style="padding:{pad_top} 0 0 0;" class="row">
-                    <!--[if mso]><table role="presentation" width="610" cellpadding="0" cellspacing="0" border="0"><tr><td width="295" valign="top"><![endif]-->""")
-        for j, (src, title, desc) in enumerate(TOPICS[i:i + 2]):
-            if j == 1:
-                a("""
-                    <!--[if mso]></td><td width="20" style="font-size:0; line-height:0;">&nbsp;</td><td width="295" valign="top"><![endif]-->""")
-            a(f"""
-                    <div class="col2" style="display:inline-block; width:295px; vertical-align:top;{' margin-left:16px;' if j == 1 else ''}">
-                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                        <tr>
-                          <td style="padding:0 0 16px 0; font-size:0; line-height:0;"><img class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:295px; height:auto; border:0;"></td>
-                        </tr>
-                        <tr>
-                          {text_td(title, 16, 24, 700, MAGENTA, "0 0 8px 0", align="left")}
-                        </tr>
-                        <tr>
-                          {text_td(desc, 16, 24, 400, BLACK, "0", align="left")}
-                        </tr>
-                      </table>
-                    </div>""")
         a("""
-                    <!--[if mso]></td></tr></table><![endif]-->
+                <tr>
+                  <td style="padding:0;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>""")
+        pb = "20px" if i + 2 >= len(TOPICS) else "40px"   # 40px between rows, 20px above the closing line
+        for src, title, desc in TOPICS[i:i + 2]:
+            a(f"""
+                        <td width="50%" valign="top" class="col2" style="width:50%; padding:0 10px {pb} 10px;">
+                          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                            <tr>
+                              <td style="padding:0 0 16px 0; font-size:0; line-height:0;"><img border="0" class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:100%; max-width:295px; height:auto; border:0;"></td>
+                            </tr>
+                            <tr>
+                              {text_td(title, 16, 24, 700, MAGENTA, "0 0 8px 0", align="left")}
+                            </tr>
+                            <tr>
+                              {text_td(desc, 16, 24, 400, BLACK, "0", align="left")}
+                            </tr>
+                          </table>
+                        </td>""")
+        a("""
+                      </tr>
+                    </table>
                   </td>
                 </tr>""")
     a(f"""
                 <tr>
-                  {text_td("Across the main stage, parallel stages, CXO roundtables, live debates and demos, and masterclasses.", 20, 30, 700, PURPLE, "20px 0 0 0", cls="body20")}
+                  {text_td("Across the main stage, parallel stages, CXO roundtables, live debates and demos, and masterclasses.", 20, 30, 700, PURPLE, "0 10px", cls="body20")}
                 </tr>
               </table>
             </td>
@@ -257,10 +260,10 @@ def build(base):
         for j, (name, org) in enumerate(row):
             if j:
                 a("""
-                        <td width="20" class="gap" style="width:20px; font-size:0; line-height:0;">&nbsp;</td>""")
+                        <td width="3.27%" style="width:3.27%; font-size:0; line-height:0;">&nbsp;</td>""")
             a(f"""
-                        <td width="190" valign="top" class="col3" style="width:190px; padding:0 0 30px 0;">
-                          <img class="fluid" src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
+                        <td width="31.15%" valign="top" style="width:31.15%; padding:0 0 30px 0;">
+                          <img border="0" src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:100%; max-width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
                           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                             <tr>{text_td(name, 12, 18, 700, WHITE, "16px 0 3px 0")}</tr>
                             <tr>{text_td(org, 12, 18, 400, WHITE, "0")}</tr>
@@ -284,7 +287,7 @@ def build(base):
           <!-- ===== EARLY BIRD, #FADDE3 ===== -->
           <tr>
             <td bgcolor="{PINK}" align="center" style="background-color:{PINK}; padding:20px 0 0 0; font-size:0; line-height:0;">
-              <a href="{REGISTER_URL}" target="_blank"><img class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
+              <a href="{REGISTER_URL}" target="_blank" style="text-decoration:none;"><img border="0" class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
             </td>
           </tr>
           <tr>
@@ -297,7 +300,7 @@ def build(base):
                   {text_td("Early Bird Offer ends on 15 December", 24, 36, 700, RED, "0 10px 20px 10px", cls="h3")}
                 </tr>
                 <tr>
-                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; text-decoration:underline;">events@nasscom.in</a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
+                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; text-decoration:none;"><span style="color:{RED}; text-decoration:underline;">events@nasscom.in</span></a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
                 </tr>
               </table>
             </td>
@@ -314,41 +317,43 @@ def build(base):
                 </tr>""")
 
     def label_td(text, width):
-        return (f'<td width="{width}" align="center" valign="bottom" class="col3" style="width:{width}px; padding:30px 0 10px 0; '
+        return (f'<td width="{width}" align="center" valign="bottom" class="lbl" style="width:{width}; padding:30px 0 10px 0; '
                 f'font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{text}</td>')
 
     def logo_td(logo, width):
+        # The 1px #BDB8B8 frame is drawn into each logo image, since some Outlook versions drop CSS borders on images.
         src, name, url = logo
-        return (f'<td width="{width}" align="center" valign="top" class="col3" style="width:{width}px; padding:0 0 15px 0;">'
-                f'<a href="{url}" target="_blank"><img class="fluid" src="{img("sponsors/" + src, base)}" width="178" height="119" alt="{name}" '
-                f'style="display:block; width:178px; height:auto; border:1px solid #BDB8B8;"></a></td>')
+        return (f'<td width="{width}" align="center" valign="top" style="width:{width}; padding:0 0 15px 0;">'
+                f'<a href="{url}" target="_blank" style="text-decoration:none;"><img border="0" src="{img("sponsors/" + src, base)}" width="178" height="119" alt="{name}" '
+                f'style="display:block; width:100%; max-width:178px; height:auto; border:0;"></a></td>')
 
-    def gap():
-        return '<td width="35" class="gap" style="width:35px; font-size:0; line-height:0;">&nbsp;</td>'
 
-    def row_table(cells):
-        """Centre 1-3 cells of 180px with 35px gaps."""
-        inner = gap().join(cells)
-        n = len(cells)
-        width = n * 180 + (n - 1) * 35
-        return (f'<table role="presentation" align="center" width="{width}" cellpadding="0" cellspacing="0" border="0" class="sp{n}" style="width:{width}px; margin:0 auto;">'
-                f'<tr>{inner}</tr></table>')
+    def row_table(make, items):
+        """1-3 cells laid out on the 3-column grid, centred; fluid so it fits phones without media queries."""
+        n = len(items)
+        c, g = "29.51%", "5.74%"   # 180px cells, 35px gaps of the 610px row
+        gap = f'<td width="{g}" style="width:{g}; font-size:0; line-height:0;">&nbsp;</td>'
+        inner = gap.join(make(x, c) for x in items)
+        side = (100 - n * 29.51 - (n - 1) * 5.74) / 2
+        pad = f'<td width="{side:.2f}%" style="width:{side:.2f}%; font-size:0; line-height:0;">&nbsp;</td>' if n < 3 else ""
+        return (f'<table role="presentation" align="center" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;">'
+                f'<tr>{pad}{inner}{pad}</tr></table>')
 
     for group in SPONSORS:
         if group[0] == "heading":
             _, title, logos = group
             a(f"""
                 <tr>
-                  <td align="center" style="padding:30px 0 10px 0; font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{title}</td>
+                  <td align="center" class="lbl" style="padding:30px 0 10px 0; font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{title}</td>
                 </tr>""")
             for k in range(0, len(logos), 3):
                 a(f"""
-                <tr><td align="center">{row_table([logo_td(l, 180) for l in logos[k:k + 3]])}</td></tr>""")
+                <tr><td align="center">{row_table(logo_td, logos[k:k + 3])}</td></tr>""")
         else:
             _, pairs = group
             a(f"""
-                <tr><td align="center">{row_table([label_td(lbl, 180) for lbl, _ in pairs])}</td></tr>
-                <tr><td align="center">{row_table([logo_td(l, 180) for _, l in pairs])}</td></tr>""")
+                <tr><td align="center">{row_table(label_td, [lbl for lbl, _ in pairs])}</td></tr>
+                <tr><td align="center">{row_table(logo_td, [l for _, l in pairs])}</td></tr>""")
     a(f"""
                 <tr>
                   <td align="center" style="padding:35px 0 50px 0;">
@@ -360,7 +365,8 @@ def build(base):
           </tr>""")
 
     # ===== SPOCs on #FADDE3 =====
-    mail = lambda m: f'<a href="mailto:{m}" style="color:{BLACK}; text-decoration:underline;">{m}</a>'
+    # Underline sits on an inner span in the text colour: Outlook draws its own blue underline on <a>.
+    mail = lambda m: f'<a href="mailto:{m}" style="color:{BLACK}; text-decoration:none;"><span style="color:{BLACK}; text-decoration:underline;">{m}</span></a>'
     a(f"""
           <!-- ===== SPOCs, #FADDE3 ===== -->
           <tr>
@@ -378,8 +384,8 @@ def build(base):
 
     # ===== FOOTER 650x201, #C33531 =====
     icons = "".join(
-        f'<td style="padding:0 {0 if k == len(SOCIAL) - 1 else 12}px 0 0;" valign="middle"><a href="{url}" target="_blank">'
-        f'<img src="{img(src, base)}" width="{size}" height="{size}" alt="{alt}" style="display:block; width:{size}px; height:{size}px; border:0;"></a></td>'
+        f'<td style="padding:0 {0 if k == len(SOCIAL) - 1 else 12}px 0 0;" valign="middle"><a href="{url}" target="_blank" style="text-decoration:none;">'
+        f'<img border="0" src="{img(src, base)}" width="{size}" height="{size}" alt="{alt}" style="display:block; width:{size}px; height:{size}px; border:0;"></a></td>'
         for k, (src, alt, url, size) in enumerate(SOCIAL))
     a(f"""
           <!-- ===== FOOTER 650x201, #C33531 ===== -->
@@ -388,7 +394,7 @@ def build(base):
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td align="center" style="padding:0 0 30px 0; font-size:0; line-height:0;">
-                    <a href="https://nasscom.in/" target="_blank"><img src="{img('nasscom-logo-cream.png', base)}" width="260" height="38" alt="Nasscom" style="display:block; width:260px; height:auto; border:0; color:{CREAM}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
+                    <a href="https://nasscom.in/" target="_blank" style="text-decoration:none;"><img border="0" src="{img('nasscom-logo-cream.png', base)}" width="260" height="38" alt="Nasscom" style="display:block; width:260px; height:auto; border:0; color:{CREAM}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
                   </td>
                 </tr>
                 <tr>
@@ -422,9 +428,11 @@ def build(base):
 <!--[if !mso]><!-->
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 400; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Regular.ttf?v={VERSION}') format('truetype'); }}
-  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 500; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Medium.ttf?v={VERSION}') format('truetype'); }}
-  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 700; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Bold.ttf?v={VERSION}') format('truetype'); }}
+  @font-face {{ font-family: Objektiv Mk1; font-weight: 400; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Regular.ttf?v={VERSION}') format('truetype'); }}
+  @font-face {{ font-family: Objektiv Mk1; font-weight: 500; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Medium.ttf?v={VERSION}') format('truetype'); }}
+  td, a, span, strong {{ font-family: {WEB_FONT} !important; }}
+  .lbl {{ font-family: {WEB_LABEL_FONT} !important; }}
+  @font-face {{ font-family: Objektiv Mk1; font-weight: 700; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Bold.ttf?v={VERSION}') format('truetype'); }}
 </style>
 <!--<![endif]-->
 <style>
@@ -444,12 +452,9 @@ def build(base):
     .h3 {{ font-size: 20px !important; line-height: 30px !important; }}
     .body20 {{ font-size: 17px !important; line-height: 26px !important; }}
     .spoc {{ font-size: 15px !important; line-height: 30px !important; }}
-    .col2 {{ display: block !important; width: 100% !important; margin: 0 0 32px 0 !important; }}
-    .row {{ padding-top: 0 !important; }}
-    .col3 {{ width: 31% !important; }}
-    .gap {{ width: 3.5% !important; }}
-    .sp1, .sp2, .sp3 {{ width: 100% !important; }}
-    .sp1 .col3 {{ width: 31% !important; }}
+    .padh {{ padding-left: 10px !important; padding-right: 10px !important; }}
+    .col2 {{ display: block !important; width: 100% !important; box-sizing: border-box; padding-bottom: 32px !important; }}
+    .lbl {{ font-size: 16px !important; line-height: 22px !important; }}
   }}
 </style>
 </head>
@@ -460,7 +465,7 @@ def build(base):
     <tr>
       <td align="center" style="padding:0;">
         <!--[if mso]><table role="presentation" width="650" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
-        <table role="presentation" class="container" width="650" cellpadding="0" cellspacing="0" border="0" bgcolor="{PINK}" style="width:650px; max-width:650px; background-color:{PINK};">{body}
+        <table role="presentation" class="container" width="650" cellpadding="0" cellspacing="0" border="0" bgcolor="{PINK}" style="width:100%; max-width:650px; background-color:{PINK};">{body}
         </table>
         <!--[if mso]></td></tr></table><![endif]-->
       </td>
