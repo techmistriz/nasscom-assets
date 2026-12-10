@@ -9,6 +9,7 @@ Don't edit index.html by hand.
 """
 import html
 import os
+import re
 import shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -280,7 +281,7 @@ def build(base, baked=True):
                       <tr>""")
         for j, (name, org) in enumerate(row):
             if j:
-                a("""
+                a(f"""
                         <td width="3.27%" bgcolor="{PURPLE}" style="width:3.27%; background-color:{PURPLE}; font-size:0; line-height:0;">&nbsp;</td>""")
             a(f"""
                         <td width="31.15%" valign="top" style="width:31.15%; padding:0 0 30px 0;">
@@ -522,6 +523,8 @@ def main():
     for f_ in ("hero.jpg", "early-bird.jpg"):
         if not os.path.exists(os.path.join(HERE, "images", f_)):
             missing.append(f_)
+    leftover = re.findall(r"\{[A-Z_]+\}", build(STAGING_URL))
+    assert not leftover, f"unformatted placeholders in the HTML: {leftover}"
     print("Staging:", STAGING_URL + "/index.html")
     print("Live:   ", LIVE_URL + "/index.html")
     if missing:
