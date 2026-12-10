@@ -2,7 +2,7 @@
 """Builds the NTLF 2027 emailer (index.html for staging, live/index.html for nasscom.in).
 
 Figma: "Nasscom Website Design_Client" > Emailer > "NTLF Emailer 2_8Dec26" (node 19812-7313), 650 x 6120.
-Sponsor section follows the earlier emailer/ntlf-emailer-6 layout (logo boxes with a grey border).
+Sponsor list from nasscom.in/ntlf; layout follows emailer/ntlf-emailer-6 (logo boxes with a grey border).
 
 Edit the data below and run:  python3 emailer/2026/dec/ntlf2027/build.py
 Don't edit index.html by hand.
@@ -17,8 +17,8 @@ STAGING_URL = "https://nasscom-assets.demoserver.co.in/emailer/2026/dec/ntlf2027
 LIVE_URL = "https://nasscom.in/sites/default/files/uploads/mailers/2026/ntlf2027"
 VERSION = "20261210"  # bump when an image changes, so mail clients don't show a cached copy
 
-REGISTER_URL = "https://www.nasscom.in/ntlf/"
-SITE_URL = "https://www.nasscom.in/ntlf/"
+REGISTER_URL = "https://www.explara.com/e/ntlf2027"
+SITE_URL = "https://nasscom.in/ntlf/"
 
 # ---- Figma tokens -------------------------------------------------------
 PURPLE = "#2C0851"      # dark sections, headings
@@ -69,64 +69,24 @@ SPEAKERS = [
 def L(img, name, url):
     return (img, name, url)
 
-SPONSORS = [
-    ("heading", "State Partner", [L("maharashtra_logo_new.jpg", "Government of Maharashtra", "https://maharashtra.gov.in/")]),
-    ("heading", "Global Engineering Partner", [L("Quest-Global.jpg", "Quest Global", "https://www.questglobal.com/")]),
+SPONSORS = [  # NTLF 2027 sponsors, from https://nasscom.in/ntlf/#sponsors
     ("labels", [
-        ("Technology Transformation Partner", L("Capgemini_Logo.jpg", "Capgemini", "https://www.capgemini.com/in-en/")),
-        ("Enterprise AI Builder Partner", L("cognizant.jpg", "Cognizant", "https://www.cognizant.com/in/en")),
-        ("Intelligence Partner", L("wipro_color_logo.jpg", "Wipro", "https://www.wipro.com/")),
+        ("Enterprise AI Partner", L("exl.jpg", "EXL", "https://www.exlservice.com/")),
+        ("Engineering Intelligence Partner", L("ltts.jpg", "LTTS", "https://www.ltts.com/")),
     ]),
-    ("heading", "Platinum Sponsors", [
-        L("aws_logo.jpg", "AWS", "https://aws.amazon.com/"),
-        L("coforge_n.jpg", "Coforge", "https://www.coforge.com/"),
-        L("financial_times.jpg", "Financial Times", "https://www.ft.com/"),
-        L("hcltech.jpg", "HCLTech", "https://www.hcltech.com/"),
-        L("maitri.jpg", "MAITRI", "https://maitri.maharashtra.gov.in/"),
-        L("midc_logo.jpg", "MIDC", "https://www.midcindia.org/"),
+    ("heading", "Exclusive Partner", [
+        L("cbre.jpg", "CBRE", "https://www.cbre.co.in/"),
+        L("charles-schwab.jpg", "Charles Schwab", "https://www.schwab.com/"),
+        L("cognizant.jpg", "Cognizant", "https://www.cognizant.com/in/en"),
     ]),
-    ("heading", "Gold Sponsors", [
-        L("Acc_Logo.jpg", "Accenture", "https://www.accenture.com/in-en"),
-        L("c5i_logo.jpg", "C5i", "https://www.c5i.ai/"),
-        L("checkmarx_n.jpg", "Checkmarx", "https://checkmarx.com/"),
-        L("ey_logo_new.jpg", "EY", "https://www.ey.com/en_in"),
-        L("fidelity_green.jpg", "Fidelity", "https://jobs.fidelity.com/in"),
-        L("Fractal.jpg", "Fractal", "https://fractal.ai/"),
-        L("incedo-logo.jpg", "Incedo", "https://www.incedoinc.com/"),
-        L("Infosys-n.jpg", "Infosys", "https://www.infosys.com/"),
-        L("leah_logo.jpg", "Leah", "https://leahai.com/"),
-        L("ltm_logo.jpg", "LTIMindtree", "https://www.ltimindtree.com/"),
-        L("microsoft_n.jpg", "Microsoft", "https://www.microsoft.com/en-in"),
-        L("ProHance.jpg", "ProHance", "https://www.prohance.ai/"),
-        L("pwc_logo_new.jpg", "PwC", "https://www.pwc.in/"),
-        L("sap_logo.jpg", "SAP", "https://www.sap.com/india/index.html"),
-        L("tcs_n.jpg", "TCS", "https://www.tcs.com/"),
-        L("tredence_logo.jpg", "Tredence", "https://www.tredence.com/"),
-        L("uber_business.jpg", "Uber for Business", "https://www.uber.com/in/en/business/"),
+    ("heading", "Gold Sponsor", [
+        L("hsbc.jpg", "HSBC", "https://www.hsbc.com/"),
+        L("infosys.jpg", "Infosys", "https://www.infosys.com/"),
+        L("ltm.jpg", "LTM", "https://www.ltm.com/"),
+        L("netapp.jpg", "NetApp", "https://www.netapp.com/"),
     ]),
-    ("heading", "Silver Sponsors", [
-        L("FloCareerlogo.jpg", "FloCareer", "https://flocareer.com/"),
-        L("kpmg_logo.jpg", "KPMG", "https://kpmg.com/in/en.html"),
-        L("kytes_logo.jpg", "Kytes", "https://www.kytes.com/"),
-    ]),
-    ("labels", [
-        ("Skilling Partner", L("future_skills.jpg", "FutureSkills Prime", "https://www.futureskillsprime.in/")),
-        ("Badge &amp; Lanyard Sponsor", L("Mindspace.jpg", "Mindspace REIT", "https://www.mindspaceindia.com/")),
-        ("Speakers&#8217; Lounge Sponsor", L("ProHance.jpg", "ProHance", "https://www.prohance.ai/")),
-    ]),
-    ("labels", [
-        ("Workshop Sponsor", L("Prismforce.jpg", "Prismforce", "https://prismforce.com/")),
-        ("Volunteer Dress Sponsor", L("wissen_technology.jpg", "Wissen Technology", "https://www.wissen.com/")),
-        ("Speakers&#8217; Gift Sponsor", L("acxiom.jpg", "Acxiom Technologies", "https://acxtech.co.in/")),
-    ]),
-    ("labels", [
-        ("Dinner Sponsor", L("slasscom.jpg", "SLASSCOM", "https://slasscom.lk/")),
-        ("Notepad Sponsor", L("adani_airports.jpg", "Adani Airports", "https://www.adani.com/")),
-        ("Mobile App Partner", L("chkdin-n.jpg", "Chkdin", "https://chkdin.com/")),
-    ]),
-    ("labels", [
-        ("Event Engagement Partner", L("premagic.jpg", "Premagic", "https://premagic.com/")),
-        ("Connectivity Partner", L("spherebox_n.jpg", "Spherebox", "https://spherebox.in/")),
+    ("heading", "Badge &amp; Lanyard Sponsor", [
+        L("mindspace.jpg", "Mindspace REIT", "https://www.mindspaceindia.com/"),
     ]),
 ]
 
@@ -517,6 +477,11 @@ def main():
     for _, n in [(None, s[0]) for s in SPEAKERS]:
         if not os.path.exists(os.path.join(HERE, "images", "speakers", slug(n) + ".jpg")):
             missing.append("speakers/" + slug(n) + ".jpg")
+    for g in SPONSORS:
+        logos = g[2] if g[0] == "heading" else [l for _, l in g[1]]
+        for l in logos:
+            if not os.path.exists(os.path.join(HERE, "images", "sponsors", l[0])):
+                missing.append("sponsors/" + l[0])
     for t in TOPICS:
         if not os.path.exists(os.path.join(HERE, "images", "topics", t[0])):
             missing.append("topics/" + t[0])
