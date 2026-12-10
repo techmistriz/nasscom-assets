@@ -43,7 +43,13 @@ hero.save(os.path.join(HERE, "images", "hero-full.jpg"), quality=62, optimize=Tr
 
 btn = Image.open(tmp_btn).convert("RGB")
 print("button", btn.size)
-btn = btn.resize((614, 150), Image.LANCZOS)  # 307x75 at 2x
+btn = btn.resize((614, 150), Image.LANCZOS).convert("RGBA")  # 307x75 at 2x
+# Transparent outside the pill, so dark-mode backgrounds don't show a white box around it.
+from PIL import ImageDraw
+k = 4
+mask = Image.new("L", (614 * k, 150 * k), 0)
+ImageDraw.Draw(mask).rounded_rectangle([0, 0, 614 * k - 1, 150 * k - 1], radius=75 * k, fill=255)
+btn.putalpha(mask.resize((614, 150), Image.LANCZOS))
 btn.save(os.path.join(HERE, "images", "btn-visit.png"), optimize=True)
 for n in ("hero-full.jpg", "btn-visit.png"):
     print(n, os.path.getsize(os.path.join(HERE, "images", n)) // 1024, "KB")
