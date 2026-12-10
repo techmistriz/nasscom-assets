@@ -337,7 +337,7 @@ def build(base):
             _, title, logos = group
             a(f"""
                 <tr>
-                  {text_td(title, 20, 30, 700, BLACK, "30px 0 10px 0")}
+                  <td align="center" style="padding:30px 0 10px 0; font-family:{LABEL_FONT}; font-size:18px; line-height:23px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{title}</td>
                 </tr>""")
             for k in range(0, len(logos), 3):
                 a(f"""
