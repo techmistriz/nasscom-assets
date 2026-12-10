@@ -382,7 +382,7 @@ def build(base):
 
     # ===== FOOTER 650x201, #C33531 =====
     icons = "".join(
-        f'<td style="padding:0 {0 if k == len(SOCIAL) - 1 else 12}px 0 0;" valign="middle"><a href="{url}" target="_blank">'
+        f'<td style="padding:0 {0 if k == len(SOCIAL) - 1 else 12}px 0 0;" valign="middle"><a href="{url}" target="_blank" style="text-decoration:none;">'
         f'<img border="0" src="{img(src, base)}" width="{size}" height="{size}" alt="{alt}" style="display:block; width:{size}px; height:{size}px; border:0;"></a></td>'
         for k, (src, alt, url, size) in enumerate(SOCIAL))
     a(f"""
