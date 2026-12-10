@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FOLDER = "ntlf2027"
 STAGING_URL = "https://nasscom-assets.demoserver.co.in/emailer/2026/dec/ntlf2027"
 LIVE_URL = "https://nasscom.in/sites/default/files/uploads/mailers/2026/ntlf2027"
-VERSION = "2026121003"  # bump when an image changes, so mail clients don't show a cached copy
+VERSION = "2026121005"  # bump when an image changes, so mail clients don't show a cached copy
 
 REGISTER_URL = "https://www.explara.com/e/ntlf2027"
 SITE_URL = "https://nasscom.in/ntlf/"
@@ -309,7 +309,7 @@ def build(base, baked=True):
           <!-- ===== EARLY BIRD, #FADDE3 ===== -->
           <tr>
             <td bgcolor="{PINK}" align="center" style="background-color:{PINK}; padding:20px 0 0 0; font-size:0; line-height:0;">
-              <a href="{REGISTER_URL}" target="_blank" style="text-decoration:none;"><img border="0" class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
+              <a href="{REGISTER_URL}" target="_blank" style="text-decoration:none;"><img border="0" class="fluid" src="{img('early-bird.png', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
             </td>
           </tr>
           <tr>
@@ -319,7 +319,7 @@ def build(base, baked=True):
                   {text_td("Register now to secure our best available rates and join the<br class='dbr'> leaders shaping the future of AI, business, and innovation.", 18, 27, 700, BLACK, "0 0 20px 0")}
                 </tr>
                 <tr>
-                  {text_td("Early Bird Offer ends on 15 December", 24, 36, 700, RED, "0 10px 20px 10px", cls="h3")}
+                  {text_td("Early Bird Offer ends on 1&zwnj;5 Dec&zwnj;ember", 24, 36, 700, RED, "0 10px 20px 10px", cls="h3")}
                 </tr>
                 <tr>
                   {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED}; font-family:{FONT};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; font-family:{FONT}; text-decoration:none;"><span style="color:{RED}; font-family:{FONT}; text-decoration:underline;">events@nasscom.in</span></a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
@@ -520,7 +520,7 @@ def main():
     for t in TOPICS:
         if not os.path.exists(os.path.join(HERE, "images", "topics", t[0])):
             missing.append("topics/" + t[0])
-    for f_ in ("hero.jpg", "early-bird.jpg"):
+    for f_ in ("hero.jpg", "early-bird.png"):
         if not os.path.exists(os.path.join(HERE, "images", f_)):
             missing.append(f_)
     leftover = re.findall(r"\{[A-Z_]+\}", build(STAGING_URL))
