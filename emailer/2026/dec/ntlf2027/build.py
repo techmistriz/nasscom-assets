@@ -298,7 +298,7 @@ def build(base):
                   {text_td("Early Bird Offer ends on 15 December", 24, 36, 700, RED, "0 10px 20px 10px", cls="h3")}
                 </tr>
                 <tr>
-                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; text-decoration:underline;">events@nasscom.in</a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
+                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; text-decoration:none;"><span style="color:{RED}; text-decoration:underline;">events@nasscom.in</span></a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
                 </tr>
               </table>
             </td>
@@ -363,7 +363,8 @@ def build(base):
           </tr>""")
 
     # ===== SPOCs on #FADDE3 =====
-    mail = lambda m: f'<a href="mailto:{m}" style="color:{BLACK}; text-decoration:underline;">{m}</a>'
+    # Underline sits on an inner span in the text colour: Outlook draws its own blue underline on <a>.
+    mail = lambda m: f'<a href="mailto:{m}" style="color:{BLACK}; text-decoration:none;"><span style="color:{BLACK}; text-decoration:underline;">{m}</span></a>'
     a(f"""
           <!-- ===== SPOCs, #FADDE3 ===== -->
           <tr>
