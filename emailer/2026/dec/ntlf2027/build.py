@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FOLDER = "ntlf2027"
 STAGING_URL = "https://nasscom-assets.demoserver.co.in/emailer/2026/dec/ntlf2027"
 LIVE_URL = "https://nasscom.in/sites/default/files/uploads/mailers/2026/ntlf2027"
-VERSION = "2026121004"  # bump when an image changes, so mail clients don't show a cached copy
+VERSION = "2026121005"  # bump when an image changes, so mail clients don't show a cached copy
 
 REGISTER_URL = "https://www.explara.com/e/ntlf2027"
 SITE_URL = "https://nasscom.in/ntlf/"
@@ -309,7 +309,7 @@ def build(base, baked=True):
           <!-- ===== EARLY BIRD, #FADDE3 ===== -->
           <tr>
             <td bgcolor="{PINK}" align="center" style="background-color:{PINK}; padding:20px 0 0 0; font-size:0; line-height:0;">
-              <a href="{REGISTER_URL}" target="_blank" style="text-decoration:none;"><img border="0" class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
+              <a href="{REGISTER_URL}" target="_blank" style="text-decoration:none;"><img border="0" class="fluid" src="{img('early-bird.png', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
             </td>
           </tr>
           <tr>
@@ -520,7 +520,7 @@ def main():
     for t in TOPICS:
         if not os.path.exists(os.path.join(HERE, "images", "topics", t[0])):
             missing.append("topics/" + t[0])
-    for f_ in ("hero.jpg", "early-bird.jpg"):
+    for f_ in ("hero.jpg", "early-bird.png"):
         if not os.path.exists(os.path.join(HERE, "images", f_)):
             missing.append(f_)
     leftover = re.findall(r"\{[A-Z_]+\}", build(STAGING_URL))
