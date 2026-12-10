@@ -155,7 +155,7 @@ def build(base):
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td align="center" style="padding:95px 20px 0 20px; font-size:0; line-height:0;">
-                    <a href="https://nasscom.in/" target="_blank"><img src="{img('nasscom-logo-white.png', base)}" width="285" height="42" alt="Nasscom" style="display:block; width:285px; height:auto; border:0; color:{WHITE}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
+                    <a href="https://nasscom.in/" target="_blank" style="text-decoration:none;"><img border="0" src="{img('nasscom-logo-white.png', base)}" width="285" height="42" alt="Nasscom" style="display:block; width:285px; height:auto; border:0; color:{WHITE}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
                   </td>
                 </tr>
                 <tr>
@@ -216,7 +216,7 @@ def build(base):
                         <td width="50%" valign="top" class="col2" style="width:50%; padding:0 10px {pb} 10px;">
                           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                             <tr>
-                              <td style="padding:0 0 16px 0; font-size:0; line-height:0;"><img class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:100%; max-width:295px; height:auto; border:0;"></td>
+                              <td style="padding:0 0 16px 0; font-size:0; line-height:0;"><img border="0" class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:100%; max-width:295px; height:auto; border:0;"></td>
                             </tr>
                             <tr>
                               {text_td(title, 16, 24, 700, MAGENTA, "0 0 8px 0", align="left")}
@@ -261,7 +261,7 @@ def build(base):
                         <td width="3%" style="width:3%; font-size:0; line-height:0;">&nbsp;</td>""")
             a(f"""
                         <td width="31%" valign="top" style="width:31%; padding:0 0 30px 0;">
-                          <img src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:100%; max-width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
+                          <img border="0" src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:100%; max-width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
                           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                             <tr>{text_td(name, 12, 18, 700, WHITE, "16px 0 3px 0")}</tr>
                             <tr>{text_td(org, 12, 18, 400, WHITE, "0")}</tr>
@@ -285,7 +285,7 @@ def build(base):
           <!-- ===== EARLY BIRD, #FADDE3 ===== -->
           <tr>
             <td bgcolor="{PINK}" align="center" style="background-color:{PINK}; padding:20px 0 0 0; font-size:0; line-height:0;">
-              <a href="{REGISTER_URL}" target="_blank"><img class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
+              <a href="{REGISTER_URL}" target="_blank" style="text-decoration:none;"><img border="0" class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
             </td>
           </tr>
           <tr>
@@ -322,7 +322,7 @@ def build(base):
         # The 1px #BDB8B8 frame is drawn into each logo image, since some Outlook versions drop CSS borders on images.
         src, name, url = logo
         return (f'<td width="{width}" align="center" valign="top" style="width:{width}; padding:0 0 15px 0;">'
-                f'<a href="{url}" target="_blank"><img src="{img("sponsors/" + src, base)}" width="178" height="119" alt="{name}" '
+                f'<a href="{url}" target="_blank" style="text-decoration:none;"><img border="0" src="{img("sponsors/" + src, base)}" width="178" height="119" alt="{name}" '
                 f'style="display:block; width:100%; max-width:178px; height:auto; border:0;"></a></td>')
 
 
@@ -383,7 +383,7 @@ def build(base):
     # ===== FOOTER 650x201, #C33531 =====
     icons = "".join(
         f'<td style="padding:0 {0 if k == len(SOCIAL) - 1 else 12}px 0 0;" valign="middle"><a href="{url}" target="_blank">'
-        f'<img src="{img(src, base)}" width="{size}" height="{size}" alt="{alt}" style="display:block; width:{size}px; height:{size}px; border:0;"></a></td>'
+        f'<img border="0" src="{img(src, base)}" width="{size}" height="{size}" alt="{alt}" style="display:block; width:{size}px; height:{size}px; border:0;"></a></td>'
         for k, (src, alt, url, size) in enumerate(SOCIAL))
     a(f"""
           <!-- ===== FOOTER 650x201, #C33531 ===== -->
@@ -392,7 +392,7 @@ def build(base):
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td align="center" style="padding:0 0 30px 0; font-size:0; line-height:0;">
-                    <a href="https://nasscom.in/" target="_blank"><img src="{img('nasscom-logo-cream.png', base)}" width="260" height="38" alt="Nasscom" style="display:block; width:260px; height:auto; border:0; color:{CREAM}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
+                    <a href="https://nasscom.in/" target="_blank" style="text-decoration:none;"><img border="0" src="{img('nasscom-logo-cream.png', base)}" width="260" height="38" alt="Nasscom" style="display:block; width:260px; height:auto; border:0; color:{CREAM}; font-family:Arial, Helvetica, sans-serif; font-size:24px;"></a>
                   </td>
                 </tr>
                 <tr>
