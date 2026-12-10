@@ -63,6 +63,8 @@ SPEAKERS = [
     ("Mine Dedekoca", "Happy Work Studio"),
     ("Prof. Mohanbir Sawhney", "Northwestern University"),
 ]
+# Shown alphabetically by first name; titles (Dr., Prof.) are ignored when sorting.
+SPEAKERS.sort(key=lambda s: s[0].replace("Dr. ", "").replace("Prof. ", "").lower())
 
 # Sponsors, from emailer/ntlf-emailer-6. ("heading", title, [logos]) puts one title over rows of
 # three logos; ("labels", [(label, logo), ...]) puts its own label over each logo in one row.
@@ -286,16 +288,16 @@ def build(base):
             </td>
           </tr>
           <tr>
-            <td bgcolor="{PINK}" style="background-color:{PINK}; padding:20px 54px 40px 55px;" class="pad">
+            <td bgcolor="{PINK}" style="background-color:{PINK}; padding:20px 44px 40px 45px;" class="pad">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  {text_td("Register now to secure our best available rates and join the leaders shaping the future of AI, business, and innovation.", 18, 27, 700, BLACK, "0 0 20px 0")}
+                  {text_td("Register now to secure our best available rates and join the<br class='dbr'> leaders shaping the future of AI, business, and innovation.", 18, 27, 700, BLACK, "0 0 20px 0")}
                 </tr>
                 <tr>
-                  {text_td("Early Bird Offer ends on 15 December", 24, 36, 700, RED, "0 0 20px 0", cls="h3")}
+                  {text_td("Early Bird Offer ends on 15 December", 24, 36, 700, RED, "0 10px 20px 10px", cls="h3")}
                 </tr>
                 <tr>
-                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; text-decoration:underline;">events@nasscom.in</a></span>', 20, 32, 400, BLACK, "0", cls="body20")}
+                  {text_td(f'Coming as a team, or looking for special pricing for SMEs, startups, women leaders or foreign delegations? <span style="color:{RED};">Write to us at <a href="mailto:events@nasscom.in" style="color:{RED}; text-decoration:underline;">events@nasscom.in</a></span>', 20, 32, 400, BLACK, "0 10px", cls="body20")}
                 </tr>
               </table>
             </td>
@@ -313,7 +315,7 @@ def build(base):
 
     def label_td(text, width):
         return (f'<td width="{width}" align="center" valign="bottom" class="col3" style="width:{width}px; padding:30px 0 10px 0; '
-                f'font-family:{LABEL_FONT}; font-size:18px; line-height:23px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{text}</td>')
+                f'font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{text}</td>')
 
     def logo_td(logo, width):
         src, name, url = logo
@@ -337,7 +339,7 @@ def build(base):
             _, title, logos = group
             a(f"""
                 <tr>
-                  <td align="center" style="padding:30px 0 10px 0; font-family:{LABEL_FONT}; font-size:18px; line-height:23px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{title}</td>
+                  <td align="center" style="padding:30px 0 10px 0; font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{title}</td>
                 </tr>""")
             for k in range(0, len(logos), 3):
                 a(f"""
@@ -419,6 +421,11 @@ def build(base):
 <![endif]-->
 <!--[if !mso]><!-->
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 400; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Regular.ttf?v={VERSION}') format('truetype'); }}
+  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 500; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Medium.ttf?v={VERSION}') format('truetype'); }}
+  @font-face {{ font-family: 'Objektiv Mk1'; font-weight: 700; font-style: normal; src: url('{base}/fonts/ObjektivMk1_Bold.ttf?v={VERSION}') format('truetype'); }}
+</style>
 <!--<![endif]-->
 <style>
   body {{ margin: 0; padding: 0; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }}
@@ -471,6 +478,7 @@ def main():
     if os.path.isdir(live):
         shutil.rmtree(live)
     shutil.copytree(os.path.join(HERE, "images"), os.path.join(live, "images"))
+    shutil.copytree(os.path.join(HERE, "fonts"), os.path.join(live, "fonts"))
     with open(os.path.join(live, "index.html"), "w") as f:
         f.write(build(LIVE_URL))
     missing = []
