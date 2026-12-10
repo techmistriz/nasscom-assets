@@ -197,32 +197,32 @@ def build(base):
     a(f"""
           <!-- ===== A FIRST LOOK AT THE CONVERSATIONS, #FADDE3 ===== -->
           <tr>
-            <td bgcolor="{PINK}" style="background-color:{PINK}; padding:20px 20px 34px 20px;" class="pad">
+            <td bgcolor="{PINK}" style="background-color:{PINK}; padding:20px 10px 34px 10px;" class="padh">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  {text_td("A First Look at<br>the Conversations", 36, 45, 700, PURPLE, "0 0 20px 0", cls="h2")}
+                  {text_td("A First Look at<br>the Conversations", 36, 45, 700, PURPLE, "0 10px 20px 10px", cls="h2")}
                 </tr>""")
     for i in range(0, len(TOPICS), 2):
-        pad_top = "0" if i == 0 else "40px"
+        pad_top = "0" if i == 0 else "20px"
         a(f"""
                 <tr>
-                  <td style="padding:{pad_top} 0 0 0;" class="row">
-                    <!--[if mso]><table role="presentation" width="610" cellpadding="0" cellspacing="0" border="0"><tr><td width="295" valign="top"><![endif]-->""")
+                  <td align="center" style="padding:{pad_top} 0 0 0; font-size:0; line-height:0; text-align:center;" class="row">
+                    <!--[if mso]><table role="presentation" width="630" cellpadding="0" cellspacing="0" border="0"><tr><td width="315" valign="top"><![endif]-->""")
         for j, (src, title, desc) in enumerate(TOPICS[i:i + 2]):
             if j == 1:
                 a("""
-                    <!--[if mso]></td><td width="20" style="font-size:0; line-height:0;">&nbsp;</td><td width="295" valign="top"><![endif]-->""")
+                    <!--[if mso]></td><td width="315" valign="top"><![endif]-->""")
             a(f"""
-                    <div class="col2" style="display:inline-block; width:295px; vertical-align:top;{' margin-left:16px;' if j == 1 else ''}">
+                    <div class="col2" style="display:inline-block; width:100%; max-width:315px; vertical-align:top;">
                       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                         <tr>
-                          <td style="padding:0 0 16px 0; font-size:0; line-height:0;"><img class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:295px; height:auto; border:0;"></td>
+                          <td style="padding:0 10px 16px 10px; font-size:0; line-height:0;"><img class="fluid" src="{img('topics/' + src, base)}" width="295" height="200" alt="" style="display:block; width:100%; max-width:295px; height:auto; border:0;"></td>
                         </tr>
                         <tr>
-                          {text_td(title, 16, 24, 700, MAGENTA, "0 0 8px 0", align="left")}
+                          {text_td(title, 16, 24, 700, MAGENTA, "0 10px 8px 10px", align="left", extra=" text-align:left;")}
                         </tr>
                         <tr>
-                          {text_td(desc, 16, 24, 400, BLACK, "0", align="left")}
+                          {text_td(desc, 16, 24, 400, BLACK, "0 10px 20px 10px", align="left", extra=" text-align:left;")}
                         </tr>
                       </table>
                     </div>""")
@@ -232,7 +232,7 @@ def build(base):
                 </tr>""")
     a(f"""
                 <tr>
-                  {text_td("Across the main stage, parallel stages, CXO roundtables, live debates and demos, and masterclasses.", 20, 30, 700, PURPLE, "20px 0 0 0", cls="body20")}
+                  {text_td("Across the main stage, parallel stages, CXO roundtables, live debates and demos, and masterclasses.", 20, 30, 700, PURPLE, "0 10px", cls="body20")}
                 </tr>
               </table>
             </td>
@@ -257,10 +257,10 @@ def build(base):
         for j, (name, org) in enumerate(row):
             if j:
                 a("""
-                        <td width="20" class="gap" style="width:20px; font-size:0; line-height:0;">&nbsp;</td>""")
+                        <td width="3%" style="width:3%; font-size:0; line-height:0;">&nbsp;</td>""")
             a(f"""
-                        <td width="190" valign="top" class="col3" style="width:190px; padding:0 0 30px 0;">
-                          <img class="fluid" src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
+                        <td width="31%" valign="top" style="width:31%; padding:0 0 30px 0;">
+                          <img src="{img('speakers/' + slug(name) + '.jpg', base)}" width="190" height="190" alt="{html.escape(name)}" style="display:block; width:100%; max-width:190px; height:auto; border:0; border-radius:10px; background-color:#CBD2E0;">
                           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                             <tr>{text_td(name, 12, 18, 700, WHITE, "16px 0 3px 0")}</tr>
                             <tr>{text_td(org, 12, 18, 400, WHITE, "0")}</tr>
@@ -284,7 +284,7 @@ def build(base):
           <!-- ===== EARLY BIRD, #FADDE3 ===== -->
           <tr>
             <td bgcolor="{PINK}" align="center" style="background-color:{PINK}; padding:20px 0 0 0; font-size:0; line-height:0;">
-              <a href="{REGISTER_URL}" target="_blank"><img class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
+              <a href="{REGISTER_URL}" target="_blank"><img class="fluid" src="{img('early-bird.jpg', base)}" width="647" height="240" alt="Early Bird Offer. Open to all forward-thinking leaders. Register now" style="display:block; width:100%; max-width:647px; height:auto; border:0; color:{PURPLE}; font-family:Arial, Helvetica, sans-serif; font-size:24px; font-weight:bold;"></a>
             </td>
           </tr>
           <tr>
@@ -314,25 +314,26 @@ def build(base):
                 </tr>""")
 
     def label_td(text, width):
-        return (f'<td width="{width}" align="center" valign="bottom" class="col3" style="width:{width}px; padding:30px 0 10px 0; '
+        return (f'<td width="{width}" align="center" valign="bottom" style="width:{width}; padding:30px 0 10px 0; '
                 f'font-family:{LABEL_FONT}; font-size:20px; line-height:30px; mso-line-height-rule:exactly; font-weight:500; color:{BLACK};">{text}</td>')
 
     def logo_td(logo, width):
         src, name, url = logo
-        return (f'<td width="{width}" align="center" valign="top" class="col3" style="width:{width}px; padding:0 0 15px 0;">'
-                f'<a href="{url}" target="_blank"><img class="fluid" src="{img("sponsors/" + src, base)}" width="178" height="119" alt="{name}" '
-                f'style="display:block; width:178px; height:auto; border:1px solid #BDB8B8;"></a></td>')
+        return (f'<td width="{width}" align="center" valign="top" style="width:{width}; padding:0 0 15px 0;">'
+                f'<a href="{url}" target="_blank"><img src="{img("sponsors/" + src, base)}" width="178" height="119" alt="{name}" '
+                f'style="display:block; width:100%; max-width:178px; height:auto; border:1px solid #BDB8B8; box-sizing:border-box;"></a></td>')
 
-    def gap():
-        return '<td width="35" class="gap" style="width:35px; font-size:0; line-height:0;">&nbsp;</td>'
 
-    def row_table(cells):
-        """Centre 1-3 cells of 180px with 35px gaps."""
-        inner = gap().join(cells)
-        n = len(cells)
-        width = n * 180 + (n - 1) * 35
-        return (f'<table role="presentation" align="center" width="{width}" cellpadding="0" cellspacing="0" border="0" class="sp{n}" style="width:{width}px; margin:0 auto;">'
-                f'<tr>{inner}</tr></table>')
+    def row_table(make, items):
+        """1-3 cells laid out on the 3-column grid, centred; fluid so it fits phones without media queries."""
+        n = len(items)
+        c, g = "29.5%", "5.75%"   # 180px cells, 35px gaps of the 610px row
+        gap = f'<td width="{g}" style="width:{g}; font-size:0; line-height:0;">&nbsp;</td>'
+        inner = gap.join(make(x, c) for x in items)
+        side = (100 - n * 29.5 - (n - 1) * 5.75) / 2
+        pad = f'<td width="{side:.2f}%" style="width:{side:.2f}%; font-size:0; line-height:0;">&nbsp;</td>' if n < 3 else ""
+        return (f'<table role="presentation" align="center" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;">'
+                f'<tr>{pad}{inner}{pad}</tr></table>')
 
     for group in SPONSORS:
         if group[0] == "heading":
@@ -343,12 +344,12 @@ def build(base):
                 </tr>""")
             for k in range(0, len(logos), 3):
                 a(f"""
-                <tr><td align="center">{row_table([logo_td(l, 180) for l in logos[k:k + 3]])}</td></tr>""")
+                <tr><td align="center">{row_table(logo_td, logos[k:k + 3])}</td></tr>""")
         else:
             _, pairs = group
             a(f"""
-                <tr><td align="center">{row_table([label_td(lbl, 180) for lbl, _ in pairs])}</td></tr>
-                <tr><td align="center">{row_table([logo_td(l, 180) for _, l in pairs])}</td></tr>""")
+                <tr><td align="center">{row_table(label_td, [lbl for lbl, _ in pairs])}</td></tr>
+                <tr><td align="center">{row_table(logo_td, [l for _, l in pairs])}</td></tr>""")
     a(f"""
                 <tr>
                   <td align="center" style="padding:35px 0 50px 0;">
@@ -444,12 +445,9 @@ def build(base):
     .h3 {{ font-size: 20px !important; line-height: 30px !important; }}
     .body20 {{ font-size: 17px !important; line-height: 26px !important; }}
     .spoc {{ font-size: 15px !important; line-height: 30px !important; }}
-    .col2 {{ display: block !important; width: 100% !important; margin: 0 0 32px 0 !important; }}
+    .padh {{ padding-left: 10px !important; padding-right: 10px !important; }}
+    .col2 {{ display: block !important; max-width: 100% !important; }}
     .row {{ padding-top: 0 !important; }}
-    .col3 {{ width: 31% !important; }}
-    .gap {{ width: 3.5% !important; }}
-    .sp1, .sp2, .sp3 {{ width: 100% !important; }}
-    .sp1 .col3 {{ width: 31% !important; }}
   }}
 </style>
 </head>
@@ -460,7 +458,7 @@ def build(base):
     <tr>
       <td align="center" style="padding:0;">
         <!--[if mso]><table role="presentation" width="650" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
-        <table role="presentation" class="container" width="650" cellpadding="0" cellspacing="0" border="0" bgcolor="{PINK}" style="width:650px; max-width:650px; background-color:{PINK};">{body}
+        <table role="presentation" class="container" width="650" cellpadding="0" cellspacing="0" border="0" bgcolor="{PINK}" style="width:100%; max-width:650px; background-color:{PINK};">{body}
         </table>
         <!--[if mso]></td></tr></table><![endif]-->
       </td>
