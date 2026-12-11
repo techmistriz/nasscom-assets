@@ -50,13 +50,13 @@ Each build also writes a `live/` folder next to `index.html`. It holds the same 
 | | Staging (`index.html`) | Live (`live/index.html`) |
 |---|---|---|
 | Shared images | `https://nasscom-assets.demoserver.co.in/emailer/assets/anniversary/` | `https://nasscom.in/sites/default/files/uploads/mailers/assets/anniversary/` |
-| This emailer's images | `https://nasscom-assets.demoserver.co.in/emailer/<year>/<mon>/<folder>/images/` | `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<folder>/images/` |
+| This emailer's images | `https://nasscom-assets.demoserver.co.in/emailer/<year>/<mon>/<folder>/images/` | `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<mon>/<folder>/images/` |
 
 To go live:
 
 1. **Once only:** upload `nasscom-logo-red.png`, `nasscom-logo-white.png` and the four `icon-*.png` files from `emailer/assets/anniversary/` by FTP to `.../uploads/mailers/assets/anniversary/`. The `header-*.jpg` backgrounds don't need uploading, because they're already drawn into each emailer's header.
-2. **Per emailer:** upload the contents of `live/` (`index.html` and `images/header.jpg`) to `.../uploads/mailers/<year>/<folder>/`, for example `.../uploads/mailers/2026/5year-milestone-raghukumar/`.
-3. Open `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<folder>/index.html` and check that every image loads before sending.
+2. **Per emailer:** upload the contents of `live/` (`index.html` and `images/header.jpg`) to `.../uploads/mailers/<year>/<mon>/<folder>/`, for example `.../uploads/mailers/2026/dec/5year-milestone-sujeet-pal/`.
+3. Open `https://nasscom.in/sites/default/files/uploads/mailers/<year>/<mon>/<folder>/index.html` and check that every image loads before sending.
 
 The base URLs are `LIVE_BASE` / `LIVE_ASSETS_URL` at the top of `build.py`.
 

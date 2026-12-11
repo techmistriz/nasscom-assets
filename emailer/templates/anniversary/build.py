@@ -233,7 +233,7 @@ def main():
 
     notes = []
     page_url = f"{STAGING}/emailer/{rel}"
-    live_url = f"{LIVE_BASE}/{date.year}/{slug}"
+    live_url = f"{LIVE_BASE}/{rel}"   # same <year>/<mon>/<folder> path as the repo
     tokens = {
         "{{NAME}}": esc(meta["name"]),
         "{{YEARS}}": esc(meta["years"]),
