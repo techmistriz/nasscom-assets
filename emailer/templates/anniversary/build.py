@@ -96,6 +96,11 @@ def square_photo(src):
     return im.crop((left, top, left + side, top + side))
 
 
+# Colour tints from Figma, layered under the 30% black overlay.
+# Header 4 (fireworks): rgba(201, 55, 51, 0.4), from frame "Milestone_Aug24", node 5163-5.
+HEADER_TINTS = {4: ((201, 55, 51), 0.4)}
+
+
 def render_header(header_no, photo_src, name, years, dest):
     """Draw the whole 650x625 header (at 2x) exactly as in Figma node 6366-553.
 
@@ -107,6 +112,13 @@ def render_header(header_no, photo_src, name, years, dest):
     S = 2                                         # retina scale
     W, H = 650 * S, 625 * S
     bg = Image.open(ASSETS_DIR / f"header-{header_no}.jpg").convert("RGB").resize((W, H), Image.LANCZOS)
+    if header_no in HEADER_TINTS:
+        # Figma stacks: image, then the tint, then 30% black. The asset already has
+        # the 30% black baked in (asset = 0.7 * image), so
+        # result = 0.7 * ((1 - a) * image + a * tint) = (1 - a) * asset + 0.7 * a * tint
+        (r, g, b), a = HEADER_TINTS[header_no]
+        tint = Image.new("RGB", (W, H), (round(0.7 * r), round(0.7 * g), round(0.7 * b)))
+        bg = Image.blend(bg, tint, a)
     canvas = bg.convert("RGBA")
 
     # photo + ring, 296px overall
