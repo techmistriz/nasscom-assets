@@ -226,7 +226,7 @@ def main():
         "{{NAME}}": esc(meta["name"]),
         "{{YEARS}}": esc(meta["years"]),
         "{{TAGLINE}}": esc(meta.get("tagline") or DEFAULT_TAGLINE),
-        "{{PREHEADER}}": esc(meta.get("preheader") or f'Celebrating {meta["name"]}’s {meta["years"]} years at nasscom'),
+        "{{PREHEADER}}": esc(meta.get("preheader") or f'Celebrating {meta["name"]}’s {meta["years"]} years at Nasscom'),
         "{{HEADER_IMG}}": f"{page_url}/images/header.jpg?v={datetime.datetime.now():%Y%m%d%H%M}",
         "{{HEADER_COLOR}}": HEADER_COLORS[header],
         "{{ASSETS}}": ASSETS_URL,

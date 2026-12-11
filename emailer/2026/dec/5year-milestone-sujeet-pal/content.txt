@@ -1,0 +1,69 @@
+# Content for the anniversary emailer. Format: see emailer/templates/anniversary/README.md
+name: Sujeet Pal
+years: 5
+photo: images/sujeet-pal.jpg
+header: auto
+folder: 5year-milestone-sujeet-pal
+date: 2026-12-11
+tagline: A heartfelt thank you for all you do
+preheader: Celebrating Sujeet Pal’s 5 years at Nasscom
+
+---
+Sujeet has been an outstanding part of the Nasscom team over the past five years. He has managed partner operations with exceptional dedication, commitment and professionalism. From coordinating with partners end to end managing multiple requirements and ensuring timely closures, he has consistently gone above and beyond to make things happen. His ability to manage complex tasks while ensuring smooth operations is truly commendable.
+
+What makes Sujeet stand out is his incredible diligence, sincerity and sense of ownership. He is one of those people you can always count on. He takes complete responsibility for his work, follows through on every commitment and never hesitates to go the extra mile. His attention to detail, patience in handling challenges and ability to keep things moving make him an invaluable member of the team.
+
+Having worked with him, I have always appreciated his dependability and the quiet determination with which he gets things done. Five years of consistent hard work, dedication and meaningful contribution speak volumes about his professionalism. It has genuinely been a pleasure working with Sujeet, and I wish him every success in all that lies ahead.
+
+- Sheeba Thomas
+
+---
+Sujeet is a fantastic person to work with. His attention to details with respect to finance is excellent. Really appreciate his ownership in ensuring submission of documents to compliance and follow up with finance to timely payment against the invoices.
+
+Congrats on reaching the Milestone and wishing Sujeet continued success.
+
+- Priya Madhavan
+
+---
+Five years, so many experiences, lessons and memories along the way! It’s been lovely seeing your journey and all that you’ve achieved over the years. Every milestone has its own story, and I hope you feel proud of how far you’ve come. Truly glad our paths crossed at work, and it’s been a pleasure sharing this journey as colleagues and a wonderful friend. Wishing you many more milestones, growth and success ahead. Congratulations! 😊
+
+- Kriti Gupta
+
+---
+Sujeet is one of the most trustworthy, thoughtful, and mature colleagues I have had the privilege of working with. His attention to detail, sincerity, and dedication to his work are qualities I truly admire and learn from every day.
+
+Congratulations, Sujeet, on completing 5 wonderful years at Nasscom! Wishing you continued success, happiness, and good fortune in everything you do. May you continue to achieve great milestones ahead!
+
+- Harshita Saraswat
+
+---
+Five years is a remarkable milestone, and you have earned every bit of recognition that comes with it. Your consistent support, sound legal guidance, and calm approach have contributed immensely to the team's success. Above all, your humility and good nature make you someone everyone enjoys working with. Congratulations on this achievement, and here's to many more successful years ahead!
+
+- Kamran Ashraf
+
+---
+Congratulations, Sujeet, on successfully completing 5 wonderful years! Wishing you many more milestones and achievements ahead!
+
+- Chantal Tapp
+
+---
+Congratulations on this incredible milestone of 5 years with Nasscom! It has truly been a pleasure working alongside you. Your willingness to help and your positive attitude make you an invaluable part of the team. Wishing you continued success as you embrace new challenges and strive for greater heights!
+
+- Namrata Kapur
+
+---
+Dear Sujeet, Congratulations on completing 5 years with Nasscom! Your dedication, hard work and positive spirit have made a real difference to the team. Thank you for everything you bring to the workplace every day. Here's to many more years of success together!
+
+- Abhinav Mishra
+
+---
+Congratulations on completing 5 wonderful years! Your dedication, positive attitude, and willingness to always support the team make you a great colleague to work with. Wishing you many more years of success, exciting opportunities, and great achievements ahead. Keep growing and keep shining!
+
+- Nishu Kaushik
+
+---
+Congratulations Sujeet for achieving this milestone.
+
+It has been wonderful working with you! Your contribution and commitment to work is commendable. Here is wishing you the best in your continued journey of new challenges, striving for excellence and success.
+
+- Nasscom Team
