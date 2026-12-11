@@ -57,7 +57,7 @@ SPEAKERS = [
     ("Mohit Joshi", "Tech Mahindra"),
     ("Dheeraj Pandey", "DevRev"),
     ("Richard Jardim", "CIBC"),
-    ("Guy Peri", "McCormick"),
+    ("Guy Peri", "McCormick &amp; Co."),
     ("Dr. Florian Schattenmann", "Cargill"),
     ("Tom Corridon", "Bridgestone Americas"),
     ("Brian Hopkins", "Forrester"),
@@ -65,7 +65,7 @@ SPEAKERS = [
     ("Prof. Pranam Chatterjee", "University of Pennsylvania"),
     ("Robert Grigg", "Idox"),
     ("Mine Dedekoca", "Happy Work Studio"),
-    ("Prof. Mohanbir Sawhney", "Northwestern University"),
+    ("Prof. Mohanbir Sawhney", "Kellogg School of Management"),
 ]
 # Shown alphabetically by first name; titles (Dr., Prof.) are ignored when sorting.
 SPEAKERS.sort(key=lambda s: s[0].replace("Dr. ", "").replace("Prof. ", "").lower())
