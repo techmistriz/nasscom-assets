@@ -39,11 +39,12 @@ for i, (top, bottom) in enumerate(zip(CUTS, CUTS[1:]), 1):
 
 def html(base):
     cells = []
+    # No height attribute: Outlook iOS keeps it while width shrinks, stretching slices.
     for fn, h, alt, link in rows:
-        img = ('<img src="%s%s" width="%d" height="%d" alt="%s" border="0" '
+        img = ('<img src="%s%s" width="%d" alt="%s" border="0" '
                'style="display:block;width:100%%;max-width:%dpx;height:auto;border:0;outline:none;'
                'text-decoration:none;font-family:Arial,sans-serif;font-size:16px;color:#7a0a1c;">'
-               % (base, fn, WIDTH, h, alt.replace('"', "&quot;"), WIDTH))
+               % (base, fn, WIDTH, alt.replace('"', "&quot;"), WIDTH))
         if link:
             img = '<a href="%s" target="_blank" style="display:block;">%s</a>' % (LINK, img)
         cells.append('<tr><td align="center" style="padding:0;font-size:0;line-height:0;">%s</td></tr>' % img)
