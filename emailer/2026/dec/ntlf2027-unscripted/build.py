@@ -16,7 +16,7 @@ import shutil
 HERE = os.path.dirname(os.path.abspath(__file__))
 STAGING_URL = "https://nasscom-assets.demoserver.co.in/emailer/2026/dec/ntlf2027-unscripted"
 LIVE_URL = "https://nasscom.in/sites/default/files/uploads/mailers/2026/ntlf2027-unscripted"
-VERSION = "2026122203"  # bump when an image changes, so mail clients don't show a cached copy
+VERSION = "2026122204"  # bump when an image changes, so mail clients don't show a cached copy
 
 REGISTER_URL = "https://www.explara.com/e/ntlf2027"
 SITE_URL = "https://nasscom.in/ntlf/"
@@ -270,11 +270,11 @@ def build(base):
             </td>
           </tr>""")
 
-    # ===== SPONSORS on #FADDE3 =====
+    # ===== SPONSORS on white =====
     a(f"""
-          <!-- ===== SPONSORS, #FADDE3 (logo boxes as in ntlf2027) ===== -->
+          <!-- ===== SPONSORS, white (Shivam: always white; Figma shows pink with a red divider below) ===== -->
           <tr>
-            <td bgcolor="{PINK}" style="background-color:{PINK}; padding:40px 20px 0 20px;" class="pad">
+            <td bgcolor="{WHITE}" style="background-color:{WHITE}; padding:40px 20px 0 20px;" class="pad">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   {text_td("Our Sponsors", 36, 45, 700, PURPLE, "0", cls="h2")}
@@ -323,9 +323,6 @@ def build(base):
                   <td align="center" style="padding:25px 0 50px 0;">
                     {button_img("btn-visit.png", "VISIT NTLF 2027", SITE_URL, 307, RED)}
                   </td>
-                </tr>
-                <tr>
-                  <td height="2" bgcolor="{RED}" style="height:2px; background-color:{RED}; font-size:0; line-height:2px; mso-line-height-rule:exactly;">&nbsp;</td>
                 </tr>
               </table>
             </td>

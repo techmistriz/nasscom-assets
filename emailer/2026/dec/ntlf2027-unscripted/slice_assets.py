@@ -17,8 +17,8 @@ PHOTOS = {  # name: (left, top) in Figma px, each 295 x 200
 BUTTONS = {  # name: (left, top, width) in Figma px, each 75 high
     "btn-register-for-ntlf": (163.5, 2032, 324),
     "btn-register-now": (163.5, 4030.5, 324),
-    "btn-visit": (172, 4935, 307),
 }
+VISIT = (172, 4935, 307, 75)  # outline button; the pink inside is made transparent
 FOOTER = {  # name: (left, top, width, height, colour) in Figma px, on the red footer
     "nasscom-logo-cream": (195, 5419.6, 260, 38, (239, 235, 226)),
     "prime_twitter": (211.5, 5534, 29, 29, (255, 255, 255)),
@@ -56,6 +56,10 @@ def main():
         ImageDraw.Draw(mask).rounded_rectangle([0, 0, b.width * k - 1, b.height * k - 1], radius=75 * k, fill=255)
         b.putalpha(mask.resize(b.size, Image.LANCZOS))
         save(b, f"{name}.png")
+    g = crop(im, *VISIT).getchannel("G")  # red outline (53) on pink (221)
+    out = Image.new("RGBA", g.size, RED)
+    out.putalpha(g.point([max(0, min(255, round((221 - v) * 255 / (221 - RED[1])))) for v in range(256)]))
+    save(out, "btn-visit.png")
     for name, (x, y, w, h, color) in FOOTER.items():
         # Green runs from the red background to the icon colour, so it gives the transparency.
         g = crop(im, x, y, w, h).getchannel("G")
