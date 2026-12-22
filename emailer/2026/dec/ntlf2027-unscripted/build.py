@@ -3,7 +3,7 @@
 
 Figma: "Nasscom Website Design_Client" > Emailer > "NTLF Emailer 3-Updated_22Dec26" (node 19985-3040), 650 x 5589.
 The hero, the session photos and the three buttons are cut from the 2x Figma export by slice_assets.py.
-Speakers and sponsors are the ones used in emailer/2026/dec/ntlf2027 (Figma has placeholders there).
+Speakers are the ones used in emailer/2026/dec/ntlf2027; sponsors are from Shivam's list (Figma has placeholders there).
 
 Edit the data below and run:  python3 emailer/2026/dec/ntlf2027-unscripted/build.py
 Don't edit index.html by hand.
@@ -16,7 +16,7 @@ import shutil
 HERE = os.path.dirname(os.path.abspath(__file__))
 STAGING_URL = "https://nasscom-assets.demoserver.co.in/emailer/2026/dec/ntlf2027-unscripted"
 LIVE_URL = "https://nasscom.in/sites/default/files/uploads/mailers/2026/ntlf2027-unscripted"
-VERSION = "2026122201"  # bump when an image changes, so mail clients don't show a cached copy
+VERSION = "2026122203"  # bump when an image changes, so mail clients don't show a cached copy
 
 REGISTER_URL = "https://www.explara.com/e/ntlf2027"
 SITE_URL = "https://nasscom.in/ntlf/"
@@ -72,24 +72,35 @@ SPEAKERS.sort(key=lambda s: s[0].replace("Dr. ", "").replace("Prof. ", "").lower
 def L(img, name, url):
     return (img, name, url)
 
-SPONSORS = [  # NTLF 2027 sponsors, from https://nasscom.in/ntlf/#sponsors
+SPONSORS = [  # Shivam's list of 22 Dec 2026: one ("labels", ...) entry is one row
     ("labels", [
         ("Enterprise AI Partner", L("exl.jpg", "EXL", "https://www.exlservice.com/")),
         ("Engineering Intelligence Partner", L("ltts.jpg", "LTTS", "https://www.ltts.com/")),
     ]),
-    ("heading", "Exclusive Partner", [
-        L("cbre.jpg", "CBRE", "https://www.cbre.co.in/"),
-        L("charles-schwab.jpg", "Charles Schwab", "https://www.schwab.com/"),
-        L("cognizant.jpg", "Cognizant", "https://www.cognizant.com/in/en"),
+    ("labels", [
+        ("Exclusive Partner", L("capgemini.jpg", "Capgemini", "https://www.capgemini.com/in-en/")),
+        ("Real Estate Partner", L("cbre.jpg", "CBRE", "https://www.cbre.co.in/")),
+        ("Exclusive Partner", L("charles-schwab.jpg", "Charles Schwab", "https://www.schwab.com/")),
     ]),
-    ("heading", "Gold Sponsor", [
+    ("labels", [
+        ("Exclusive Partner", L("cognizant.jpg", "Cognizant", "https://www.cognizant.com/in/en")),
+    ]),
+    ("heading", "Gold Sponsors", [
+        L("accenture.jpg", "Accenture", "https://www.accenture.com/in-en"),
+        L("arise.jpg", "Arise", "https://www.arise.com/"),
+        L("ey.jpg", "EY", "https://www.ey.com/en_in"),
         L("hsbc.jpg", "HSBC", "https://www.hsbc.com/"),
         L("infosys.jpg", "Infosys", "https://www.infosys.com/"),
         L("ltm.jpg", "LTM", "https://www.ltm.com/"),
         L("netapp.jpg", "NetApp", "https://www.netapp.com/"),
     ]),
-    ("heading", "Badge &amp; Lanyard Sponsor", [
-        L("mindspace.jpg", "Mindspace REIT", "https://www.mindspaceindia.com/"),
+    ("heading", "Silver Sponsors", [
+        L("c5i.jpg", "C5i", "https://www.c5i.ai/"),
+        L("hgs.jpg", "HGS", "https://hgs.cx/"),
+    ]),
+    ("labels", [
+        ("Badge &amp; Lanyard Sponsor", L("mindspace.jpg", "Mindspace REIT", "https://www.mindspaceindia.com/")),
+        ("Roundtable Sponsor", L("procomer.jpg", "PROCOMER", "https://procomer.com/")),
     ]),
 ]
 
