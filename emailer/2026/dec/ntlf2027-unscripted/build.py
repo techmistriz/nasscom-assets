@@ -16,7 +16,7 @@ import shutil
 HERE = os.path.dirname(os.path.abspath(__file__))
 STAGING_URL = "https://nasscom-assets.demoserver.co.in/emailer/2026/dec/ntlf2027-unscripted"
 LIVE_URL = "https://nasscom.in/sites/default/files/uploads/mailers/2026/ntlf2027-unscripted"
-VERSION = "2026122204"  # bump when an image changes, so mail clients don't show a cached copy
+VERSION = "2026122301"  # bump when an image changes, so mail clients don't show a cached copy
 
 REGISTER_URL = "https://www.explara.com/e/ntlf2027"
 SITE_URL = "https://nasscom.in/ntlf/"
@@ -72,7 +72,7 @@ SPEAKERS.sort(key=lambda s: s[0].replace("Dr. ", "").replace("Prof. ", "").lower
 def L(img, name, url):
     return (img, name, url)
 
-SPONSORS = [  # Shivam's list of 22 Dec 2026: one ("labels", ...) entry is one row
+SPONSORS = [  # Shivam's list of 23 Dec 2026: one ("labels", ...) entry is one row
     ("labels", [
         ("Enterprise AI Partner", L("exl.jpg", "EXL", "https://www.exlservice.com/")),
         ("Engineering Intelligence Partner", L("ltts.jpg", "LTTS", "https://www.ltts.com/")),
@@ -84,6 +84,9 @@ SPONSORS = [  # Shivam's list of 22 Dec 2026: one ("labels", ...) entry is one r
     ]),
     ("labels", [
         ("Exclusive Partner", L("cognizant.jpg", "Cognizant", "https://www.cognizant.com/in/en")),
+    ]),
+    ("heading", "Platinum Sponsor", [
+        L("hcltech.jpg", "HCLTech", "https://www.hcltech.com/"),
     ]),
     ("heading", "Gold Sponsors", [
         L("accenture.jpg", "Accenture", "https://www.accenture.com/in-en"),
@@ -100,6 +103,7 @@ SPONSORS = [  # Shivam's list of 22 Dec 2026: one ("labels", ...) entry is one r
     ]),
     ("labels", [
         ("Badge &amp; Lanyard Sponsor", L("mindspace.jpg", "Mindspace REIT", "https://www.mindspaceindia.com/")),
+        ("Day 0 Dinner Sponsor - 23rd Feb", L("coursera.jpg", "Udemy Business from Coursera", "https://www.coursera.org/")),
         ("Roundtable Sponsor", L("procomer.jpg", "PROCOMER", "https://procomer.com/")),
     ]),
 ]
