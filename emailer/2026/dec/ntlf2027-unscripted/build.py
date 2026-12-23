@@ -103,7 +103,7 @@ SPONSORS = [  # Shivam's list of 23 Dec 2026: one ("labels", ...) entry is one r
     ]),
     ("labels", [
         ("Badge &amp; Lanyard Sponsor", L("mindspace.jpg", "Mindspace REIT", "https://www.mindspaceindia.com/")),
-        ("Day 0 Dinner Sponsor - 23rd Feb", L("coursera.jpg", "Udemy Business from Coursera", "https://www.coursera.org/")),
+        ("Day 0 Dinner Sponsor", L("coursera.jpg", "Udemy Business from Coursera", "https://www.coursera.org/")),
         ("Roundtable Sponsor", L("procomer.jpg", "PROCOMER", "https://procomer.com/")),
     ]),
 ]
