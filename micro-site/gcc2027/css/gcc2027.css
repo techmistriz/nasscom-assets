@@ -367,31 +367,49 @@ strong { font-weight: 700; }
   }
 
   .menu-button { display: none; }
+  .site-nav, .site-nav > ul { height: 100%; }
   .site-nav > ul { display: flex; align-items: center; }
   .site-nav > ul > li + li { margin-left: 2.5rem; }
   .site-nav a, .site-nav span { font-size: max(0.8125rem, 10.5px); line-height: 1.5; }
   .site-nav > ul > li > a { transition: opacity 0.3s; }
-  .site-nav > ul > li > a:hover { opacity: 0.75; }
-  .has-dropdown { position: relative; }
+  .site-nav > ul > li:not(.has-dropdown) > a:hover { opacity: 0.75; }
+
+  /* Chapters dropdown, same design as gcc-regional-summit: the tab turns dark
+     red at full bar height, with a square white panel of the same width below */
+  .site-nav > ul > .has-dropdown { position: relative; height: 100%; margin-inline: 1.25rem -1.25rem; }
+  .has-dropdown > a { height: 100%; padding: 0 1.25rem; }
+  .has-dropdown:hover > a, .has-dropdown:focus-within > a { background: var(--dark-red); }
   .has-dropdown > a img { width: 1.5rem; height: 1.5rem; transition: transform 0.3s; }
-  .has-dropdown:hover > a img { transform: rotate(180deg); }
+  .has-dropdown:hover > a img, .has-dropdown:focus-within > a img { transform: rotate(180deg); }
 
   .dropdown {
     position: absolute;
     top: 100%;
-    left: -1.5rem;
-    padding: 0.75rem 0.75rem 0.75rem 1.5rem;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding-bottom: 30px;
     background: #fff;
-    border-radius: 0.375rem;
-    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.18);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     color: var(--red);
-    visibility: hidden;
-    opacity: 0;
   }
 
-  .has-dropdown:hover .dropdown, .has-dropdown:focus-within .dropdown { visibility: visible; opacity: 1; transition: opacity 0.2s; }
-  .dropdown a, .dropdown span { display: block; padding: 0.5rem 0; white-space: nowrap; }
-  .dropdown a:hover { color: var(--dark-red); }
+  .has-dropdown:hover .dropdown, .has-dropdown:focus-within .dropdown { display: flex; }
+
+  .dropdown a, .dropdown span {
+    padding: 30px 0 5px;
+    border-bottom: 2px solid transparent;
+    font-size: max(0.875rem, 14px);
+    font-weight: 500;
+    line-height: 1;
+    text-transform: none;
+    white-space: nowrap;
+  }
+
+  .dropdown li + li { margin-top: -2px; }
+  .dropdown a:hover { border-color: #c93733; }
   .dropdown span { opacity: 0.45; }
 
   .site-nav__external { padding-left: 2.5rem; background: linear-gradient(#fff, #fff) left / 0.125rem 100% no-repeat; }
