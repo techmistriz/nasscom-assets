@@ -375,12 +375,13 @@ strong { font-weight: 700; }
   .site-nav > ul > li:not(.has-dropdown) > a:hover { opacity: 0.75; }
 
   /* Chapters dropdown, same design as gcc-regional-summit: the tab turns dark
-     red at full bar height, with a square white panel of the same width below */
+     red at full bar height (only while the pointer is on the tab itself), with a square white panel of the same width below */
   .site-nav > ul > .has-dropdown { position: relative; height: 100%; margin-inline: 1.25rem -1.25rem; }
   .has-dropdown > a { height: 100%; padding: 0 1.25rem; }
-  .has-dropdown:hover > a, .has-dropdown:focus-within > a { background: var(--dark-red); }
+  .has-dropdown > a:hover, .has-dropdown > a:focus-visible { background: var(--dark-red); }
   .has-dropdown > a img { width: 1.5rem; height: 1.5rem; transition: transform 0.3s; }
-  .has-dropdown:hover > a img, .has-dropdown:focus-within > a img { transform: rotate(180deg); }
+  .has-dropdown:hover > a img { transform: rotate(180deg); }
+  .has-dropdown:focus-within > a img { transform: rotate(180deg); }
 
   .dropdown {
     position: absolute;
@@ -396,7 +397,8 @@ strong { font-weight: 700; }
     color: var(--red);
   }
 
-  .has-dropdown:hover .dropdown, .has-dropdown:focus-within .dropdown { display: flex; }
+  .has-dropdown:hover .dropdown { display: flex; }
+  .has-dropdown:focus-within .dropdown { display: flex; }
 
   .dropdown a, .dropdown span {
     padding: 30px 0 5px;
