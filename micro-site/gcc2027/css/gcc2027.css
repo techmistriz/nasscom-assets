@@ -123,6 +123,9 @@ strong { font-weight: 700; }
   /* Full-screen menu, same design as sme-inspire-awards: centred links,
      Chapters opens on tap, a line above the last link */
   .menu-button { position: relative; z-index: 2; }
+
+  /* Opening the menu hides the scrollbar; this keeps the icon where it was */
+  .is-open .menu-button { right: var(--scrollbar, 0px); }
   .is-open .menu-button span { height: 1px; }
   .is-open .menu-button span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
   .is-open .menu-button span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }

@@ -10,6 +10,9 @@
     chapters.classList.toggle('is-expanded', open);
   }
   function setMenu(open) {
+    if (open) {
+      header.style.setProperty('--scrollbar', window.innerWidth - document.documentElement.clientWidth + 'px');
+    }
     header.classList.toggle('is-open', open);
     document.documentElement.classList.toggle('menu-open', open);
     menuButton.setAttribute('aria-expanded', open);
