@@ -14,7 +14,11 @@
     setMenu(!header.classList.contains('is-open'));
   });
   document.getElementById('site-nav').addEventListener('click', function (e) {
-    if (e.target.closest('a')) setMenu(false);
+    var link = e.target.closest('a');
+    if (!link) return;
+    setMenu(false);
+    /* After a mouse click, drop focus so the Chapters dropdown closes */
+    if (e.detail) link.blur();
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && header.classList.contains('is-open')) {

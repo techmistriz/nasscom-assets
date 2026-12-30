@@ -374,8 +374,9 @@ strong { font-weight: 700; }
   .site-nav > ul > li > a { transition: opacity 0.3s; }
   .site-nav > ul > li:not(.has-dropdown) > a:hover { opacity: 0.75; }
 
-  /* Chapters dropdown, same design as gcc-regional-summit: the tab turns dark
-     red at full bar height, with a square white panel of the same width below */
+  /* Chapters dropdown, same design as sme-inspire-awards: the tab stays dark
+     red at full bar height while the menu is open, and the row under the
+     pointer fills dark red with white text */
   .site-nav > ul > .has-dropdown { position: relative; height: 100%; margin-inline: 1.25rem -1.25rem; }
   .has-dropdown > a { height: 100%; padding: 0 1.25rem; }
   .has-dropdown:hover > a, .has-dropdown:focus-within > a { background: var(--dark-red); }
@@ -387,29 +388,25 @@ strong { font-weight: 700; }
     top: 100%;
     left: 0;
     display: none;
-    flex-direction: column;
-    align-items: center;
     width: 100%;
-    padding-bottom: 30px;
     background: #fff;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     color: var(--red);
   }
 
-  .has-dropdown:hover .dropdown, .has-dropdown:focus-within .dropdown { display: flex; }
+  .has-dropdown:hover .dropdown, .has-dropdown:focus-within .dropdown { display: block; }
 
   .dropdown a, .dropdown span {
-    padding: 30px 0 5px;
-    border-bottom: 2px solid transparent;
-    font-size: max(0.875rem, 14px);
+    justify-content: center;
+    padding: 15px 0;
+    font-size: max(0.8125rem, 11px);
     font-weight: 500;
-    line-height: 1;
+    line-height: 14px;
     text-transform: none;
     white-space: nowrap;
   }
 
-  .dropdown li + li { margin-top: -2px; }
-  .dropdown a:hover { border-color: #c93733; }
+  .dropdown a:hover, .dropdown a:focus-visible { background: var(--dark-red); color: #fff; }
   .dropdown span { opacity: 0.45; }
 
   .site-nav__external { padding-left: 2.5rem; background: linear-gradient(#fff, #fff) left / 0.125rem 100% no-repeat; }
